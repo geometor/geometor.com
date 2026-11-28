@@ -1,28 +1,35 @@
 :navigation: footer
 :order: 15
 :nav_title: Federated Catalog
-:description: Live zero-duplication card directory pulling canonical Book Codices, People, External Works, and Shared Terms directly from sister repositories via Intersphinx and cards.json.
+:description: Live zero-duplication card directory pulling canonical Book Codices, Projects, Shared People, and External Works directly from all 64 sister GEOMETOR repositories via cards.json.
 
-.. _federated-catalog-pilot:
+.. _federated-catalog:
 
 Federated Catalog (Live Pull)
 =============================
 
 .. summary::
 
-   This directory pulls live canonical Cards directly from sister repositories
-   (``aristotle``, ``euclid``, ``hoenen``, and ``catalog``) via Intersphinx and
-   ``cards.json`` — zero scraped local ``.rst`` copies required.
+   This directory pulls live canonical Cards directly from all **64 sister GEOMETOR
+   repositories** via ``cards.json`` federation — zero scraped local ``.rst`` copies
+   required.
 
-Live Book Codices (Pulled from Author Repos)
---------------------------------------------
+Live Book Codices (Pulled from All Sister Repositories)
+-------------------------------------------------------
 
 .. reference-directory::
    :sort: year
 
-   euclid:type=book
-   aristotle:type=book
-   hoenen:type=book
+   *:type=book
+
+Live GEOMETOR Projects (Pulled from All Sister Repositories)
+------------------------------------------------------------
+
+.. collection::
+   :template: collection/directory.html
+   :sort: title
+
+   *:type=project
 
 Shared People (Pulled from ``geometor/catalog``)
 ------------------------------------------------
