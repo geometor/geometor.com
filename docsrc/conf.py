@@ -15,6 +15,7 @@ repo = "geometor.com"
 repo_name = "geometor.com"
 
 setup_globals(org, org_name, repo, repo_name)
+register_sisters("catalog", "aristotle", "euclid", "hoenen")
 
 if "autoapi.extension" in extensions:
     extensions.remove("autoapi.extension")
