@@ -85,6 +85,7 @@ GEOMETOR_SISTERS = (
 )
 card_sites = {name: f"https://geometor.github.io/{name}" for name in GEOMETOR_SISTERS}
 card_sites["walter-russell"] = "https://geometor.github.io/russell"
+card_sites["constructions"] = "https://geometor.github.io/animations"
 
 if "autoapi.extension" in extensions:
     extensions.remove("autoapi.extension")
