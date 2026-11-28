@@ -1,141 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" width="512" height="512" class="euclid-graphic medallion-coin">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="100%" height="100%">
   <style>
-    .medallion-coin {
-      --med-bg: #0d1017;
-      --med-fg: #eef2f7;
-      --med-det: #8e9db2;
-      --med-scaf: #46566c;
-      --med-gold: #d4af37;
+    svg {
+      --svg-bg: #fafaf9;
+      --geom-fg: #1c1917;
+      --geom-muted: #64748b;
+      --geom-halo: rgba(250, 250, 249, 0.92);
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--svg-bg);
     }
-    @media (prefers-color-scheme: light) {
-      .medallion-coin {
-        --med-bg: #f8f5ee;
-        --med-fg: #181c24;
-        --med-det: #556173;
-        --med-scaf: #9da8b8;
-        --med-gold: #b07f10;
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --svg-bg: #141417;
+        --geom-fg: #f4f4f5;
+        --geom-muted: #94a3b8;
+        --geom-halo: rgba(20, 20, 23, 0.92);
       }
     }
-    body.light-mode .medallion-coin {
-      --med-bg: #f8f5ee;
-      --med-fg: #181c24;
-      --med-det: #556173;
-      --med-scaf: #9da8b8;
-      --med-gold: #b07f10;
-    }
+    .svg-bg { fill: var(--svg-bg); }
+    .geom-line, .geom-circle, .geom-arc { fill: none; stroke: var(--geom-fg); stroke-linecap: round; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-fg); stroke: var(--svg-bg); stroke-width: 1.2; }
+    .geom-label { fill: var(--geom-fg); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: var(--geom-halo); stroke-width: 3.5px; }
   </style>
-  <circle cx="0.00" cy="-8.00" r="95.20" fill="var(--med-bg, #0d1017)" class="layer-disc"/>
-  <g class="layer-scaffold" stroke="var(--med-scaf, #46566c)" stroke-width="0.44" stroke-linecap="round" fill="none" opacity="0.45">
-    <circle cx="0.00" cy="-8.00" r="92.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="78.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="52.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="26.00" fill="none"/>
-    <line x1="0.00" y1="-100.00" x2="0.00" y2="84.00"/>
-    <line x1="-92.00" y1="-8.00" x2="92.00" y2="-8.00"/>
-    <line x1="55.15" y1="47.15" x2="65.05" y2="57.05"/>
-    <line x1="-55.15" y1="47.15" x2="-65.05" y2="57.05"/>
-    <line x1="-55.15" y1="-63.15" x2="-65.05" y2="-73.05"/>
-    <line x1="55.15" y1="-63.15" x2="65.05" y2="-73.05"/>
-    <line x1="-50.74" y1="10.47" x2="34.54" y2="-40.21"/>
-    <line x1="52.40" y1="-21.06" x2="-17.03" y2="-24.44"/>
-    <line x1="16.69" y1="-59.36" x2="0.83" y2="-5.30"/>
+  <rect class="svg-bg" x="0" y="0" width="1000" height="760" />
+  <defs>
+    <filter id="glow-bary" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Three Shaded Sub-Triangles: u = Area(X_n BC), v = Area(X_n CA), w = Area(X_n AB) -->
+  <!-- u: Triangle X_n B C (opposite A) in Gold -->
+  <polygon points="543.6,362.7 805.0,505.0 568.5,139.1"
+           fill="rgba(232, 184, 90, 0.24)" stroke="none" />
+  <!-- v: Triangle X_n C A (opposite B) in Cyan -->
+  <polygon points="543.6,362.7 568.5,139.1 195.0,505.0"
+           fill="rgba(56, 189, 248, 0.22)" stroke="none" />
+  <!-- w: Triangle X_n A B (opposite C) in Emerald -->
+  <polygon points="543.6,362.7 195.0,505.0 805.0,505.0"
+           fill="rgba(94, 194, 126, 0.22)" stroke="none" />
+
+  <!-- Outer boundary of ABC -->
+  <polygon points="195.0,505.0 805.0,505.0 568.5,139.1"
+           fill="none" stroke="#f8f6f0" stroke-width="3.2" stroke-linejoin="round" />
+
+  <!-- Partition spokes (angle bisectors for X_1) from X_n to vertices A, B, C -->
+  <line x1="543.6" y1="362.7" x2="195.0" y2="505.0" stroke="#e8b85a" stroke-width="3.2" stroke-dasharray="12,5,2.5,5" stroke-linecap="round" />
+  <line x1="543.6" y1="362.7" x2="805.0" y2="505.0" stroke="#38bdf8" stroke-width="3.2" stroke-dasharray="12,5,2.5,5" stroke-linecap="round" />
+  <line x1="543.6" y1="362.7" x2="568.5" y2="139.1" stroke="#5ec27e" stroke-width="3.2" stroke-dasharray="12,5,2.5,5" stroke-linecap="round" />
+
+  <!-- Vertex Center-of-Mass Weight Rings at A(u), B(v), C(w) -->
+  <circle cx="195.0" cy="505.0" r="21.5" fill="rgba(232, 184, 90, 0.22)" stroke="#e8b85a" stroke-width="2.4" />
+  <circle cx="805.0" cy="505.0" r="22.4" fill="rgba(56, 189, 248, 0.22)" stroke="#38bdf8" stroke-width="2.4" />
+  <circle cx="568.5" cy="139.1" r="23.2" fill="rgba(94, 194, 126, 0.22)" stroke="#5ec27e" stroke-width="2.4" />
+
+  <circle cx="195.0" cy="505.0" r="6" fill="#f8f6f0" stroke="#0d111a" stroke-width="2" />
+  <circle cx="805.0" cy="505.0" r="6" fill="#f8f6f0" stroke="#0d111a" stroke-width="2" />
+  <circle cx="568.5" cy="139.1" r="6" fill="#f8f6f0" stroke="#0d111a" stroke-width="2" />
+
+  <!-- Sub-Triangle Area Callout Badges -->
+  <g transform="translate(676.9, 323.9)">
+    <rect x="-72" y="-26" width="144" height="50" rx="8" fill="rgba(13, 17, 26, 0.90)" stroke="#e8b85a" stroke-width="1.5" />
+    <text x="0" y="-4" text-anchor="middle" fill="#e8b85a" font-family="JetBrains Mono, monospace" font-size="16" font-weight="bold">u = a·α (5)</text>
+    <text x="0" y="17" text-anchor="middle" fill="#f8f6f0" font-family="JetBrains Mono, monospace" font-size="15">△X_1BC • 27.8%</text>
   </g>
-  <g class="layer-golden" stroke="var(--med-gold, #d4af37)" stroke-width="0.85" stroke-linecap="round" fill="none" opacity="0.92">
-    <line x1="68.00" y1="-8.00" x2="76.00" y2="-8.00"/>
-    <circle cx="77.60" cy="-8.00" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="0.00" y1="60.00" x2="0.00" y2="68.00"/>
-    <circle cx="0.00" cy="69.60" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="-68.00" y1="-8.00" x2="-76.00" y2="-8.00"/>
-    <circle cx="-77.60" cy="-8.00" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="-0.00" y1="-76.00" x2="-0.00" y2="-84.00"/>
-    <circle cx="-0.00" cy="-85.60" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="-25.21" y1="55.16" x2="25.21" y2="-71.16"/>
-    <circle cx="-25.21" cy="55.16" r="1.50" fill="none"/>
-    <circle cx="25.21" cy="-71.16" r="1.50" fill="none"/>
-    <line x1="0.00" y1="-8.00" x2="16.44" y2="-30.70"/>
-    <line x1="16.44" y1="-30.70" x2="6.11" y2="-23.32"/>
-    <line x1="0.00" y1="-8.00" x2="23.06" y2="-36.15"/>
-    <circle cx="-50.74" cy="10.47" r="3.40" fill="none"/>
-    <circle cx="-50.74" cy="10.47" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="52.40" cy="-21.06" r="3.40" fill="none"/>
-    <circle cx="52.40" cy="-21.06" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="16.69" cy="-59.36" r="3.40" fill="none"/>
-    <circle cx="16.69" cy="-59.36" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="9.17" cy="-30.98" r="2.30" fill="none"/>
-    <circle cx="9.17" cy="-30.98" r="1.20" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="23.06" cy="-36.15" r="2.30" fill="none"/>
-    <circle cx="23.06" cy="-36.15" r="1.20" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="36.15" cy="-29.95" r="1.55" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="16.44" cy="-30.70" r="3.35" fill="none"/>
-    <circle cx="16.44" cy="-30.70" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="6.11" cy="-23.32" r="3.35" fill="none"/>
-    <circle cx="6.11" cy="-23.32" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="0.00" cy="-8.00" r="3.35" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="1.75" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="18.34" cy="-53.95" r="3.35" fill="none"/>
-    <circle cx="18.34" cy="-53.95" r="1.75" fill="var(--med-gold, #d4af37)"/>
+  <g transform="translate(395.2, 323.9)">
+    <rect x="-72" y="-26" width="144" height="50" rx="8" fill="rgba(13, 17, 26, 0.90)" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="0" y="-4" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="16" font-weight="bold">v = b·β (6)</text>
+    <text x="0" y="17" text-anchor="middle" fill="#f8f6f0" font-family="JetBrains Mono, monospace" font-size="15">△X_1CA • 33.3%</text>
   </g>
-  <g class="layer-detail" stroke="var(--med-det, #8e9db2)" stroke-width="0.62" stroke-linecap="round" fill="none" opacity="0.84">
-    <circle cx="0.00" cy="-8.00" r="72.80" fill="none"/>
-    <line x1="68.05" y1="4.00" x2="71.69" y2="4.64"/>
-    <line x1="64.93" y1="15.63" x2="68.41" y2="16.90"/>
-    <line x1="58.89" y1="26.00" x2="64.26" y2="29.10"/>
-    <line x1="52.93" y1="36.42" x2="55.77" y2="38.79"/>
-    <line x1="44.42" y1="44.93" x2="46.79" y2="47.77"/>
-    <line x1="34.00" y1="50.89" x2="37.10" y2="56.26"/>
-    <line x1="23.63" y1="56.93" x2="24.90" y2="60.41"/>
-    <line x1="12.00" y1="60.05" x2="12.64" y2="63.69"/>
-    <line x1="-12.00" y1="60.05" x2="-12.64" y2="63.69"/>
-    <line x1="-23.63" y1="56.93" x2="-24.90" y2="60.41"/>
-    <line x1="-34.00" y1="50.89" x2="-37.10" y2="56.26"/>
-    <line x1="-44.42" y1="44.93" x2="-46.79" y2="47.77"/>
-    <line x1="-52.93" y1="36.42" x2="-55.77" y2="38.79"/>
-    <line x1="-58.89" y1="26.00" x2="-64.26" y2="29.10"/>
-    <line x1="-64.93" y1="15.63" x2="-68.41" y2="16.90"/>
-    <line x1="-68.05" y1="4.00" x2="-71.69" y2="4.64"/>
-    <line x1="-68.05" y1="-20.00" x2="-71.69" y2="-20.64"/>
-    <line x1="-64.93" y1="-31.63" x2="-68.41" y2="-32.90"/>
-    <line x1="-58.89" y1="-42.00" x2="-64.26" y2="-45.10"/>
-    <line x1="-52.93" y1="-52.42" x2="-55.77" y2="-54.79"/>
-    <line x1="-44.42" y1="-60.93" x2="-46.79" y2="-63.77"/>
-    <line x1="-34.00" y1="-66.89" x2="-37.10" y2="-72.26"/>
-    <line x1="-23.63" y1="-72.93" x2="-24.90" y2="-76.41"/>
-    <line x1="-12.00" y1="-76.05" x2="-12.64" y2="-79.69"/>
-    <line x1="12.00" y1="-76.05" x2="12.64" y2="-79.69"/>
-    <line x1="23.63" y1="-72.93" x2="24.90" y2="-76.41"/>
-    <line x1="34.00" y1="-66.89" x2="37.10" y2="-72.26"/>
-    <line x1="44.42" y1="-60.93" x2="46.79" y2="-63.77"/>
-    <line x1="52.93" y1="-52.42" x2="55.77" y2="-54.79"/>
-    <line x1="58.89" y1="-42.00" x2="64.26" y2="-45.10"/>
-    <line x1="64.93" y1="-31.63" x2="68.41" y2="-32.90"/>
-    <line x1="68.05" y1="-20.00" x2="71.69" y2="-20.64"/>
-    <circle cx="16.44" cy="-30.70" r="19.73" fill="none"/>
-    <path d="M -41.18 7.55 A 10.00 10.00 0 0 0 -43.80 3.28"/>
-    <path d="M -39.08 6.90 A 12.20 12.20 0 0 0 -42.27 1.69"/>
-    <path d="M 45.58 -28.38 A 10.00 10.00 0 0 0 42.83 -18.14"/>
-    <path d="M 44.08 -29.99 A 12.20 12.20 0 0 0 40.73 -17.50"/>
-    <path d="M 9.74 -52.16 A 10.00 10.00 0 0 0 23.51 -52.04"/>
-    <path d="M 8.21 -50.58 A 12.20 12.20 0 0 0 25.01 -50.43"/>
-    <circle cx="9.17" cy="-30.98" r="27.00" fill="none"/>
-    <circle cx="34.54" cy="-40.21" r="1.45" fill="none"/>
-    <circle cx="-17.03" cy="-24.44" r="1.45" fill="none"/>
-    <circle cx="0.83" cy="-5.30" r="1.45" fill="none"/>
-    <line x1="-50.74" y1="10.47" x2="20.15" y2="-55.64"/>
-    <line x1="52.40" y1="-21.06" x2="14.78" y2="-57.39"/>
-    <line x1="16.69" y1="-59.36" x2="30.45" y2="-14.35"/>
-    <line x1="22.13" y1="-53.52" x2="20.01" y2="-51.54"/>
-    <line x1="18.03" y1="-53.66" x2="20.01" y2="-51.54"/>
-    <line x1="16.80" y1="-59.47" x2="18.88" y2="-57.46"/>
-    <line x1="16.87" y1="-55.37" x2="18.88" y2="-57.46"/>
-    <line x1="27.67" y1="-13.51" x2="26.82" y2="-16.28"/>
-    <line x1="29.60" y1="-17.13" x2="26.82" y2="-16.28"/>
+  <g transform="translate(514.5, 475.6)">
+    <rect x="-72" y="-26" width="144" height="50" rx="8" fill="rgba(13, 17, 26, 0.90)" stroke="#5ec27e" stroke-width="1.5" />
+    <text x="0" y="-4" text-anchor="middle" fill="#5ec27e" font-family="JetBrains Mono, monospace" font-size="16" font-weight="bold">w = c·γ (7)</text>
+    <text x="0" y="17" text-anchor="middle" fill="#f8f6f0" font-family="JetBrains Mono, monospace" font-size="15">△X_1AB • 38.9%</text>
   </g>
-  <g class="layer-primary" stroke="var(--med-fg, #eef2f7)" stroke-width="1.15" stroke-linecap="round" fill="none" opacity="1.0">
-    <circle cx="0.00" cy="-8.00" r="68.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="54.00" fill="none"/>
-    <line x1="-50.74" y1="10.47" x2="52.40" y2="-21.06"/>
-    <line x1="52.40" y1="-21.06" x2="16.69" y2="-59.36"/>
-    <line x1="16.69" y1="-59.36" x2="-50.74" y2="10.47"/>
+
+  <!-- Center X_n -->
+  <circle cx="543.6" cy="362.7" r="9.5" fill="#e8b85a" stroke="#ffffff" stroke-width="2.8" filter="url(#glow-bary)" />
+  <rect x="511.6" y="320.7" width="64" height="26" rx="6" fill="rgba(13, 17, 26, 0.92)" stroke="#e8b85a" stroke-width="1.2" />
+  <text x="543.6" y="338.7" text-anchor="middle" fill="#e8b85a" font-family="JetBrains Mono, monospace" font-size="17" font-weight="bold">X_1</text>
+
+  <!-- Vertex Labels with Mass Weights -->
+  <text x="153.0" y="537.0" fill="#e8b85a" font-family="Georgia, serif" font-size="25" font-weight="bold">A (u)</text>
+  <text x="829.0" y="537.0" fill="#38bdf8" font-family="Georgia, serif" font-size="25" font-weight="bold">B (v)</text>
+  <text x="540.5" y="111.1" fill="#5ec27e" font-family="Georgia, serif" font-size="25" font-weight="bold">C (w)</text>
+
+  <!-- Bottom Stacked Barycentric Area Partition Bar -->
+  <g transform="translate(55, 575)">
+    <rect x="0" y="0" width="890" height="158" rx="14" fill="rgba(11, 14, 21, 0.92)" stroke="rgba(232, 184, 90, 0.35)" stroke-width="1.5" />
+    <text x="24" y="34" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="15" font-weight="bold" letter-spacing="1.0">SUB-TRIANGLE AREA PARTITION • (u : v : w) = (aα : bβ : cγ)</text>
+    <text x="866" y="34" text-anchor="end" fill="#e8b85a" font-family="JetBrains Mono, monospace" font-size="18" font-weight="bold">u : v : w = a : b : c</text>
+
+    <!-- Stacked 100% Area Bar -->
+    <rect x="24" y="54" width="233.9" height="42" rx="6" fill="#e8b85a" />
+    <rect x="257.9" y="54" width="280.7" height="42" fill="#38bdf8" />
+    <rect x="538.6" y="54" width="327.4" height="42" rx="6" fill="#5ec27e" />
+
+    <text x="140.9" y="81" text-anchor="middle" fill="#0d111a" font-family="JetBrains Mono, monospace" font-size="17" font-weight="bold">u: 27.8%</text>
+    <text x="398.2" y="81" text-anchor="middle" fill="#0d111a" font-family="JetBrains Mono, monospace" font-size="17" font-weight="bold">v: 33.3%</text>
+    <text x="702.3" y="81" text-anchor="middle" fill="#0d111a" font-family="JetBrains Mono, monospace" font-size="17" font-weight="bold">w: 38.9%</text>
+
+    <text x="445" y="132" text-anchor="middle" fill="#f8f6f0" font-family="Georgia, serif" font-size="21">
+      Area(△X_1BC) : Area(△X_1CA) : Area(△X_1AB) = ½aα : ½bβ : ½cγ = 5 : 6 : 7
+    </text>
   </g>
-  <circle cx="0.00" cy="-8.00" r="95.20" stroke="var(--med-gold, #d4af37)" stroke-width="1.05" fill="none" opacity="0.88" class="layer-rim"/>
 </svg>

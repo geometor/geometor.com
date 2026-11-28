@@ -1,194 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" width="512" height="512" class="euclid-graphic medallion-coin">
+<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 780 620" role="img">
   <style>
-    .medallion-coin {
-      --med-bg: #0d1017;
-      --med-fg: #eef2f7;
-      --med-det: #8e9db2;
-      --med-scaf: #46566c;
-      --med-gold: #d4af37;
+.euclid-graphic {
+    --svg-bg: #fafaf9;
+    --ink: #1c1917;
+    --label-halo: rgba(250, 250, 249, 0.92);
+    --grid-stroke: #94a3b8;
+    --aux-stroke: #64748b;
+    --durer-stroke: #b45309;
+    --durer-fill: #f59e0b;
+    --euclid-stroke: #0369a1;
+    --euclid-fill: #0ea5e9;
+    --accent-stroke: #0f766e;
+    --accent-fill: #14b8a6;
+    --violet-stroke: #7c3aed;
+    --crimson-stroke: #be123c;
+    font-family: "Inter", "Fira Sans", "Segoe UI", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    .euclid-graphic {
+      --svg-bg: #141417;
+      --ink: #f4f4f5;
+      --label-halo: rgba(20, 20, 23, 0.92);
+      --grid-stroke: #64748b;
+      --aux-stroke: #94a3b8;
+      --durer-stroke: #fbbf24;
+      --durer-fill: #fbbf24;
+      --euclid-stroke: #38bdf8;
+      --euclid-fill: #38bdf8;
+      --accent-stroke: #2dd4bf;
+      --accent-fill: #2dd4bf;
+      --violet-stroke: #c084fc;
+      --crimson-stroke: #fb7185;
     }
-    @media (prefers-color-scheme: light) {
-      .medallion-coin {
-        --med-bg: #f8f5ee;
-        --med-fg: #181c24;
-        --med-det: #556173;
-        --med-scaf: #9da8b8;
-        --med-gold: #b07f10;
-      }
-    }
-    body.light-mode .medallion-coin {
-      --med-bg: #f8f5ee;
-      --med-fg: #181c24;
-      --med-det: #556173;
-      --med-scaf: #9da8b8;
-      --med-gold: #b07f10;
-    }
+  }
+  [data-theme="dark"] .euclid-graphic {
+    --svg-bg: #141417;
+    --ink: #f4f4f5;
+    --label-halo: rgba(20, 20, 23, 0.92);
+    --grid-stroke: #64748b;
+    --aux-stroke: #94a3b8;
+    --durer-stroke: #fbbf24;
+    --durer-fill: #fbbf24;
+    --euclid-stroke: #38bdf8;
+    --euclid-fill: #38bdf8;
+    --accent-stroke: #2dd4bf;
+    --accent-fill: #2dd4bf;
+    --violet-stroke: #c084fc;
+    --crimson-stroke: #fb7185;
+  }
+  .euclid-graphic .canvas-bg { fill: #fafaf9; fill: var(--svg-bg); }
+  .euclid-graphic .geom-circle { fill: none; stroke: var(--aux-stroke); stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.72; }
+  .euclid-graphic .geom-circle.primary-circle { stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.bowl-circle { stroke: var(--durer-stroke); stroke-width: 2.35; stroke-dasharray: none; opacity: 0.95; }
+  .euclid-graphic .geom-circle.serif-circle { stroke: var(--violet-stroke); stroke-width: 1.55; stroke-dasharray: 4 2.5; opacity: 0.85; }
+  .euclid-graphic .geom-line { fill: none; stroke: var(--grid-stroke); stroke-width: 1.25; stroke-dasharray: 4 3; opacity: 0.65; }
+  .euclid-graphic .geom-line.ray-line { stroke: var(--durer-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; opacity: 0.82; }
+  .euclid-graphic .geom-segment { fill: none; stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; }
+  .euclid-graphic .geom-segment.fold-seam { stroke: var(--euclid-stroke); stroke-width: 1.85; stroke-dasharray: 6 3.5; }
+  .euclid-graphic .geom-segment.cut-seam { stroke: var(--ink); stroke-width: 2.15; }
+  .euclid-graphic .geom-segment.spiral-seg { stroke: var(--durer-stroke); stroke-width: 2.55; }
+  .euclid-graphic .geom-segment.sector-seg { stroke: var(--grid-stroke); stroke-width: 1.05; stroke-dasharray: 3 3; opacity: 0.58; }
+  .euclid-graphic .geom-segment.accent-seg { stroke: var(--accent-stroke); stroke-width: 2.35; }
+  .euclid-graphic .geom-segment.projector-seg { stroke: var(--grid-stroke); stroke-width: 1.1; stroke-dasharray: 3 3; opacity: 0.7; }
+  .euclid-graphic .geom-polygon { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.15; stroke-linejoin: round; }
+  .euclid-graphic .geom-polygon.durer-poly { fill: var(--durer-fill); fill-opacity: 0.11; stroke: var(--durer-stroke); stroke-width: 2.4; }
+  .euclid-graphic .geom-polygon.euclid-poly { fill: var(--euclid-fill); fill-opacity: 0.08; stroke: var(--euclid-stroke); stroke-width: 2.2; stroke-dasharray: 7 3.5; }
+  .euclid-graphic .geom-polygon.frame-poly { fill: none; stroke: var(--grid-stroke); stroke-width: 1.5; stroke-dasharray: 5 3; }
+  .euclid-graphic .geom-polygon.glyph-poly { fill: var(--durer-fill); fill-opacity: 0.16; stroke: var(--durer-stroke); stroke-width: 2.35; }
+  .euclid-graphic .geom-polygon.counter-poly { fill: var(--svg-bg); fill-opacity: 0.92; stroke: var(--euclid-stroke); stroke-width: 1.85; }
+  .euclid-graphic .geom-polygon.net-3gon { fill: var(--euclid-fill); fill-opacity: 0.11; stroke: none; }
+  .euclid-graphic .geom-polygon.net-4gon { fill: var(--durer-fill); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-polygon.net-5gon { fill: var(--accent-fill); fill-opacity: 0.13; stroke: none; }
+  .euclid-graphic .geom-point { fill: var(--ink); stroke: var(--svg-bg); stroke-width: 1.4; }
+  .euclid-graphic .geom-point.durer-pt { fill: var(--durer-stroke); }
+  .euclid-graphic .geom-point.euclid-pt { fill: var(--euclid-stroke); }
+  .euclid-graphic .geom-point.accent-pt { fill: var(--crimson-stroke); }
+  .euclid-graphic .euclid-label {
+    fill: var(--ink);
+    font-size: 13px;
+    font-weight: 650;
+    paint-order: stroke fill;
+    stroke: var(--label-halo);
+    stroke-width: 3.5px;
+    stroke-linejoin: round;
+    user-select: none;
+  }
+  .euclid-graphic .euclid-sub { font-size: 9.6px; font-weight: 650; }
+  .euclid-graphic .caption-note {
+    fill: var(--aux-stroke);
+    font-size: 12px;
+    font-weight: 550;
+  }
   </style>
-  <circle cx="0.00" cy="-8.00" r="95.20" fill="var(--med-bg, #0d1017)" class="layer-disc"/>
-  <g class="layer-scaffold" stroke="var(--med-scaf, #46566c)" stroke-width="0.44" stroke-linecap="round" fill="none" opacity="0.45">
-    <circle cx="0.00" cy="-8.00" r="92.00" fill="none"/>
-    <line x1="0.00" y1="-100.00" x2="0.00" y2="84.00"/>
-    <line x1="-90.02" y1="-27.00" x2="90.02" y2="-27.00"/>
-    <line x1="-91.65" y1="0.00" x2="91.65" y2="0.00"/>
-    <circle cx="0.00" cy="-27.00" r="26.00" fill="none"/>
-    <circle cx="0.00" cy="-27.00" r="42.07" fill="none"/>
-    <circle cx="0.00" cy="-27.00" r="52.00" fill="none"/>
-    <circle cx="-13.00" cy="-27.00" r="13.00" fill="none"/>
-    <circle cx="13.00" cy="-27.00" r="13.00" fill="none"/>
-    <circle cx="0.00" cy="0.00" r="28.50" fill="none"/>
+  <rect class="canvas-bg" x="0" y="0" width="780" height="620" rx="8"/>
+  <g class="layer-polygons">
+    <polygon class="geom-polygon durer-poly" data-ref="&lt; A B H_durer K_durer I_durer &gt;" points="321.05,303.11 458.95,303.11 502.4,172.23 390,92.35 277.6,172.23"/>
+    <polygon class="geom-polygon euclid-poly" data-ref="&lt; A B H_euclid K_euclid I_euclid &gt;" points="321.05,303.11 458.95,303.11 501.56,171.96 390,90.91 278.44,171.96"/>
   </g>
-  <g class="layer-golden" stroke="var(--med-gold, #d4af37)" stroke-width="0.85" stroke-linecap="round" fill="none" opacity="0.92">
-    <line x1="0.00" y1="-84.00" x2="-74.80" y2="45.56"/>
-    <line x1="0.00" y1="-84.00" x2="74.80" y2="45.56"/>
-    <line x1="-74.80" y1="45.56" x2="74.80" y2="45.56"/>
-    <line x1="-76.50" y1="-27.70" x2="-66.50" y2="-27.70"/>
-    <line x1="-74.90" y1="-27.70" x2="-77.00" y2="-17.20"/>
-    <line x1="-68.10" y1="-27.70" x2="-66.00" y2="-17.20"/>
-    <line x1="-75.60" y1="-23.60" x2="-67.40" y2="-23.60"/>
-    <line x1="-73.20" y1="-22.20" x2="-73.20" y2="-17.40"/>
-    <line x1="-73.20" y1="-22.20" x2="-71.20" y2="-22.20"/>
-    <line x1="-73.20" y1="-17.40" x2="-71.20" y2="-17.40"/>
-    <path d="M -71.16 -22.20 A 2.40 2.40 0 0 1 -71.16 -17.40"/>
-    <line x1="-76.00" y1="-31.30" x2="-76.00" y2="-29.40"/>
-    <line x1="-73.70" y1="-31.30" x2="-72.50" y2="-31.30"/>
-    <path d="M -73.20 -30.85 A 0.75 0.75 0 0 1 -73.13 -29.35"/>
-    <circle cx="-70.20" cy="-30.35" r="0.90" fill="none"/>
-    <circle cx="-67.30" cy="-30.35" r="0.90" fill="none"/>
+  <g class="layer-circles">
+    <circle class="geom-circle" data-ref="c_A" cx="321.05" cy="303.11" r="137.89"/>
+    <circle class="geom-circle" data-ref="c_B" cx="458.95" cy="303.11" r="137.89"/>
+    <circle class="geom-circle" data-ref="c_D" cx="390" cy="422.53" r="137.89"/>
+    <circle class="geom-circle" data-ref="c_H" cx="502.4" cy="172.23" r="137.89"/>
+    <circle class="geom-circle" data-ref="c_I" cx="277.6" cy="172.23" r="137.89"/>
+    <circle class="geom-circle" data-ref="( A Q )" cx="321.05" cy="303.11" r="275.79"/>
+    <circle class="geom-circle" data-ref="( Q A )" cx="596.84" cy="303.11" r="275.79"/>
+    <circle class="geom-circle" data-ref="c_golden" cx="390" cy="303.11" r="154.17"/>
+    <circle class="geom-circle" data-ref="c_diag_A" cx="321.05" cy="303.11" r="223.12"/>
+    <circle class="geom-circle" data-ref="c_diag_B" cx="458.95" cy="303.11" r="223.12"/>
   </g>
-  <g class="layer-detail" stroke="var(--med-det, #8e9db2)" stroke-width="0.62" stroke-linecap="round" fill="none" opacity="0.84">
-    <path d="M -0.15 -49.14 A 3.60 3.60 0 0 1 1.00 -54.32"/>
-    <path d="M -0.66 -54.62 A 3.20 3.20 0 0 1 0.12 -50.16"/>
-    <path d="M -21.10 -29.73 A 13.20 13.20 0 0 1 -7.51 -29.49"/>
-    <path d="M 21.10 -29.73 A 13.20 13.20 0 0 0 7.51 -29.49"/>
-    <path d="M -19.17 -27.39 A 8.60 8.60 0 0 1 -7.23 -27.39"/>
-    <path d="M 19.17 -27.39 A 8.60 8.60 0 0 0 7.23 -27.39"/>
-    <path d="M -8.85 -25.41 A 7.40 7.40 0 0 1 -17.55 -25.41"/>
-    <path d="M 8.85 -25.41 A 7.40 7.40 0 0 0 17.55 -25.41"/>
-    <circle cx="-13.00" cy="-26.20" r="2.75" fill="none"/>
-    <circle cx="13.00" cy="-26.20" r="2.75" fill="none"/>
-    <line x1="3.90" y1="-27.50" x2="3.10" y2="-6.50"/>
-    <path d="M -4.00 4.47 A 12.40 12.40 0 0 0 -18.50 11.85"/>
-    <path d="M 4.00 4.47 A 12.40 12.40 0 0 1 18.50 11.85"/>
-    <line x1="-0.50" y1="6.40" x2="-9.50" y2="6.80"/>
-    <line x1="0.50" y1="6.40" x2="9.50" y2="6.80"/>
-    <path d="M -3.54 13.66 A 5.00 5.00 0 0 1 3.54 13.66"/>
-    <line x1="0.00" y1="15.20" x2="0.00" y2="27.20"/>
-    <line x1="-4.20" y1="16.80" x2="-5.20" y2="28.00"/>
-    <line x1="4.20" y1="16.80" x2="5.20" y2="28.00"/>
-    <line x1="-8.50" y1="16.20" x2="-10.20" y2="26.80"/>
-    <line x1="8.50" y1="16.20" x2="10.20" y2="26.80"/>
-    <path d="M -1.95 -65.76 A 4.20 4.20 0 0 1 0.91 -71.26"/>
-    <path d="M -27.00 -41.50 A 11.00 11.00 0 0 1 -30.71 -28.79"/>
-    <path d="M 27.00 -41.50 A 11.00 11.00 0 0 0 30.71 -28.79"/>
-    <path d="M -30.71 -28.79 A 11.00 11.00 0 0 0 -34.43 -16.07"/>
-    <path d="M 30.71 -28.79 A 11.00 11.00 0 0 1 34.43 -16.07"/>
-    <path d="M -34.43 -16.07 A 11.00 11.00 0 0 1 -38.14 -3.36"/>
-    <path d="M 34.43 -16.07 A 11.00 11.00 0 0 0 38.14 -3.36"/>
-    <path d="M -38.14 -3.36 A 11.00 11.00 0 0 0 -41.86 9.36"/>
-    <path d="M 38.14 -3.36 A 11.00 11.00 0 0 1 41.86 9.36"/>
-    <path d="M -41.86 9.36 A 11.00 11.00 0 0 1 -45.57 22.07"/>
-    <path d="M 41.86 9.36 A 11.00 11.00 0 0 0 45.57 22.07"/>
-    <path d="M -45.57 22.07 A 11.00 11.00 0 0 0 -49.29 34.79"/>
-    <path d="M 45.57 22.07 A 11.00 11.00 0 0 1 49.29 34.79"/>
-    <path d="M -49.29 34.79 A 11.00 11.00 0 0 1 -53.00 47.50"/>
-    <path d="M 49.29 34.79 A 11.00 11.00 0 0 0 53.00 47.50"/>
-    <path d="M -28.00 -39.00 A 13.49 13.49 0 0 0 -33.83 -24.67"/>
-    <path d="M 28.00 -39.00 A 13.49 13.49 0 0 1 33.83 -24.67"/>
-    <path d="M -33.83 -24.67 A 13.49 13.49 0 0 1 -39.67 -10.33"/>
-    <path d="M 33.83 -24.67 A 13.49 13.49 0 0 0 39.67 -10.33"/>
-    <path d="M -39.67 -10.33 A 13.49 13.49 0 0 0 -45.50 4.00"/>
-    <path d="M 39.67 -10.33 A 13.49 13.49 0 0 1 45.50 4.00"/>
-    <path d="M -45.50 4.00 A 13.49 13.49 0 0 1 -51.33 18.33"/>
-    <path d="M 45.50 4.00 A 13.49 13.49 0 0 0 51.33 18.33"/>
-    <path d="M -51.33 18.33 A 13.49 13.49 0 0 0 -57.17 32.67"/>
-    <path d="M 51.33 18.33 A 13.49 13.49 0 0 1 57.17 32.67"/>
-    <path d="M -57.17 32.67 A 13.49 13.49 0 0 1 -63.00 47.00"/>
-    <path d="M 57.17 32.67 A 13.49 13.49 0 0 0 63.00 47.00"/>
-    <path d="M -33.62 47.64 A 5.50 5.50 0 0 1 -44.45 47.27"/>
-    <path d="M 33.62 47.64 A 5.50 5.50 0 0 0 44.45 47.27"/>
-    <path d="M -44.86 49.36 A 6.20 6.20 0 0 1 -57.14 49.36"/>
-    <path d="M 44.86 49.36 A 6.20 6.20 0 0 0 57.14 49.36"/>
-    <path d="M -57.23 48.09 A 6.80 6.80 0 0 1 -70.65 48.91"/>
-    <path d="M 57.23 48.09 A 6.80 6.80 0 0 0 70.65 48.91"/>
-    <line x1="-12.50" y1="28.00" x2="-14.00" y2="49.50"/>
-    <line x1="12.50" y1="28.00" x2="14.00" y2="49.50"/>
-    <line x1="-6.40" y1="58.80" x2="1.00" y2="58.80"/>
-    <path d="M 35.00 51.00 A 6.35 6.35 0 0 1 31.96 57.00"/>
-    <path d="M 31.96 57.00 A 6.35 6.35 0 0 0 28.92 63.00"/>
-    <path d="M 28.92 63.00 A 6.35 6.35 0 0 1 25.88 69.00"/>
-    <path d="M 25.88 69.00 A 6.35 6.35 0 0 0 22.84 75.00"/>
-    <path d="M 22.84 75.00 A 6.35 6.35 0 0 1 19.80 81.00"/>
-    <path d="M -34.20 53.00 A 5.94 5.94 0 0 0 -31.32 58.60"/>
-    <path d="M -31.32 58.60 A 5.94 5.94 0 0 1 -28.44 64.20"/>
-    <path d="M -28.44 64.20 A 5.94 5.94 0 0 0 -25.56 69.80"/>
-    <path d="M -25.56 69.80 A 5.94 5.94 0 0 1 -22.68 75.40"/>
-    <path d="M -22.68 75.40 A 5.94 5.94 0 0 0 -19.80 81.00"/>
+  <g class="layer-lines">
+    <path class="geom-line" data-ref="AB" d="M 93.53 303.11 L 390 303.11 L 686.47 303.11"/>
+    <path class="geom-line" data-ref="CD" d="M 390 572 L 390 310 L 390 48"/>
+    <path class="geom-line ray-line" data-ref="EG" d="M 102.63 572 L 364.63 310 L 626.63 48"/>
+    <path class="geom-line ray-line" data-ref="FG" d="M 677.37 572 L 415.37 310 L 153.37 48"/>
+    <path class="geom-line" data-ref="[ B S ]" d="M 458.95 572 L 458.95 310 L 458.95 48"/>
   </g>
-  <g class="layer-primary" stroke="var(--med-fg, #eef2f7)" stroke-width="1.15" stroke-linecap="round" fill="none" opacity="1.0">
-    <path d="M 0.40 -52.88 A 21.80 21.80 0 0 0 -29.75 -44.23"/>
-    <path d="M -0.40 -52.88 A 21.80 21.80 0 0 1 29.75 -44.23"/>
-    <path d="M -19.85 -42.22 A 22.00 22.00 0 0 0 -24.75 -21.81"/>
-    <path d="M 19.85 -42.22 A 22.00 22.00 0 0 1 24.75 -21.81"/>
-    <line x1="-24.40" y1="-21.80" x2="-21.20" y2="6.00"/>
-    <line x1="24.40" y1="-21.80" x2="21.20" y2="6.00"/>
-    <path d="M -21.19 6.07 A 16.20 16.20 0 0 0 -12.61 19.80"/>
-    <path d="M 21.19 6.07 A 16.20 16.20 0 0 1 12.61 19.80"/>
-    <path d="M -12.50 27.41 A 12.60 12.60 0 0 0 0.10 27.41"/>
-    <path d="M 12.50 27.41 A 12.60 12.60 0 0 1 -0.10 27.41"/>
-    <path d="M -22.61 -30.66 A 13.80 13.80 0 0 1 -5.63 -30.07"/>
-    <path d="M 22.61 -30.66 A 13.80 13.80 0 0 0 5.63 -30.07"/>
-    <path d="M -19.15 -25.55 A 8.00 8.00 0 0 1 -7.25 -25.55"/>
-    <path d="M 19.15 -25.55 A 8.00 8.00 0 0 0 7.25 -25.55"/>
-    <circle cx="-13.00" cy="-26.30" r="1.15" fill="var(--med-fg, #eef2f7)"/>
-    <circle cx="13.00" cy="-26.30" r="1.15" fill="var(--med-fg, #eef2f7)"/>
-    <line x1="-4.30" y1="-28.50" x2="-3.40" y2="-6.50"/>
-    <path d="M 3.18 -3.11 A 3.60 3.60 0 0 1 -3.18 -3.11"/>
-    <path d="M -2.57 -1.75 A 2.35 2.35 0 0 1 -6.63 -4.09"/>
-    <path d="M 2.57 -1.75 A 2.35 2.35 0 0 0 6.63 -4.09"/>
-    <path d="M -2.42 1.97 A 14.80 14.80 0 0 0 -20.80 12.37"/>
-    <path d="M 2.42 1.97 A 14.80 14.80 0 0 1 20.80 12.37"/>
-    <path d="M -4.89 4.92 A 3.40 3.40 0 0 1 -0.01 5.65"/>
-    <path d="M 4.89 4.92 A 3.40 3.40 0 0 0 0.01 5.65"/>
-    <line x1="-5.20" y1="5.60" x2="-9.50" y2="6.80"/>
-    <line x1="5.20" y1="5.60" x2="9.50" y2="6.80"/>
-    <path d="M 5.70 8.50 A 8.20 8.20 0 0 1 -5.70 8.50"/>
-    <path d="M 0.16 -66.43 A 26.20 26.20 0 0 0 -36.38 -46.60"/>
-    <path d="M -0.16 -66.43 A 26.20 26.20 0 0 1 36.38 -46.60"/>
-    <path d="M -29.20 -46.50 A 13.07 13.07 0 0 1 -35.46 -33.29"/>
-    <path d="M 29.20 -46.50 A 13.07 13.07 0 0 0 35.46 -33.29"/>
-    <path d="M -35.46 -33.29 A 13.07 13.07 0 0 0 -41.71 -20.07"/>
-    <path d="M 35.46 -33.29 A 13.07 13.07 0 0 1 41.71 -20.07"/>
-    <path d="M -41.71 -20.07 A 13.07 13.07 0 0 1 -47.97 -6.86"/>
-    <path d="M 41.71 -20.07 A 13.07 13.07 0 0 0 47.97 -6.86"/>
-    <path d="M -47.97 -6.86 A 13.07 13.07 0 0 0 -54.23 6.36"/>
-    <path d="M 47.97 -6.86 A 13.07 13.07 0 0 1 54.23 6.36"/>
-    <path d="M -54.23 6.36 A 13.07 13.07 0 0 1 -60.49 19.57"/>
-    <path d="M 54.23 6.36 A 13.07 13.07 0 0 0 60.49 19.57"/>
-    <path d="M -60.49 19.57 A 13.07 13.07 0 0 0 -66.74 32.79"/>
-    <path d="M 60.49 19.57 A 13.07 13.07 0 0 1 66.74 32.79"/>
-    <path d="M -66.74 32.79 A 13.07 13.07 0 0 1 -73.00 46.00"/>
-    <path d="M 66.74 32.79 A 13.07 13.07 0 0 0 73.00 46.00"/>
-    <path d="M -24.80 -35.00 A 9.92 9.92 0 0 0 -26.26 -23.71"/>
-    <path d="M 24.80 -35.00 A 9.92 9.92 0 0 1 26.26 -23.71"/>
-    <path d="M -26.26 -23.71 A 9.92 9.92 0 0 1 -27.71 -12.43"/>
-    <path d="M 26.26 -23.71 A 9.92 9.92 0 0 0 27.71 -12.43"/>
-    <path d="M -27.71 -12.43 A 9.92 9.92 0 0 0 -29.17 -1.14"/>
-    <path d="M 27.71 -12.43 A 9.92 9.92 0 0 1 29.17 -1.14"/>
-    <path d="M -29.17 -1.14 A 9.92 9.92 0 0 1 -30.63 10.14"/>
-    <path d="M 29.17 -1.14 A 9.92 9.92 0 0 0 30.63 10.14"/>
-    <path d="M -30.63 10.14 A 9.92 9.92 0 0 0 -32.09 21.43"/>
-    <path d="M 30.63 10.14 A 9.92 9.92 0 0 1 32.09 21.43"/>
-    <path d="M -32.09 21.43 A 9.92 9.92 0 0 1 -33.54 32.71"/>
-    <path d="M 32.09 21.43 A 9.92 9.92 0 0 0 33.54 32.71"/>
-    <path d="M -33.54 32.71 A 9.92 9.92 0 0 0 -35.00 44.00"/>
-    <path d="M 33.54 32.71 A 9.92 9.92 0 0 1 35.00 44.00"/>
-    <line x1="-7.20" y1="56.50" x2="1.80" y2="56.50"/>
-    <line x1="-18.50" y1="35.00" x2="-2.50" y2="67.50"/>
-    <line x1="18.50" y1="33.50" x2="-9.79" y2="83.48"/>
-    <line x1="-35.50" y1="52.00" x2="-20.12" y2="81.77"/>
-    <line x1="36.50" y1="49.50" x2="19.55" y2="81.90"/>
-    <path d="M -68.72 54.79 A 56.00 56.00 0 0 1 -42.98 48.01"/>
-    <path d="M 42.98 48.01 A 56.00 56.00 0 0 1 68.72 54.79"/>
+  <g class="layer-segments">
   </g>
-  <circle cx="0.00" cy="-8.00" r="95.20" stroke="var(--med-gold, #d4af37)" stroke-width="1.05" fill="none" opacity="0.88" class="layer-rim"/>
+  <g class="layer-points">
+    <circle class="geom-point" data-ref="A" data-aliases="A,a" data-latex-x="0" data-latex-y="0" cx="321.05" cy="303.11" r="3.7"><title>a: (0, 0)</title></circle>
+    <circle class="geom-point" data-ref="B" data-aliases="B,b" data-latex-x="1" data-latex-y="0" cx="458.95" cy="303.11" r="3.7"><title>b: (1, 0)</title></circle>
+    <circle class="geom-point" data-ref="D" data-aliases="D,d" data-latex-x="\frac{1}{2}" data-latex-y="- \frac{\sqrt{3}}{2}" cx="390" cy="422.53" r="3.7"><title>d: (\frac{1}{2}, - \frac{\sqrt{3}}{2})</title></circle>
+    <circle class="geom-point" data-ref="C_ves" data-aliases="C_ves,c" data-latex-x="\frac{1}{2}" data-latex-y="\frac{\sqrt{3}}{2}" cx="390" cy="183.68" r="3.7"><title>c: (\frac{1}{2}, \frac{\sqrt{3}}{2})</title></circle>
+    <circle class="geom-point" data-ref="E" data-aliases="E,e" data-latex-x="- \frac{1}{2}" data-latex-y="- \frac{\sqrt{3}}{2}" cx="252.11" cy="422.53" r="3.7"><title>e: (- \frac{1}{2}, - \frac{\sqrt{3}}{2})</title></circle>
+    <circle class="geom-point" data-ref="F" data-aliases="F,f" data-latex-x="\frac{3}{2}" data-latex-y="- \frac{\sqrt{3}}{2}" cx="527.89" cy="422.53" r="3.7"><title>f: (\frac{3}{2}, - \frac{\sqrt{3}}{2})</title></circle>
+    <circle class="geom-point" data-ref="G" data-aliases="G,g" data-latex-x="\frac{1}{2}" data-latex-y="1 - \frac{\sqrt{3}}{2}" cx="390" cy="284.63" r="3.7"><title>g: (\frac{1}{2}, 1 - \frac{\sqrt{3}}{2})</title></circle>
+    <circle class="geom-point durer-pt" data-ref="H_durer" data-aliases="H_durer,h" data-latex-x="\frac{1}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}" data-latex-y="- \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4}" cx="502.4" cy="172.23" r="3.7"><title>h: (\frac{1}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}, - \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4})</title></circle>
+    <circle class="geom-point durer-pt" data-ref="I_durer" data-aliases="I_durer,i" data-latex-x="- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}" data-latex-y="- \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4}" cx="277.6" cy="172.23" r="3.7"><title>i: (- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}, - \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4})</title></circle>
+    <circle class="geom-point durer-pt" data-ref="K_durer" data-aliases="K_durer,k" data-latex-x="\frac{- \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}\right)^{2} + \left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}}{2 \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)} + \frac{1}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}" data-latex-y="- \frac{\sqrt{3}}{4} - \frac{\sqrt{- \left(- \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}\right)^{2} + \left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}\right)^{2} + 4 \left(\left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4}\right)^{2}\right) \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}}}{2 \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4}" cx="390" cy="92.35" r="3.7"><title>k: (\frac{- \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}\right)^{2} + \left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}}{2 \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)} + \frac{1}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}, - \frac{\sqrt{3}}{4} - \frac{\sqrt{- \left(- \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} - \frac{\sqrt{3}}{4} + \frac{3}{4}\right)^{2} + \left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}\right)^{2} + 4 \left(\left(- \frac{3}{4} + \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4}\right)^{2} + \left(- \frac{\sqrt{3}}{4} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4}\right)^{2}\right) \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)^{2}}}{2 \left(- \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{2} - \frac{\sqrt{3}}{2} + \frac{1}{2}\right)} + \frac{\sqrt{2} \sqrt{-2 + 3 \sqrt{3}}}{4} + \frac{3}{4})</title></circle>
+    <circle class="geom-point" data-ref="X_phi" data-aliases="X_phi,phi" data-latex-x="\frac{1}{2} + \frac{\sqrt{5}}{2}" data-latex-y="0" cx="544.17" cy="303.11" r="3.7"><title>phi: (\frac{1}{2} + \frac{\sqrt{5}}{2}, 0)</title></circle>
+    <circle class="geom-point euclid-pt" data-ref="H_euclid" data-aliases="H_euclid,H_phi" data-latex-x="\frac{\sqrt{5}}{4} + \frac{3}{4}" data-latex-y="\frac{\sqrt{2} \sqrt{5 - \sqrt{5}}}{8} + \frac{\sqrt{10} \sqrt{5 - \sqrt{5}}}{8}" cx="501.56" cy="171.96" r="3.7"><title>H_phi: (\frac{\sqrt{5}}{4} + \frac{3}{4}, \frac{\sqrt{2} \sqrt{5 - \sqrt{5}}}{8} + \frac{\sqrt{10} \sqrt{5 - \sqrt{5}}}{8})</title></circle>
+    <circle class="geom-point euclid-pt" data-ref="I_euclid" data-aliases="I_euclid,I_phi" data-latex-x="\frac{1}{4} - \frac{\sqrt{5}}{4}" data-latex-y="\frac{\sqrt{2} \sqrt{5 - \sqrt{5}}}{8} + \frac{\sqrt{10} \sqrt{5 - \sqrt{5}}}{8}" cx="278.44" cy="171.96" r="3.7"><title>I_phi: (\frac{1}{4} - \frac{\sqrt{5}}{4}, \frac{\sqrt{2} \sqrt{5 - \sqrt{5}}}{8} + \frac{\sqrt{10} \sqrt{5 - \sqrt{5}}}{8})</title></circle>
+    <circle class="geom-point euclid-pt" data-ref="K_euclid" data-aliases="K_euclid,K_phi" data-latex-x="\frac{1}{2}" data-latex-y="\frac{\sqrt{2 \sqrt{5} + 5}}{2}" cx="390" cy="90.91" r="3.7"><title>K_phi: (\frac{1}{2}, \frac{\sqrt{2 \sqrt{5} + 5}}{2})</title></circle>
+  </g>
+  <g class="layer-labels">
+    <text class="euclid-label" data-ref="A" x="305.55" y="306.84" text-anchor="middle">a</text>
+    <text class="euclid-label" data-ref="B" x="474.44" y="306.67" text-anchor="middle">b</text>
+    <text class="euclid-label" data-ref="D" x="387.76" y="441.86" text-anchor="middle">d</text>
+    <text class="euclid-label" data-ref="C_ves" x="387.81" y="172.34" text-anchor="middle">c</text>
+    <text class="euclid-label" data-ref="E" x="239.77" y="435.91" text-anchor="middle">e</text>
+    <text class="euclid-label" data-ref="F" x="538.98" y="437.36" text-anchor="middle">f</text>
+    <text class="euclid-label" data-ref="G" x="379.86" y="276.9" text-anchor="middle">g</text>
+    <text class="euclid-label" data-ref="H_durer" x="511.45" y="163.65" text-anchor="middle">h</text>
+    <text class="euclid-label" data-ref="I_durer" x="266.76" y="165.16" text-anchor="middle">i</text>
+    <text class="euclid-label" data-ref="K_durer" x="388.75" y="80.9" text-anchor="middle">k</text>
+    <text class="euclid-label" data-ref="X_phi" x="559.67" y="306.94" text-anchor="middle">phi</text>
+    <text class="euclid-label" data-ref="H_euclid" x="515.53" y="182.67" text-anchor="middle">H<tspan class="euclid-sub" dy="3">phi</tspan></text>
+    <text class="euclid-label" data-ref="I_euclid" x="287.56" y="163.43" text-anchor="middle">I<tspan class="euclid-sub" dy="3">phi</tspan></text>
+    <text class="euclid-label" data-ref="K_euclid" x="405.01" y="91.05" text-anchor="middle">K<tspan class="euclid-sub" dy="3">phi</tspan></text>
+    <text class="caption-note" x="390" y="63.17" text-anchor="middle">Solid Gold: Dürer Rusty Compass (108.37°)  |  Dashed Blue: Euclid Q(phi) (108°)</text>
+  </g>
 </svg>

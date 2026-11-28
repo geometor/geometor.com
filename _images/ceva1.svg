@@ -1,142 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" width="512" height="512" class="euclid-graphic medallion-coin">
+<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 940 440" role="img" aria-label="Ceva Interior Concurrency with Caravaggio Parallel Line vs Exterior Negative Weight J_A">
   <style>
-    .medallion-coin {
-      --med-bg: #0d1017;
-      --med-fg: #eef2f7;
-      --med-det: #8e9db2;
-      --med-scaf: #46566c;
-      --med-gold: #d4af37;
+    svg {
+      --svg-bg: #fafaf9;
+      --geom-fg: #1c1917;
+      --geom-muted: #64748b;
+      --geom-halo: rgba(250, 250, 249, 0.92);
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--svg-bg);
     }
-    @media (prefers-color-scheme: light) {
-      .medallion-coin {
-        --med-bg: #f8f5ee;
-        --med-fg: #181c24;
-        --med-det: #556173;
-        --med-scaf: #9da8b8;
-        --med-gold: #b07f10;
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --svg-bg: #141417;
+        --geom-fg: #f4f4f5;
+        --geom-muted: #94a3b8;
+        --geom-halo: rgba(20, 20, 23, 0.92);
       }
     }
-    body.light-mode .medallion-coin {
-      --med-bg: #f8f5ee;
-      --med-fg: #181c24;
-      --med-det: #556173;
-      --med-scaf: #9da8b8;
-      --med-gold: #b07f10;
-    }
+    .svg-bg { fill: var(--svg-bg); }
+    .geom-line, .geom-circle, .geom-arc { fill: none; stroke: var(--geom-fg); stroke-linecap: round; stroke-linejoin: round; }
+    .geom-point { fill: var(--geom-fg); stroke: var(--svg-bg); stroke-width: 1.2; }
+    .geom-label { fill: var(--geom-fg); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: var(--geom-halo); stroke-width: 3.5px; }
   </style>
-  <circle cx="0.00" cy="-8.00" r="95.20" fill="var(--med-bg, #0d1017)" class="layer-disc"/>
-  <g class="layer-scaffold" stroke="var(--med-scaf, #46566c)" stroke-width="0.44" stroke-linecap="round" fill="none" opacity="0.45">
-    <circle cx="0.00" cy="-8.00" r="92.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="78.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="52.00" fill="none"/>
-    <circle cx="0.00" cy="-8.00" r="26.00" fill="none"/>
-    <line x1="0.00" y1="-100.00" x2="0.00" y2="84.00"/>
-    <line x1="-92.00" y1="-8.00" x2="92.00" y2="-8.00"/>
-    <line x1="55.15" y1="47.15" x2="65.05" y2="57.05"/>
-    <line x1="-55.15" y1="47.15" x2="-65.05" y2="57.05"/>
-    <line x1="-55.15" y1="-63.15" x2="-65.05" y2="-73.05"/>
-    <line x1="55.15" y1="-63.15" x2="65.05" y2="-73.05"/>
+  <rect class="svg-bg" x="0" y="0" width="940" height="440" />
+  <defs>
+    <marker id="geom-tick-1" viewBox="-2 -6 4 12" refX="0" refY="0" markerWidth="4" markerHeight="12" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-2" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
+      <line x1="-3.4" y1="-4.5" x2="-3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+      <line x1="3.4" y1="-4.5" x2="3.4" y2="4.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g id="elements">
+    <path class="geom-line" d="M -200.00 85.00 L 121.56 85.00 L 443.12 85.00" fill="none" data-ref="parA" stroke="#7c3aed" stroke-width="1.60" stroke-dasharray="5 4"/>
+    <path class="geom-line" d="M 370.00 355.00 L 85.00 220.00 L -200.00 85.00" fill="none" data-ref="CF" stroke="#94a3b8" stroke-width="1.20" stroke-dasharray="3 3"/>
+    <path class="geom-line" d="M 55.00 355.00 L 249.06 220.00 L 443.12 85.00" fill="none" data-ref="BE" stroke="#94a3b8" stroke-width="1.20" stroke-dasharray="3 3"/>
+    <path class="geom-line" d="M 167.50 85.00 L 111.25 220.00 L 55.00 355.00" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 55.00 355.00 L 212.50 355.00 L 370.00 355.00" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 370.00 355.00 L 268.75 220.00 L 167.50 85.00" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 167.50 85.00 L 178.75 220.00 L 190.00 355.00" fill="none" data-ref="AD" stroke="#d97706" stroke-width="1.90"/>
+    <path class="geom-line" d="M 55.00 355.00 L 158.50 283.00 L 262.00 211.00" fill="none" data-ref="BE" stroke="#d97706" stroke-width="1.90"/>
+    <path class="geom-line" d="M 370.00 355.00 L 238.46 292.69 L 106.92 230.38" fill="none" data-ref="CF" stroke="#d97706" stroke-width="1.90"/>
+    <path class="geom-line" d="M 638.00 97.80 L 585.00 225.00 L 532.00 352.20" fill="none" data-ref="F_ext" stroke="#94a3b8" stroke-width="1.30" stroke-dasharray="4 3"/>
+    <path class="geom-line" d="M 638.00 97.80 L 733.40 225.00 L 828.80 352.20" fill="none" data-ref="E_ext" stroke="#94a3b8" stroke-width="1.30" stroke-dasharray="4 3"/>
+    <path class="geom-line" d="M 638.00 97.80 L 611.50 161.40 L 585.00 225.00" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 585.00 225.00 L 659.20 225.00 L 733.40 225.00" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 733.40 225.00 L 685.70 161.40 L 638.00 97.80" fill="none" data-ref="ABC" stroke-width="2.00"/>
+    <path class="geom-line" d="M 638.00 97.80 L 652.13 182.60 L 666.27 267.40" fill="none" data-ref="AD" stroke="#dc2626" stroke-width="1.80"/>
+    <path class="geom-line" d="M 585.00 225.00 L 706.90 288.60 L 828.80 352.20" fill="none" data-ref="BE" stroke="#dc2626" stroke-width="1.60"/>
+    <path class="geom-line" d="M 733.40 225.00 L 632.70 288.60 L 532.00 352.20" fill="none" data-ref="CF" stroke="#dc2626" stroke-width="1.60"/>
   </g>
-  <g class="layer-golden" stroke="var(--med-gold, #d4af37)" stroke-width="0.85" stroke-linecap="round" fill="none" opacity="0.92">
-    <line x1="68.00" y1="-8.00" x2="76.00" y2="-8.00"/>
-    <circle cx="77.60" cy="-8.00" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="0.00" y1="60.00" x2="0.00" y2="68.00"/>
-    <circle cx="0.00" cy="69.60" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="-68.00" y1="-8.00" x2="-76.00" y2="-8.00"/>
-    <circle cx="-77.60" cy="-8.00" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="-0.00" y1="-76.00" x2="-0.00" y2="-84.00"/>
-    <circle cx="-0.00" cy="-85.60" r="1.15" fill="var(--med-gold, #d4af37)"/>
-    <line x1="62.77" y1="-34.15" x2="46.41" y2="41.70"/>
-    <circle cx="62.77" cy="-34.15" r="1.45" fill="none"/>
-    <circle cx="46.41" cy="41.70" r="1.45" fill="none"/>
-    <line x1="4.00" y1="-56.00" x2="-3.57" y2="21.14"/>
-    <line x1="-45.00" y1="24.00" x2="9.62" y2="-8.50"/>
-    <line x1="13.00" y1="20.00" x2="-15.60" y2="-24.00"/>
-    <line x1="-4.01" y1="-38.90" x2="-7.59" y2="-41.10"/>
-    <line x1="-27.88" y1="0.07" x2="-31.46" y2="-2.12"/>
-    <line x1="-29.14" y1="2.12" x2="-32.72" y2="-0.07"/>
-    <line x1="-26.82" y1="20.64" x2="-26.54" y2="24.83"/>
-    <line x1="-24.43" y1="20.48" x2="-24.14" y2="24.67"/>
-    <line x1="-22.04" y1="20.31" x2="-21.75" y2="24.50"/>
-    <line x1="4.57" y1="18.48" x2="4.86" y2="22.67"/>
-    <line x1="9.37" y1="7.19" x2="13.54" y2="6.69"/>
-    <line x1="9.09" y1="4.81" x2="13.26" y2="4.31"/>
-    <line x1="5.01" y1="-29.62" x2="9.18" y2="-30.11"/>
-    <line x1="4.73" y1="-32.00" x2="8.90" y2="-32.50"/>
-    <line x1="4.44" y1="-34.39" x2="8.62" y2="-34.88"/>
-    <circle cx="4.00" cy="-56.00" r="3.80" fill="none"/>
-    <circle cx="4.00" cy="-56.00" r="2.00" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="-45.00" cy="24.00" r="3.80" fill="none"/>
-    <circle cx="-45.00" cy="24.00" r="2.00" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="13.00" cy="20.00" r="3.80" fill="none"/>
-    <circle cx="13.00" cy="20.00" r="2.00" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="-3.57" cy="21.14" r="3.60" fill="none"/>
-    <circle cx="-3.57" cy="21.14" r="1.90" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="9.62" cy="-8.50" r="3.60" fill="none"/>
-    <circle cx="9.62" cy="-8.50" r="1.90" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="-15.60" cy="-24.00" r="3.60" fill="none"/>
-    <circle cx="-15.60" cy="-24.00" r="1.90" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="51.67" cy="17.33" r="4.40" fill="none"/>
-    <circle cx="51.67" cy="17.33" r="2.40" fill="var(--med-gold, #d4af37)"/>
-    <circle cx="-1.30" cy="-2.00" r="5.80" fill="none"/>
-    <circle cx="-1.30" cy="-2.00" r="3.60" fill="none"/>
-    <circle cx="-1.30" cy="-2.00" r="2.20" fill="var(--med-gold, #d4af37)"/>
+  <g id="graphics">
   </g>
-  <g class="layer-detail" stroke="var(--med-det, #8e9db2)" stroke-width="0.62" stroke-linecap="round" fill="none" opacity="0.84">
-    <circle cx="0.00" cy="-8.00" r="72.80" fill="none"/>
-    <line x1="68.05" y1="4.00" x2="71.69" y2="4.64"/>
-    <line x1="64.93" y1="15.63" x2="68.41" y2="16.90"/>
-    <line x1="58.89" y1="26.00" x2="64.26" y2="29.10"/>
-    <line x1="52.93" y1="36.42" x2="55.77" y2="38.79"/>
-    <line x1="44.42" y1="44.93" x2="46.79" y2="47.77"/>
-    <line x1="34.00" y1="50.89" x2="37.10" y2="56.26"/>
-    <line x1="23.63" y1="56.93" x2="24.90" y2="60.41"/>
-    <line x1="12.00" y1="60.05" x2="12.64" y2="63.69"/>
-    <line x1="-12.00" y1="60.05" x2="-12.64" y2="63.69"/>
-    <line x1="-23.63" y1="56.93" x2="-24.90" y2="60.41"/>
-    <line x1="-34.00" y1="50.89" x2="-37.10" y2="56.26"/>
-    <line x1="-44.42" y1="44.93" x2="-46.79" y2="47.77"/>
-    <line x1="-52.93" y1="36.42" x2="-55.77" y2="38.79"/>
-    <line x1="-58.89" y1="26.00" x2="-64.26" y2="29.10"/>
-    <line x1="-64.93" y1="15.63" x2="-68.41" y2="16.90"/>
-    <line x1="-68.05" y1="4.00" x2="-71.69" y2="4.64"/>
-    <line x1="-68.05" y1="-20.00" x2="-71.69" y2="-20.64"/>
-    <line x1="-64.93" y1="-31.63" x2="-68.41" y2="-32.90"/>
-    <line x1="-58.89" y1="-42.00" x2="-64.26" y2="-45.10"/>
-    <line x1="-52.93" y1="-52.42" x2="-55.77" y2="-54.79"/>
-    <line x1="-44.42" y1="-60.93" x2="-46.79" y2="-63.77"/>
-    <line x1="-34.00" y1="-66.89" x2="-37.10" y2="-72.26"/>
-    <line x1="-23.63" y1="-72.93" x2="-24.90" y2="-76.41"/>
-    <line x1="-12.00" y1="-76.05" x2="-12.64" y2="-79.69"/>
-    <line x1="12.00" y1="-76.05" x2="12.64" y2="-79.69"/>
-    <line x1="23.63" y1="-72.93" x2="24.90" y2="-76.41"/>
-    <line x1="34.00" y1="-66.89" x2="37.10" y2="-72.26"/>
-    <line x1="44.42" y1="-60.93" x2="46.79" y2="-63.77"/>
-    <line x1="52.93" y1="-52.42" x2="55.77" y2="-54.79"/>
-    <line x1="58.89" y1="-42.00" x2="64.26" y2="-45.10"/>
-    <line x1="64.93" y1="-31.63" x2="68.41" y2="-32.90"/>
-    <line x1="68.05" y1="-20.00" x2="71.69" y2="-20.64"/>
-    <circle cx="-18.54" cy="-14.80" r="46.96" fill="none"/>
-    <circle cx="-18.54" cy="-14.80" r="1.35" fill="none"/>
-    <path d="M -8.52 -20.62 A 37.53 37.53 0 0 1 -21.82 -28.77"/>
-    <path d="M 19.38 -10.71 A 47.83 47.83 0 0 1 -0.37 -8.37"/>
-    <path d="M -24.38 -28.38 A 56.29 56.29 0 0 1 -7.71 -18.17"/>
-    <path d="M -4.70 13.99 A 41.53 41.53 0 0 1 -3.70 28.38"/>
-    <path d="M -2.89 24.84 A 16.61 16.61 0 0 1 -3.40 17.39"/>
-    <path d="M 3.30 -7.01 A 28.70 28.70 0 0 1 16.12 -8.53"/>
-    <line x1="-3.57" y1="21.14" x2="9.62" y2="-8.50"/>
-    <line x1="9.62" y1="-8.50" x2="-15.60" y2="-24.00"/>
-    <line x1="-15.60" y1="-24.00" x2="-3.57" y2="21.14"/>
-    <line x1="13.00" y1="20.00" x2="51.67" y2="17.33"/>
-    <line x1="9.62" y1="-8.50" x2="51.67" y2="17.33"/>
-    <line x1="-59.46" y1="25.00" x2="-45.00" y2="24.00"/>
-    <line x1="51.67" y1="17.33" x2="63.42" y2="16.52"/>
+  <g id="highlights">
+    <polygon class="geom-polygon" points="167.50,85.00 55.00,355.00 370.00,355.00" fill="#0284c7" fill-opacity="0.07" stroke="none" data-ref="ABC"/>
+    <polygon class="geom-polygon" points="638.00,97.80 585.00,225.00 733.40,225.00" fill="#0284c7" fill-opacity="0.08" stroke="none" data-ref="ABC"/>
   </g>
-  <g class="layer-primary" stroke="var(--med-fg, #eef2f7)" stroke-width="1.15" stroke-linecap="round" fill="none" opacity="1.0">
-    <circle cx="0.00" cy="-8.00" r="68.00" fill="none"/>
-    <line x1="4.00" y1="-56.00" x2="-45.00" y2="24.00"/>
-    <line x1="-45.00" y1="24.00" x2="13.00" y2="20.00"/>
-    <line x1="13.00" y1="20.00" x2="4.00" y2="-56.00"/>
+  <g id="points">
+    <circle class="geom-point" cx="167.50" cy="85.00" r="3.30" data-ref="A"/>
+    <circle class="geom-point" cx="55.00" cy="355.00" r="3.30" data-ref="B"/>
+    <circle class="geom-point" cx="370.00" cy="355.00" r="3.30" data-ref="C"/>
+    <circle class="geom-point" cx="190.00" cy="355.00" r="3.30" data-ref="D"/>
+    <circle class="geom-point" cx="262.00" cy="211.00" r="3.30" data-ref="E"/>
+    <circle class="geom-point" cx="106.92" cy="230.38" r="3.30" data-ref="F"/>
+    <circle class="geom-point" cx="-200.00" cy="85.00" r="3.30" data-ref="parA"/>
+    <circle class="geom-point" cx="443.12" cy="85.00" r="3.30" data-ref="parA"/>
+    <circle class="geom-point" cx="182.60" cy="266.23" r="4.50" fill="#dc2626" data-ref="P"/>
+    <circle class="geom-point" cx="638.00" cy="97.80" r="3.60" data-ref="A"/>
+    <circle class="geom-point" cx="585.00" cy="225.00" r="3.60" data-ref="B"/>
+    <circle class="geom-point" cx="733.40" cy="225.00" r="3.60" data-ref="C"/>
+    <circle class="geom-point" cx="659.20" cy="225.00" r="3.60" data-ref="D"/>
+    <circle class="geom-point" cx="828.80" cy="352.20" r="3.60" fill="#7c3aed" data-ref="E_ext"/>
+    <circle class="geom-point" cx="532.00" cy="352.20" r="3.60" fill="#7c3aed" data-ref="F_ext"/>
+    <circle class="geom-point" cx="666.27" cy="267.40" r="4.60" fill="#dc2626" data-ref="J_A"/>
   </g>
-  <circle cx="0.00" cy="-8.00" r="95.20" stroke="var(--med-gold, #d4af37)" stroke-width="1.05" fill="none" opacity="0.88" class="layer-rim"/>
+  <g id="labels">
+    <text class="geom-label" x="167.50" y="70.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="A">A</text>
+    <text class="geom-label" x="41.00" y="369.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="B">B</text>
+    <text class="geom-label" x="384.00" y="369.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="C">C</text>
+    <text class="geom-label" x="190.00" y="370.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="D">D</text>
+    <text class="geom-label" x="276.00" y="206.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="E">E</text>
+    <text class="geom-label" x="92.92" y="225.38" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="F">F</text>
+    <text class="geom-label" x="-200.00" y="71.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="parA">K</text>
+    <text class="geom-label" x="443.12" y="71.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="parA">L</text>
+    <text class="geom-label" x="196.60" y="256.23" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 14px;" data-ref="P">P</text>
+    <text class="geom-label" x="235.00" y="34.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Prop. VI (Caravaggio Jr.): Parallel KL || BC</text>
+    <text class="geom-label" x="235.00" y="404.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Tab. 1, Fig. 10 — Pure Euclidean Similar-Triangle Proof</text>
+    <text class="geom-label" x="638.00" y="82.80" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="A">A (-u)</text>
+    <text class="geom-label" x="561.00" y="217.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="B">B (+v)</text>
+    <text class="geom-label" x="757.40" y="217.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="C">C (+w)</text>
+    <text class="geom-label" x="669.20" y="213.00" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 12px;" data-ref="D">D</text>
+    <text class="geom-label" x="842.80" y="364.20" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="E_ext">E&#x27;</text>
+    <text class="geom-label" x="518.00" y="364.20" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="F_ext">F&#x27;</text>
+    <text class="geom-label" x="666.27" y="285.40" text-anchor="middle" dominant-baseline="central" style="font-style: italic; font-size: 13px;" data-ref="J_A">J_A (F - A)</text>
+    <text class="geom-label" x="695.00" y="34.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Elementum III &amp; p. 5 Scholium: Negative Weight F - A</text>
+    <text class="geom-label" x="695.00" y="404.00" text-anchor="middle" style="font-size: 13px; opacity: 0.86;">Two Negative Side Ratios (-2)*(1)*(-1/2) = +1 =&gt; Exterior Concurrency</text>
+  </g>
 </svg>

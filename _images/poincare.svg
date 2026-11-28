@@ -1,139 +1,202 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" id="fig1_recurrence_continuum_cuts" data-graphic-id="fig1_recurrence_continuum_cuts" viewBox="0 0 660 480" role="img" aria-label="Dedekind continuum cut at sqrt(2)/2 versus perceptual continuum bounds">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" width="512" height="512" class="euclid-graphic medallion-coin">
   <style>
-.euclid-graphic { font-family: "Inter", "Fira Sans", "Segoe UI", sans-serif; }
-  .euclid-graphic .svg-bg { fill: #fafaf9; }
-  .euclid-graphic .disk-interior { fill: #0ea5e9; fill-opacity: 0.055; stroke: none; }
-  .euclid-graphic .horizon-circle { fill: none; stroke: #0f172a; stroke-width: 2.35; }
-  .euclid-graphic .carrier-ghost { fill: none; stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3.5; opacity: 0.55; }
-  .euclid-graphic .isothermal-circle { fill: none; stroke: #0284c7; stroke-width: 1.25; stroke-dasharray: 3 3; opacity: 0.62; }
-  .euclid-graphic .guide-line { fill: none; stroke: #64748b; stroke-width: 1.35; stroke-dasharray: 5 3.5; opacity: 0.78; }
-  .euclid-graphic .geodesic-arc { fill: none; stroke: #0369a1; stroke-width: 2.35; stroke-linecap: round; }
-  .euclid-graphic .featured-arc { fill: none; stroke: #b45309; stroke-width: 2.75; stroke-linecap: round; }
-  .euclid-graphic .horoparallel-arc { fill: none; stroke: #059669; stroke-width: 2.3; stroke-linecap: round; }
-  .euclid-graphic .ultraparallel-arc { fill: none; stroke: #7c3aed; stroke-width: 2.25; stroke-dasharray: 7 3.5; stroke-linecap: round; }
-  .euclid-graphic .klein-chord { fill: none; stroke: #dc2626; stroke-width: 2.25; stroke-dasharray: 6 3; stroke-linecap: round; }
-  .euclid-graphic .region-fill { fill: #b45309; fill-opacity: 0.09; stroke: none; }
-  .euclid-graphic .ideal-region { fill: #7c3aed; fill-opacity: 0.08; stroke: none; }
-  .euclid-graphic .pt-interior { fill: #0369a1; stroke: #fafaf9; stroke-width: 1.6; }
-  .euclid-graphic .pt-featured { fill: #b45309; stroke: #fafaf9; stroke-width: 1.75; }
-  .euclid-graphic .pt-ideal { fill: #fafaf9; stroke: #0f172a; stroke-width: 2.0; }
-  .euclid-graphic .pt-inverse { fill: #7c3aed; stroke: #fafaf9; stroke-width: 1.7; }
-  .euclid-graphic .pt-klein { fill: #dc2626; stroke: #fafaf9; stroke-width: 1.7; }
-  .euclid-graphic .geom-label { fill: #1c1917; font-size: 13px; font-weight: 600; }
-  .euclid-graphic .geom-caption { fill: #64748b; font-size: 11.5px; font-weight: 500; }
-  </style>
-  <style>
-.euclid-graphic {
-    --svg-bg: #fafaf9;
-    --disk-fill: rgba(14, 165, 233, 0.055);
-    --ink: #1c1917;
-    --muted: #64748b;
-    --label-halo: rgba(250, 250, 249, 0.94);
-    --horizon: #0f172a;
-    --geodesic: #0369a1;
-    --featured: #b45309;
-    --horoparallel: #059669;
-    --ultraparallel: #7c3aed;
-    --klein: #dc2626;
-    --isothermal: #0284c7;
-    --guide: #64748b;
-    --poly-fill: rgba(180, 83, 9, 0.09);
-    --ideal-fill: rgba(124, 58, 237, 0.08);
-    --geom-assert: #16a34a;
-  }
-  @media (prefers-color-scheme: dark) {
-    .euclid-graphic {
-      --svg-bg: #141417;
-      --disk-fill: rgba(56, 189, 248, 0.075);
-      --ink: #f4f4f5;
-      --muted: #94a3b8;
-      --label-halo: rgba(20, 20, 23, 0.94);
-      --horizon: #e2e8f0;
-      --geodesic: #38bdf8;
-      --featured: #fbbf24;
-      --horoparallel: #34d399;
-      --ultraparallel: #c084fc;
-      --klein: #f87171;
-      --isothermal: #38bdf8;
-      --guide: #94a3b8;
-      --poly-fill: rgba(251, 191, 36, 0.11);
-      --ideal-fill: rgba(192, 132, 252, 0.11);
-      --geom-assert: #4ade80;
+    .medallion-coin {
+      --med-bg: #0d1017;
+      --med-fg: #eef2f7;
+      --med-det: #8e9db2;
+      --med-scaf: #46566c;
+      --med-gold: #d4af37;
     }
-  }
-  .euclid-graphic .svg-bg { fill: var(--svg-bg); }
-  .euclid-graphic .disk-interior { fill: var(--disk-fill); fill-opacity: 1; }
-  .euclid-graphic .horizon-circle { stroke: var(--horizon); }
-  .euclid-graphic .carrier-ghost { stroke: var(--guide); }
-  .euclid-graphic .isothermal-circle { stroke: var(--isothermal); }
-  .euclid-graphic .guide-line { stroke: var(--guide); }
-  .euclid-graphic .geodesic-arc { stroke: var(--geodesic); }
-  .euclid-graphic .featured-arc { stroke: var(--featured); }
-  .euclid-graphic .horoparallel-arc { stroke: var(--horoparallel); }
-  .euclid-graphic .ultraparallel-arc { stroke: var(--ultraparallel); }
-  .euclid-graphic .klein-chord { stroke: var(--klein); }
-  .euclid-graphic .region-fill { fill: var(--poly-fill); fill-opacity: 1; }
-  .euclid-graphic .ideal-region { fill: var(--ideal-fill); fill-opacity: 1; }
-  .euclid-graphic .pt-interior { fill: var(--geodesic); stroke: var(--svg-bg); }
-  .euclid-graphic .pt-featured { fill: var(--featured); stroke: var(--svg-bg); }
-  .euclid-graphic .pt-ideal { fill: var(--svg-bg); stroke: var(--horizon); }
-  .euclid-graphic .pt-inverse { fill: var(--ultraparallel); stroke: var(--svg-bg); }
-  .euclid-graphic .pt-klein { fill: var(--klein); stroke: var(--svg-bg); }
-  .euclid-graphic .geom-label {
-    fill: var(--ink);
-    paint-order: stroke fill;
-    stroke: var(--label-halo);
-    stroke-width: 3.6px;
-    stroke-linejoin: round;
-    user-select: none;
-  }
-  .euclid-graphic .geom-caption { fill: var(--muted); user-select: none; }
+    @media (prefers-color-scheme: light) {
+      .medallion-coin {
+        --med-bg: #f8f5ee;
+        --med-fg: #181c24;
+        --med-det: #556173;
+        --med-scaf: #9da8b8;
+        --med-gold: #b07f10;
+      }
+    }
+    body.light-mode .medallion-coin {
+      --med-bg: #f8f5ee;
+      --med-fg: #181c24;
+      --med-det: #556173;
+      --med-scaf: #9da8b8;
+      --med-gold: #b07f10;
+    }
   </style>
-  <defs>
-    <marker id="geom-tick-1" viewBox="-4 -7 8 14" refX="0" refY="0" markerWidth="8" markerHeight="14" orient="auto">
-      <line x1="0" y1="-5.5" x2="0" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-    </marker>
-    <marker id="geom-tick-2" viewBox="-6 -7 12 14" refX="0" refY="0" markerWidth="12" markerHeight="14" orient="auto">
-      <line x1="-2.2" y1="-5.5" x2="-2.2" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-      <line x1="2.2" y1="-5.5" x2="2.2" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-    </marker>
-    <marker id="geom-tick-3" viewBox="-8 -7 16 14" refX="0" refY="0" markerWidth="16" markerHeight="14" orient="auto">
-      <line x1="-4.2" y1="-5.5" x2="-4.2" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-      <line x1="0" y1="-5.5" x2="0" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-      <line x1="4.2" y1="-5.5" x2="4.2" y2="5.5" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
-    </marker>
-  </defs>
-  <rect class="svg-bg" fill="#fafaf9" x="0" y="0" width="660" height="480" rx="8"/>
-  <g class="geometry-layer" fill="none">
-    <path class="horizon-circle" data-ref="( Ex Ey )" d="M 462.63 366.99 A 282.19 282.19 0 0 0 379.98 167.45 A 282.19 282.19 0 0 0 180.44 84.79"><title>Quarter unit circle x^2 + y^2 = 1</title></path>
-    <path class="guide-line" data-ref="/ O Ex /" d="M 180.44 366.99 L 338.47 366.99 L 496.49 366.99"><title>Real axis</title></path>
-    <path class="guide-line" data-ref="/ O Ey /" d="M 180.44 366.99 L 180.44 214.6 L 180.44 62.22"><title>Imaginary/vertical axis</title></path>
-    <path class="guide-line" data-ref="/ Ey S /" d="M 180.44 84.79 L 321.53 84.79 L 462.63 84.79"/>
-    <path class="guide-line" data-ref="/ Ex S /" d="M 462.63 366.99 L 462.63 225.89 L 462.63 84.79"/>
-    <path class="geodesic-arc" data-ref="/ O S /" d="M 180.44 366.99 L 321.53 225.89 L 462.63 84.79"><title>Unit-square diagonal y = x</title></path>
-    <path class="featured-arc" data-ref="/ D Dx /" d="M 379.98 167.45 L 379.98 267.22 L 379.98 366.99"><title>Exact Dedekind cut x = sqrt(2)/2</title></path>
-    <path class="horoparallel-arc" data-ref="/ Q1 Q2 /" d="M 368.57 381.1 L 380.32 381.1 L 392.08 381.1"><title>Perceptual threshold band [2/3, 3/4] (A = B, B = C, A &lt; C)</title></path>
+  <circle cx="0.00" cy="-8.00" r="95.20" fill="var(--med-bg, #0d1017)" class="layer-disc"/>
+  <g class="layer-scaffold" stroke="var(--med-scaf, #46566c)" stroke-width="0.44" stroke-linecap="round" fill="none" opacity="0.45">
+    <circle cx="0.00" cy="-8.00" r="92.00" fill="none"/>
+    <line x1="0.00" y1="-100.00" x2="0.00" y2="84.00"/>
+    <line x1="-90.02" y1="-27.00" x2="90.02" y2="-27.00"/>
+    <line x1="-91.73" y1="-1.00" x2="91.73" y2="-1.00"/>
+    <circle cx="0.00" cy="-27.00" r="26.00" fill="none"/>
+    <circle cx="0.00" cy="-27.00" r="42.07" fill="none"/>
+    <circle cx="0.00" cy="-27.00" r="52.59" fill="none"/>
+    <circle cx="-9.50" cy="-27.00" r="10.65" fill="none"/>
+    <circle cx="11.80" cy="-27.00" r="10.65" fill="none"/>
   </g>
-  <g id="highlights"></g>
-  <g class="points-layer">
-    <circle class="pt-interior" data-ref="O" cx="180.44" cy="366.99" r="4.3"><title>O (0, 0) = (0, 0)</title></circle>
-    <circle class="pt-ideal" data-ref="Ex" cx="462.63" cy="366.99" r="4.3"><title>Eₓ (1, 0) = (1, 0)</title></circle>
-    <circle class="pt-ideal" data-ref="Ey" cx="180.44" cy="84.79" r="4.3"><title>Eᵧ (0, 1) = (0, 1)</title></circle>
-    <circle class="pt-interior" data-ref="S" cx="462.63" cy="84.79" r="4.3"><title>S (1, 1) = (1, 1)</title></circle>
-    <circle class="pt-featured" data-ref="D" cx="379.98" cy="167.45" r="4.3"><title>D (√2/2, √2/2) = (sqrt(2)/2, sqrt(2)/2)</title></circle>
-    <circle class="pt-featured" data-ref="Dx" cx="379.98" cy="366.99" r="4.3"><title>Dₓ = √2/2 = (sqrt(2)/2, 0)</title></circle>
-    <circle class="pt-inverse" data-ref="Q1" cx="368.57" cy="366.99" r="4.3"><title>Q₁ = 2/3 = (2/3, 0)</title></circle>
-    <circle class="pt-inverse" data-ref="Q2" cx="392.08" cy="366.99" r="4.3"><title>Q₂ = 3/4 = (3/4, 0)</title></circle>
+  <g class="layer-golden" stroke="var(--med-gold, #d4af37)" stroke-width="0.85" stroke-linecap="round" fill="none" opacity="0.92">
+    <circle cx="-64.00" cy="-26.00" r="13.00" fill="none"/>
+    <path d="M -64.00 -39.00 A 22.52 22.52 0 0 0 -52.74 -19.50"/>
+    <path d="M -52.74 -19.50 A 22.52 22.52 0 0 0 -75.26 -19.50"/>
+    <path d="M -75.26 -19.50 A 22.52 22.52 0 0 0 -64.00 -39.00"/>
+    <path d="M -75.78 -31.49 A 27.88 27.88 0 0 0 -52.22 -31.49"/>
+    <line x1="-64.00" y1="-39.00" x2="-64.00" y2="-13.00"/>
+    <circle cx="-64.00" cy="-39.00" r="0.80" fill="none"/>
+    <circle cx="-52.74" cy="-19.50" r="0.80" fill="none"/>
+    <circle cx="-75.26" cy="-19.50" r="0.80" fill="none"/>
+    <circle cx="-64.00" cy="-26.00" r="0.85" fill="var(--med-gold, #d4af37)"/>
+    <circle cx="64.00" cy="-26.00" r="12.80" fill="none"/>
+    <circle cx="64.00" cy="-26.00" r="7.94" fill="none"/>
+    <circle cx="64.00" cy="-32.40" r="6.40" fill="none"/>
+    <circle cx="64.00" cy="-38.80" r="0.95" fill="var(--med-gold, #d4af37)"/>
+    <circle cx="70.87" cy="-29.97" r="0.68" fill="none"/>
+    <circle cx="69.54" cy="-22.80" r="6.40" fill="none"/>
+    <circle cx="75.09" cy="-19.60" r="0.95" fill="var(--med-gold, #d4af37)"/>
+    <circle cx="64.00" cy="-18.06" r="0.68" fill="none"/>
+    <circle cx="58.46" cy="-22.80" r="6.40" fill="none"/>
+    <circle cx="52.91" cy="-19.60" r="0.95" fill="var(--med-gold, #d4af37)"/>
+    <circle cx="57.13" cy="-29.97" r="0.68" fill="none"/>
+    <circle cx="64.00" cy="-26.00" r="0.90" fill="var(--med-gold, #d4af37)"/>
   </g>
-  <g class="labels-layer">
-    <text class="geom-label" data-ref="O" x="170.44" y="384.99" text-anchor="end">O (0, 0)</text>
-    <text class="geom-label" data-ref="Ex" x="470.63" y="384.99" text-anchor="start">Eₓ (1, 0)</text>
-    <text class="geom-label" data-ref="Ey" x="170.44" y="76.79" text-anchor="end">Eᵧ (0, 1)</text>
-    <text class="geom-label" data-ref="S" x="472.63" y="76.79" text-anchor="start">S (1, 1)</text>
-    <text class="geom-label" data-ref="D" x="389.98" y="183.45" text-anchor="start">D (√2/2, √2/2)</text>
-    <text class="geom-label" data-ref="Dx" x="379.98" y="352.99" text-anchor="middle">Dₓ = √2/2</text>
-    <text class="geom-label" data-ref="Q1" x="354.57" y="388.99" text-anchor="end">Q₁ = 2/3</text>
-    <text class="geom-label" data-ref="Q2" x="408.08" y="388.99" text-anchor="start">Q₂ = 3/4</text>
-    <text class="geom-caption" x="330" y="470" text-anchor="middle">Fig. 1 — Part I (Chs. I–II): Dedekind Cut Dₓ = √2/2 Splitting the Rational Continuum vs. Perceptual Threshold [Q₁, Q₂]</text>
+  <g class="layer-detail" stroke="var(--med-det, #8e9db2)" stroke-width="0.62" stroke-linecap="round" fill="none" opacity="0.84">
+    <path d="M -25.50 -34.50 A 16.29 16.29 0 0 1 -21.80 -46.20"/>
+    <path d="M -21.80 -46.20 A 26.22 26.22 0 0 1 -2.00 -49.60"/>
+    <path d="M -2.00 -49.60 A 25.75 25.75 0 0 1 15.80 -48.00"/>
+    <path d="M 15.80 -48.00 A 9.06 9.06 0 0 1 21.50 -42.00"/>
+    <path d="M -27.50 -50.80 A 19.73 19.73 0 0 1 -18.90 -51.14"/>
+    <path d="M -18.90 -51.14 A 19.73 19.73 0 0 0 -10.30 -51.48"/>
+    <path d="M -10.30 -51.48 A 19.73 19.73 0 0 1 -1.70 -51.82"/>
+    <path d="M -1.70 -51.82 A 19.73 19.73 0 0 0 6.90 -52.16"/>
+    <path d="M 6.90 -52.16 A 19.73 19.73 0 0 1 15.50 -52.50"/>
+    <path d="M -24.00 -57.20 A 21.95 21.95 0 0 0 -14.88 -57.45"/>
+    <path d="M -14.88 -57.45 A 21.95 21.95 0 0 1 -5.75 -57.70"/>
+    <path d="M -5.75 -57.70 A 21.95 21.95 0 0 0 3.37 -57.95"/>
+    <path d="M 3.37 -57.95 A 21.95 21.95 0 0 1 12.50 -58.20"/>
+    <path d="M -32.20 -42.50 A 11.38 11.38 0 0 1 -30.40 -37.50"/>
+    <path d="M -30.40 -37.50 A 11.38 11.38 0 0 0 -28.60 -32.50"/>
+    <path d="M -28.60 -32.50 A 11.38 11.38 0 0 1 -26.80 -27.50"/>
+    <path d="M -27.40 -25.20 A 3.56 3.56 0 0 0 -32.20 -22.20"/>
+    <path d="M -32.20 -22.20 A 7.50 7.50 0 0 0 -29.50 -14.20"/>
+    <path d="M -26.20 -20.50 A 2.41 2.41 0 0 0 -27.80 -17.50"/>
+    <path d="M -18.40 -32.60 A 25.31 25.31 0 0 1 -3.00 -32.40"/>
+    <path d="M 5.80 -32.80 A 18.61 18.61 0 0 1 18.40 -33.20"/>
+    <path d="M -16.40 -28.40 A 10.45 10.45 0 0 1 -4.40 -29.00"/>
+    <path d="M -16.00 -25.80 A 13.22 13.22 0 0 0 -4.80 -26.50"/>
+    <circle cx="-9.60" cy="-26.20" r="2.00" fill="none"/>
+    <path d="M -15.20 -22.60 A 13.02 13.02 0 0 0 -5.20 -23.00"/>
+    <path d="M 5.60 -29.60 A 9.64 9.64 0 0 1 16.80 -30.20"/>
+    <path d="M 6.00 -27.20 A 12.88 12.88 0 0 0 16.40 -27.80"/>
+    <circle cx="11.60" cy="-27.40" r="1.85" fill="none"/>
+    <path d="M 6.40 -24.00 A 12.15 12.15 0 0 0 15.80 -24.60"/>
+    <path d="M -1.50 -13.60 A 3.29 3.29 0 0 1 -0.60 -16.80"/>
+    <path d="M -1.00 -25.80 A 34.87 34.87 0 0 1 -0.40 -17.00"/>
+    <path d="M 6.20 -12.80 A 4.47 4.47 0 0 0 2.60 -13.00"/>
+    <path d="M -2.60 -2.40 A 8.64 8.64 0 0 0 4.20 -2.00"/>
+    <path d="M 4.20 -2.00 A 6.00 6.00 0 0 0 8.60 -3.20"/>
+    <path d="M -24.00 -13.50 A 15.67 15.67 0 0 0 -16.20 -5.00"/>
+    <path d="M -16.20 -5.00 A 10.14 10.14 0 0 0 -9.80 -2.50"/>
+    <path d="M -19.00 -3.50 A 8.15 8.15 0 0 1 -17.67 0.93"/>
+    <path d="M -17.67 0.93 A 8.15 8.15 0 0 0 -16.33 5.37"/>
+    <path d="M -16.33 5.37 A 8.15 8.15 0 0 1 -15.00 9.80"/>
+    <path d="M -12.50 -1.80 A 9.39 9.39 0 0 0 -10.93 3.30"/>
+    <path d="M -10.93 3.30 A 9.39 9.39 0 0 1 -9.37 8.40"/>
+    <path d="M -9.37 8.40 A 9.39 9.39 0 0 0 -7.80 13.50"/>
+    <path d="M -4.80 -0.50 A 9.71 9.71 0 0 1 -3.40 4.83"/>
+    <path d="M -3.40 4.83 A 9.71 9.71 0 0 0 -2.00 10.17"/>
+    <path d="M -2.00 10.17 A 9.71 9.71 0 0 1 -0.60 15.50"/>
+    <path d="M 3.80 -0.50 A 8.66 8.66 0 0 0 4.70 4.33"/>
+    <path d="M 4.70 4.33 A 8.66 8.66 0 0 1 5.60 9.17"/>
+    <path d="M 5.60 9.17 A 8.66 8.66 0 0 0 6.50 14.00"/>
+    <path d="M 11.20 -2.50 A 7.58 7.58 0 0 1 12.00 1.50"/>
+    <path d="M 12.00 1.50 A 7.58 7.58 0 0 0 12.80 5.50"/>
+    <path d="M 12.80 5.50 A 7.58 7.58 0 0 1 13.60 9.50"/>
+    <path d="M -18.50 11.50 A 32.50 32.50 0 0 0 -4.50 22.00"/>
+    <path d="M -4.50 22.00 A 37.30 37.30 0 0 0 11.50 15.80"/>
+    <line x1="-10.80" y1="26.00" x2="-5.20" y2="25.20"/>
+    <line x1="1.40" y1="24.80" x2="7.20" y2="23.80"/>
+    <path d="M -21.00 32.00 A 43.54 43.54 0 0 0 -8.50 48.00"/>
+    <path d="M 13.80 24.50 A 96.10 96.10 0 0 1 -16.00 52.50"/>
+    <path d="M -16.00 52.50 A 92.03 92.03 0 0 1 -28.14 79.59"/>
+    <line x1="10.50" y1="31.00" x2="15.80" y2="33.80"/>
+    <circle cx="11.50" cy="63.50" r="2.00" fill="none"/>
+    <circle cx="-1.50" cy="76.50" r="2.00" fill="none"/>
+    <path d="M -52.00 34.00 A 88.33 88.33 0 0 0 -63.75 58.33"/>
+    <path d="M -40.50 42.00 A 97.26 97.26 0 0 0 -50.82 68.69"/>
+    <path d="M 36.50 24.00 A 136.30 136.30 0 0 1 51.24 68.41"/>
+    <path d="M 52.50 34.00 A 81.54 81.54 0 0 1 66.73 55.34"/>
+    <path d="M 22.50 48.00 A 97.12 97.12 0 0 1 33.98 77.49"/>
   </g>
+  <g class="layer-primary" stroke="var(--med-fg, #eef2f7)" stroke-width="1.15" stroke-linecap="round" fill="none" opacity="1.0">
+    <path d="M -34.80 -26.50 A 18.03 18.03 0 0 1 -35.20 -43.00"/>
+    <path d="M -35.20 -43.00 A 17.85 17.85 0 0 1 -25.00 -58.50"/>
+    <path d="M -25.00 -58.50 A 18.35 18.35 0 0 1 -4.50 -66.00"/>
+    <path d="M -4.50 -66.00 A 19.71 19.71 0 0 1 16.50 -59.00"/>
+    <path d="M 16.50 -59.00 A 14.89 14.89 0 0 1 22.20 -44.50"/>
+    <path d="M 22.20 -44.50 A 9.19 9.19 0 0 1 21.50 -37.50"/>
+    <path d="M -25.80 -27.50 A 5.92 5.92 0 0 0 -34.20 -28.80"/>
+    <path d="M -34.20 -28.80 A 5.41 5.41 0 0 0 -35.50 -20.50"/>
+    <path d="M -35.50 -20.50 A 7.69 7.69 0 0 0 -31.50 -12.00"/>
+    <path d="M -31.50 -12.00 A 3.82 3.82 0 0 0 -26.20 -9.80"/>
+    <path d="M -26.20 -9.80 A 2.71 2.71 0 0 0 -23.80 -12.80"/>
+    <path d="M 21.50 -42.00 A 11.71 11.71 0 0 1 21.80 -33.00"/>
+    <path d="M 21.80 -33.00 A 10.46 10.46 0 0 0 20.20 -26.50"/>
+    <path d="M 20.20 -26.50 A 11.91 11.91 0 0 1 21.20 -17.00"/>
+    <path d="M 21.20 -17.00 A 13.34 13.34 0 0 1 19.60 -7.50"/>
+    <path d="M -25.80 -34.50 A 18.32 18.32 0 0 0 -25.00 -24.50"/>
+    <path d="M -24.50 -14.00 A 16.29 16.29 0 0 0 -23.20 -4.00"/>
+    <path d="M -19.20 -31.50 A 10.32 10.32 0 0 1 -10.50 -33.20"/>
+    <path d="M -10.50 -33.20 A 10.57 10.57 0 0 1 -2.20 -31.20"/>
+    <path d="M 5.20 -31.50 A 7.32 7.32 0 0 1 12.50 -34.00"/>
+    <path d="M 12.50 -34.00 A 7.13 7.13 0 0 1 19.20 -32.20"/>
+    <path d="M -16.00 -25.80 A 8.87 8.87 0 0 1 -4.80 -26.50"/>
+    <circle cx="-9.30" cy="-26.20" r="1.00" fill="var(--med-fg, #eef2f7)"/>
+    <path d="M 6.00 -27.20 A 8.09 8.09 0 0 1 16.40 -27.80"/>
+    <circle cx="11.90" cy="-27.40" r="0.92" fill="var(--med-fg, #eef2f7)"/>
+    <path d="M 2.50 -31.20 A 54.52 54.52 0 0 0 6.50 -20.50"/>
+    <path d="M 6.50 -20.50 A 16.01 16.01 0 0 1 9.80 -14.20"/>
+    <path d="M 9.80 -14.20 A 2.68 2.68 0 0 1 7.20 -11.40"/>
+    <path d="M 7.20 -11.40 A 6.51 6.51 0 0 1 2.20 -11.60"/>
+    <path d="M 2.20 -11.60 A 3.51 3.51 0 0 1 -1.50 -13.60"/>
+    <path d="M 3.80 -9.20 A 24.77 24.77 0 0 0 -11.80 -2.50"/>
+    <path d="M 3.80 -9.20 A 15.53 15.53 0 0 1 15.50 -3.80"/>
+    <path d="M -4.80 -5.20 A 25.72 25.72 0 0 1 4.00 -4.80"/>
+    <path d="M 4.00 -4.80 A 15.73 15.73 0 0 0 10.80 -5.80"/>
+    <path d="M -23.20 -4.00 A 12.64 12.64 0 0 0 -19.80 6.20"/>
+    <path d="M -19.80 6.20 A 14.92 14.92 0 0 0 -9.50 14.20"/>
+    <path d="M -9.50 14.20 A 13.34 13.34 0 0 0 1.20 17.00"/>
+    <path d="M 1.20 17.00 A 14.27 14.27 0 0 0 13.00 12.20"/>
+    <path d="M 13.00 12.20 A 13.89 13.89 0 0 0 18.80 2.00"/>
+    <path d="M 18.80 2.00 A 13.79 13.79 0 0 0 19.60 -7.50"/>
+    <path d="M -23.80 3.20 A 11.54 11.54 0 0 0 -23.00 10.50"/>
+    <path d="M -23.00 10.50 A 28.10 28.10 0 0 0 -11.50 24.50"/>
+    <path d="M 18.20 8.00 A 21.09 21.09 0 0 1 12.50 19.50"/>
+    <path d="M -4.80 22.60 A 7.55 7.55 0 0 1 0.60 22.40"/>
+    <path d="M 0.60 22.40 A 6.02 6.02 0 0 1 0.80 27.20"/>
+    <path d="M 0.80 27.20 A 7.55 7.55 0 0 1 -4.60 27.40"/>
+    <path d="M -4.60 27.40 A 6.02 6.02 0 0 1 -4.80 22.60"/>
+    <path d="M -4.80 22.60 A 8.52 8.52 0 0 1 -12.80 23.00"/>
+    <path d="M -12.80 23.00 A 5.15 5.15 0 0 0 -11.60 29.50"/>
+    <path d="M -11.60 29.50 A 8.75 8.75 0 0 0 -4.60 27.40"/>
+    <path d="M 0.60 22.40 A 8.12 8.12 0 0 1 8.20 20.60"/>
+    <path d="M 8.20 20.60 A 4.67 4.67 0 0 1 9.00 26.80"/>
+    <path d="M 9.00 26.80 A 10.93 10.93 0 0 1 0.80 27.20"/>
+    <line x1="-11.50" y1="29.50" x2="-4.50" y2="37.50"/>
+    <line x1="-4.50" y1="37.50" x2="3.80" y2="27.50"/>
+    <path d="M -25.50 8.50 A 51.80 51.80 0 0 0 -56.50 26.50"/>
+    <path d="M -56.50 26.50 A 64.44 64.44 0 0 0 -75.27 44.89"/>
+    <path d="M 19.50 6.00 A 51.75 51.75 0 0 1 52.50 22.50"/>
+    <path d="M 52.50 22.50 A 71.57 71.57 0 0 1 75.07 45.19"/>
+    <path d="M -25.50 8.50 A 42.53 42.53 0 0 0 -28.00 30.00"/>
+    <line x1="-28.00" y1="30.00" x2="-21.20" y2="31.80"/>
+    <line x1="-21.20" y1="31.80" x2="-34.20" y2="37.50"/>
+    <path d="M -34.20 37.50 A 42.00 42.00 0 0 0 -11.50 51.80"/>
+    <path d="M 19.50 6.00 A 27.02 27.02 0 0 1 21.50 21.80"/>
+    <line x1="21.50" y1="21.80" x2="14.50" y2="23.80"/>
+    <line x1="14.50" y1="23.80" x2="24.20" y2="30.50"/>
+    <path d="M 24.20 30.50 A 78.55 78.55 0 0 1 -11.50 51.80"/>
+    <path d="M -11.50 51.80 A 89.13 89.13 0 0 1 -30.65 78.74"/>
+  </g>
+  <circle cx="0.00" cy="-8.00" r="95.20" stroke="var(--med-gold, #d4af37)" stroke-width="1.05" fill="none" opacity="0.88" class="layer-rim"/>
 </svg>

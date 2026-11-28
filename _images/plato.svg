@@ -1,136 +1,210 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 640 500" data-graphic-id="foundations-peras" role="img" aria-label="Parmenides 137e, Philebus 51c &amp; Laws VII 819d: Compass, Straight Ray &amp; 1-sqrt(2)-sqrt(3) Triad">
-  <title>Parmenides 137e, Philebus 51c &amp; Laws VII 819d: Compass, Straight Ray &amp; 1-sqrt(2)-sqrt(3) Triad</title>
-  <defs>
-    <marker id="geom-tick-1" viewBox="-4 -6 8 12" refX="0" refY="0" markerWidth="8" markerHeight="12" orient="auto">
-      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-    </marker>
-    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" orient="auto">
-      <line x1="-2" y1="-4.5" x2="-2" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="2" y1="-4.5" x2="2" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-    </marker>
-    <marker id="geom-tick-3" viewBox="-8 -6 16 12" refX="0" refY="0" markerWidth="16" markerHeight="12" orient="auto">
-      <line x1="-3.5" y1="-4.5" x2="-3.5" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-      <line x1="3.5" y1="-4.5" x2="3.5" y2="4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-    </marker>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -108 200 200" width="512" height="512" class="euclid-graphic medallion-coin">
   <style>
-.euclid-graphic {
-    --svg-bg: #fafaf9;
-    --ink: #1c1917;
-    --label-halo: rgba(250, 250, 249, 0.92);
-    --carrier: #334155;
-    --conic: #0284c7;
-    --cross: #0e7490;
-    --quad: #4338ca;
-    --pappus-even: #d97706;
-    --pappus-odd: #db2777;
-    --steiner: #7c3aed;
-    --harmonic: #059669;
-    --golden: #b45309;
-    --pt-given: #0f172a;
-    --pt-meet: #d97706;
-    --pt-steiner: #7c3aed;
-    --pt-harmonic: #059669;
-    --tri-square: #d97706;
-    --tri-circle: #0284c7;
-    --tri-diamond: #db2777;
-    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    .euclid-graphic {
-      --svg-bg: #141417;
-      --ink: #f4f4f5;
-      --label-halo: rgba(20, 20, 23, 0.92);
-      --carrier: #cbd5e1;
-      --conic: #38bdf8;
-      --cross: #38bdf8;
-      --quad: #818cf8;
-      --pappus-even: #fbbf24;
-      --pappus-odd: #f472b6;
-      --steiner: #c084fc;
-      --harmonic: #34d399;
-      --golden: #facc15;
-      --pt-given: #f8fafc;
-      --pt-meet: #fbbf24;
-      --pt-steiner: #c084fc;
-      --pt-harmonic: #34d399;
-      --tri-square: #fbbf24;
-      --tri-circle: #38bdf8;
-      --tri-diamond: #f472b6;
+    .medallion-coin {
+      --med-bg: #0d1017;
+      --med-fg: #eef2f7;
+      --med-det: #8e9db2;
+      --med-scaf: #46566c;
+      --med-gold: #d4af37;
     }
-  }
-  .euclid-graphic .bg { fill: #fafaf9; fill: var(--svg-bg, #fafaf9); }
-  .euclid-graphic .geom-circle.conic-curve { fill: none; stroke: #0284c7; stroke: var(--conic, #0284c7); stroke-width: 1.95; opacity: 0.86; }
-  .euclid-graphic .geom-line { fill: none; stroke: #334155; stroke: var(--carrier, #334155); stroke-width: 1.75; stroke-linecap: round; }
-  .euclid-graphic .carrier-line { stroke: #334155; stroke: var(--carrier, #334155); stroke-width: 2.15; opacity: 0.94; }
-  .euclid-graphic .cross-line { stroke: #0e7490; stroke: var(--cross, #0e7490); stroke-width: 1.35; stroke-opacity: 0.68; }
-  .euclid-graphic .quad-line { stroke: #4338ca; stroke: var(--quad, #4338ca); stroke-width: 1.65; stroke-opacity: 0.84; }
-  .euclid-graphic .diagonal-line { stroke-dasharray: 5 3.5; }
-  .euclid-graphic .pappus-line { stroke-width: 2.65; opacity: 0.96; }
-  .euclid-graphic .pappus-even { stroke: #d97706; stroke: var(--pappus-even, #d97706); }
-  .euclid-graphic .pappus-odd { stroke: #db2777; stroke: var(--pappus-odd, #db2777); }
-  .euclid-graphic .steiner-line { stroke: #7c3aed; stroke: var(--steiner, #7c3aed); stroke-width: 2.45; stroke-dasharray: 6 3.5; }
-  .euclid-graphic .harmonic-line { stroke: #059669; stroke: var(--harmonic, #059669); stroke-width: 2.35; }
-  .euclid-graphic .geom-segment.golden-segment { fill: none; stroke: #b45309; stroke: var(--golden, #b45309); stroke-width: 3.6; stroke-linecap: round; opacity: 0.85; }
-  .euclid-graphic .geom-segment.harmonic-segment { fill: none; stroke: #059669; stroke: var(--harmonic, #059669); stroke-width: 3.2; stroke-linecap: round; opacity: 0.78; }
-  .euclid-graphic .geom-polygon.hexagon-poly { fill: #0e7490; fill: var(--cross, #0e7490); fill-opacity: 0.05; stroke: #0e7490; stroke: var(--cross, #0e7490); stroke-width: 1.4; stroke-opacity: 0.42; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.tri-square { fill: #d97706; fill: var(--tri-square, #d97706); fill-opacity: 0.11; stroke: #d97706; stroke: var(--tri-square, #d97706); stroke-width: 1.7; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.tri-circle { fill: #0284c7; fill: var(--tri-circle, #0284c7); fill-opacity: 0.09; stroke: #0284c7; stroke: var(--tri-circle, #0284c7); stroke-width: 1.6; stroke-linejoin: round; }
-  .euclid-graphic .geom-polygon.tri-diamond { fill: #db2777; fill: var(--tri-diamond, #db2777); fill-opacity: 0.12; stroke: #db2777; stroke: var(--tri-diamond, #db2777); stroke-width: 1.9; stroke-linejoin: round; }
-  .euclid-graphic .geom-point { fill: #0f172a; fill: var(--pt-given, #0f172a); stroke: #fafaf9; stroke: var(--svg-bg, #fafaf9); stroke-width: 1.5; }
-  .euclid-graphic .meet-point { fill: #d97706; fill: var(--pt-meet, #d97706); }
-  .euclid-graphic .steiner-point { fill: #7c3aed; fill: var(--pt-steiner, #7c3aed); stroke-width: 1.9; }
-  .euclid-graphic .harmonic-point { fill: #059669; fill: var(--pt-harmonic, #059669); stroke-width: 1.8; }
-  .euclid-graphic .aux-point { opacity: 0.78; }
-  .euclid-graphic .geom-label {
-    fill: #1c1917;
-    fill: var(--ink, #1c1917);
-    font-size: 13px;
-    font-weight: 600;
-    paint-order: stroke fill;
-    stroke: #fafaf9;
-    stroke: var(--label-halo, rgba(250, 250, 249, 0.92));
-    stroke-width: 3.6px;
-    stroke-linejoin: round;
-    user-select: none;
-  }
-  .euclid-graphic .geom-label-sub { font-size: 9.8px; font-weight: 600; }
+    @media (prefers-color-scheme: light) {
+      .medallion-coin {
+        --med-bg: #f8f5ee;
+        --med-fg: #181c24;
+        --med-det: #556173;
+        --med-scaf: #9da8b8;
+        --med-gold: #b07f10;
+      }
+    }
+    body.light-mode .medallion-coin {
+      --med-bg: #f8f5ee;
+      --med-fg: #181c24;
+      --med-det: #556173;
+      --med-scaf: #9da8b8;
+      --med-gold: #b07f10;
+    }
   </style>
-  <rect class="bg" x="0" y="0" width="640" height="500" rx="6" />
-  <g id="elements">
-    <g id="graphics">
-      <circle class="geom-circle conic-curve" cx="320" cy="292.04" r="118.9" data-ref="( O C )" data-aliases="( O A ) | ( O B )" fill="none"><title>( O C ): (x - (0))^2 + (y - (0))^2 - (1) = 0</title></circle>
-      <polygon class="geom-polygon tri-square" points="320,292.04 438.9,292.04 438.9,173.14 320,173.14" data-ref="&lt; O C D B &gt;" fill="none" />
-      <polygon class="geom-polygon tri-diamond" points="320,292.04 438.9,173.14 354.83,89.06" data-ref="&lt; O D E &gt;" fill="none" />
-      <path class="geom-line quad-line" d="M 438.9 292.04 L 438.9 232.59 L 438.9 173.14" data-ref="[ C F ]" data-aliases="[ C D ] | [ D C ] | / C D /" fill="none"><title>[ C F ]: (1)*x + (0)*y + (-1) = 0</title></path>
-      <path class="geom-line quad-line" d="M 438.9 173.14 L 379.45 173.14 L 320 173.14" data-ref="[ B H ]" data-aliases="[ B D ] | [ D B ] | / B D /" fill="none"><title>[ B H ]: (0)*x + (1)*y + (-1) = 0</title></path>
-      <path class="geom-line carrier-line" d="M 201.1 292.04 L 320 292.04 L 438.9 292.04" data-ref="[ O C ]" data-aliases="[ C O ] | / O C / | [ O A ] | [ A O ] | / O A / | [ C A ] | [ A C ] | / C A /" fill="none"><title>[ O C ]: (0)*x + (1)*y + (0) = 0</title></path>
-      <path class="geom-line carrier-line" d="M 320 173.14 L 320 232.59 L 320 292.04" data-ref="[ O B ]" data-aliases="[ B O ] | / O B /" fill="none"><title>[ O B ]: (1)*x + (0)*y + (0) = 0</title></path>
-      <path class="geom-line pappus-line pappus-even" d="M 320 292.04 L 379.45 232.59 L 438.9 173.14" data-ref="[ O D ]" data-aliases="[ D O ] | / O D /" fill="none"><title>[ O D ]: (-1)*x + (1)*y + (0) = 0</title></path>
-      <path class="geom-line harmonic-line" d="M 438.9 173.14 L 396.86 131.1 L 354.83 89.06" data-ref="[ D K ]" data-aliases="[ D E ] | [ E D ] | / D E /" fill="none"><title>[ D K ]: (-1)*x + (-1)*y + (2) = 0</title></path>
-      <path class="geom-line steiner-line" d="M 320 292.04 L 337.41 190.55 L 354.83 89.06" data-ref="[ O E ]" data-aliases="[ E O ] | / O E /" fill="none"><title>[ O E ]: (-1 - sqrt(2)/2)*x + (1 - sqrt(2)/2)*y + (0) = 0</title></path>
-    </g>
-    <g id="highlights"></g>
-    <g id="points">
-      <circle class="geom-point-halo" cx="438.9" cy="292.04" r="8.7" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
-      <circle class="geom-point given-point" cx="438.9" cy="292.04" r="4.3" data-ref="C" data-latex-x="1" data-latex-y="0"><title>C = (1, 0)</title></circle>
-      <circle class="geom-point given-point" cx="201.1" cy="292.04" r="4.3" data-ref="A" data-latex-x="-1" data-latex-y="0"><title>A = (-1, 0)</title></circle>
-      <circle class="geom-point given-point" cx="320" cy="173.14" r="4.3" data-ref="B" data-latex-x="0" data-latex-y="1"><title>B = (0, 1)</title></circle>
-      <circle class="geom-point-halo" cx="438.9" cy="173.14" r="8.6" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
-      <circle class="geom-point meet-point" cx="438.9" cy="173.14" r="4.2" data-ref="D" data-latex-x="1" data-latex-y="1"><title>D = (1, 1)</title></circle>
-      <circle class="geom-point-halo" cx="354.83" cy="89.06" r="9.2" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
-      <circle class="geom-point harmonic-point" cx="354.83" cy="89.06" r="4.8" data-ref="E" data-latex-x="1 - \frac{\sqrt{2}}{2}" data-latex-y="\frac{\sqrt{2}}{2} + 1"><title>E = (1 - sqrt(2)/2, sqrt(2)/2 + 1)</title></circle>
-      <circle class="geom-point-halo" cx="320" cy="292.04" r="9.8" fill="none" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.6" />
-      <circle class="geom-point given-point steiner-point" cx="320" cy="292.04" r="5.4" data-ref="O" data-latex-x="0" data-latex-y="0"><title>O = (0, 0)</title></circle>
-    </g>
-    <g id="labels">
-      <text class="geom-label" x="433.14" y="316.6" data-ref="C">C</text>
-      <text class="geom-label" x="195.34" y="277" data-ref="A">A</text>
-      <text class="geom-label" x="314.24" y="158.1" data-ref="B">B</text>
-      <text class="geom-label" x="433.14" y="158.2" data-ref="D">D</text>
-      <text class="geom-label" x="349.07" y="73.52" data-ref="E">E</text>
-      <text class="geom-label" x="314.24" y="317.7" data-ref="O">O</text>
-    </g>
+  <circle cx="0.00" cy="-8.00" r="95.20" fill="var(--med-bg, #0d1017)" class="layer-disc"/>
+  <g class="layer-scaffold" stroke="var(--med-scaf, #46566c)" stroke-width="0.44" stroke-linecap="round" fill="none" opacity="0.45">
+    <circle cx="0.00" cy="-8.00" r="92.00" fill="none"/>
+    <line x1="0.00" y1="-100.00" x2="0.00" y2="84.00"/>
+    <line x1="10.50" y1="-99.40" x2="10.50" y2="83.40"/>
+    <line x1="-90.02" y1="-27.00" x2="90.02" y2="-27.00"/>
+    <line x1="-91.65" y1="0.00" x2="91.65" y2="0.00"/>
+    <circle cx="2.00" cy="-27.00" r="25.50" fill="none"/>
+    <circle cx="2.00" cy="-27.00" r="41.26" fill="none"/>
+    <circle cx="2.00" cy="-27.00" r="51.00" fill="none"/>
+    <circle cx="3.50" cy="-26.50" r="11.50" fill="none"/>
+    <circle cx="17.50" cy="-26.50" r="11.50" fill="none"/>
+    <circle cx="0.00" cy="12.00" r="42.00" fill="none"/>
   </g>
+  <g class="layer-golden" stroke="var(--med-gold, #d4af37)" stroke-width="0.85" stroke-linecap="round" fill="none" opacity="0.92">
+    <line x1="-52.00" y1="-76.00" x2="-52.00" y2="-22.00"/>
+    <line x1="-54.60" y1="-76.00" x2="-49.40" y2="-76.00"/>
+    <line x1="-54.40" y1="-55.37" x2="-49.60" y2="-55.37"/>
+    <line x1="-56.60" y1="-42.63" x2="-47.40" y2="-42.63"/>
+    <line x1="-54.40" y1="-29.88" x2="-49.60" y2="-29.88"/>
+    <line x1="-54.60" y1="-22.00" x2="-49.40" y2="-22.00"/>
+    <circle cx="-52.00" cy="-42.63" r="1.70" fill="none"/>
+    <circle cx="-52.00" cy="-76.00" r="1.00" fill="none"/>
+    <circle cx="-52.00" cy="-22.00" r="1.00" fill="none"/>
+    <circle cx="55.00" cy="-49.00" r="16.50" fill="none"/>
+    <line x1="55.00" y1="-65.50" x2="64.70" y2="-62.35"/>
+    <line x1="64.70" y1="-62.35" x2="70.69" y2="-54.10"/>
+    <line x1="70.69" y1="-54.10" x2="70.69" y2="-43.90"/>
+    <line x1="70.69" y1="-43.90" x2="64.70" y2="-35.65"/>
+    <line x1="64.70" y1="-35.65" x2="55.00" y2="-32.50"/>
+    <line x1="55.00" y1="-32.50" x2="45.30" y2="-35.65"/>
+    <line x1="45.30" y1="-35.65" x2="39.31" y2="-43.90"/>
+    <line x1="39.31" y1="-43.90" x2="39.31" y2="-54.10"/>
+    <line x1="39.31" y1="-54.10" x2="45.30" y2="-62.35"/>
+    <line x1="45.30" y1="-62.35" x2="55.00" y2="-65.50"/>
+    <line x1="55.00" y1="-55.30" x2="60.99" y2="-50.95"/>
+    <line x1="55.00" y1="-55.30" x2="55.00" y2="-59.20"/>
+    <line x1="55.00" y1="-59.20" x2="45.30" y2="-62.35"/>
+    <line x1="55.00" y1="-59.20" x2="64.70" y2="-62.35"/>
+    <line x1="60.99" y1="-50.95" x2="58.70" y2="-43.90"/>
+    <line x1="60.99" y1="-50.95" x2="64.70" y2="-52.15"/>
+    <line x1="64.70" y1="-52.15" x2="64.70" y2="-62.35"/>
+    <line x1="64.70" y1="-52.15" x2="70.69" y2="-43.90"/>
+    <line x1="58.70" y1="-43.90" x2="51.30" y2="-43.90"/>
+    <line x1="58.70" y1="-43.90" x2="60.99" y2="-40.75"/>
+    <line x1="60.99" y1="-40.75" x2="70.69" y2="-43.90"/>
+    <line x1="60.99" y1="-40.75" x2="55.00" y2="-32.50"/>
+    <line x1="51.30" y1="-43.90" x2="49.01" y2="-50.95"/>
+    <line x1="51.30" y1="-43.90" x2="49.01" y2="-40.75"/>
+    <line x1="49.01" y1="-40.75" x2="55.00" y2="-32.50"/>
+    <line x1="49.01" y1="-40.75" x2="39.31" y2="-43.90"/>
+    <line x1="49.01" y1="-50.95" x2="55.00" y2="-55.30"/>
+    <line x1="49.01" y1="-50.95" x2="45.30" y2="-52.15"/>
+    <line x1="45.30" y1="-52.15" x2="39.31" y2="-43.90"/>
+    <line x1="45.30" y1="-52.15" x2="45.30" y2="-62.35"/>
+  </g>
+  <g class="layer-detail" stroke="var(--med-det, #8e9db2)" stroke-width="0.62" stroke-linecap="round" fill="none" opacity="0.84">
+    <path d="M -15.10 -16.63 A 6.20 6.20 0 0 1 -14.62 -27.62"/>
+    <path d="M -15.69 -18.90 A 3.40 3.40 0 0 1 -15.20 -24.44"/>
+    <path d="M -1.39 -35.66 A 20.00 20.00 0 0 1 15.49 -36.54"/>
+    <path d="M 0.26 -32.17 A 19.50 19.50 0 0 1 16.43 -32.31"/>
+    <path d="M 2.50 -28.85 A 19.00 19.00 0 0 1 17.33 -28.08"/>
+    <path d="M -1.69 -28.51 A 9.80 9.80 0 0 1 7.64 -29.08"/>
+    <path d="M 7.32 -26.91 A 6.20 6.20 0 0 1 -0.32 -26.91"/>
+    <circle cx="3.50" cy="-26.40" r="2.20" fill="none"/>
+    <path d="M 13.34 -28.92 A 9.00 9.00 0 0 1 21.77 -28.33"/>
+    <path d="M 20.95 -26.79 A 5.60 5.60 0 0 1 14.05 -26.79"/>
+    <circle cx="17.80" cy="-26.30" r="2.00" fill="none"/>
+    <line x1="7.60" y1="-25.00" x2="9.40" y2="-12.50"/>
+    <path d="M 17.38 -13.16 A 1.80 1.80 0 0 1 15.84 -10.21"/>
+    <path d="M -4.40 -5.06 A 10.50 10.50 0 0 1 9.43 -8.77"/>
+    <path d="M 12.86 -7.62 A 8.40 8.40 0 0 1 23.92 -4.65"/>
+    <path d="M 10.01 -2.38 A 7.00 7.00 0 0 1 14.79 -2.38"/>
+    <path d="M -16.00 -34.00 A 7.79 7.79 0 0 0 -18.17 -25.33"/>
+    <path d="M -18.17 -25.33 A 7.79 7.79 0 0 1 -20.33 -16.67"/>
+    <path d="M -20.33 -16.67 A 7.79 7.79 0 0 0 -22.50 -8.00"/>
+    <path d="M -22.50 -8.00 A 7.79 7.79 0 0 1 -24.67 0.67"/>
+    <path d="M -24.67 0.67 A 7.79 7.79 0 0 0 -26.83 9.33"/>
+    <path d="M -26.83 9.33 A 7.79 7.79 0 0 1 -29.00 18.00"/>
+    <path d="M -22.50 -30.00 A 8.17 8.17 0 0 0 -26.40 -22.00"/>
+    <path d="M -26.40 -22.00 A 8.17 8.17 0 0 1 -30.30 -14.00"/>
+    <path d="M -30.30 -14.00 A 8.17 8.17 0 0 0 -34.20 -6.00"/>
+    <path d="M -34.20 -6.00 A 8.17 8.17 0 0 1 -38.10 2.00"/>
+    <path d="M -38.10 2.00 A 8.17 8.17 0 0 0 -42.00 10.00"/>
+    <path d="M -10.50 -3.00 A 5.78 5.78 0 0 1 -11.90 3.40"/>
+    <path d="M -11.90 3.40 A 5.78 5.78 0 0 0 -13.30 9.80"/>
+    <path d="M -13.30 9.80 A 5.78 5.78 0 0 1 -14.70 16.20"/>
+    <path d="M -14.70 16.20 A 5.78 5.78 0 0 0 -16.10 22.60"/>
+    <path d="M -16.10 22.60 A 5.78 5.78 0 0 1 -17.50 29.00"/>
+    <path d="M -5.50 -2.00 A 6.23 6.23 0 0 0 -6.50 4.90"/>
+    <path d="M -6.50 4.90 A 6.23 6.23 0 0 1 -7.50 11.80"/>
+    <path d="M -7.50 11.80 A 6.23 6.23 0 0 0 -8.50 18.70"/>
+    <path d="M -8.50 18.70 A 6.23 6.23 0 0 1 -9.50 25.60"/>
+    <path d="M -9.50 25.60 A 6.23 6.23 0 0 0 -10.50 32.50"/>
+    <path d="M 11.00 -2.50 A 6.26 6.26 0 0 1 10.90 4.50"/>
+    <path d="M 10.90 4.50 A 6.26 6.26 0 0 0 10.80 11.50"/>
+    <path d="M 10.80 11.50 A 6.26 6.26 0 0 1 10.70 18.50"/>
+    <path d="M 10.70 18.50 A 6.26 6.26 0 0 0 10.60 25.50"/>
+    <path d="M 10.60 25.50 A 6.26 6.26 0 0 1 10.50 32.50"/>
+    <path d="M 16.00 -4.00 A 7.15 7.15 0 0 0 15.87 4.00"/>
+    <path d="M 15.88 4.00 A 7.15 7.15 0 0 1 15.75 12.00"/>
+    <path d="M 15.75 12.00 A 7.15 7.15 0 0 0 15.62 20.00"/>
+    <path d="M 15.62 20.00 A 7.15 7.15 0 0 1 15.50 28.00"/>
+    <path d="M -2.81 31.82 A 8.50 8.50 0 0 1 -14.19 31.82"/>
+    <path d="M -71.64 -12.21 A 2.30 2.30 0 0 1 -76.10 -13.00"/>
+    <path d="M -70.67 -8.24 A 4.40 4.40 0 0 1 -78.81 -6.80"/>
+    <path d="M -73.56 29.44 A 22.00 22.00 0 0 1 -47.00 25.95"/>
+    <path d="M 22.38 33.82 A 56.20 56.20 0 0 1 -41.61 25.96"/>
+    <line x1="-1.60" y1="45.00" x2="-0.60" y2="60.00"/>
+    <line x1="0.20" y1="44.60" x2="1.40" y2="59.00"/>
+    <path d="M -17.11 79.11 A 44.00 44.00 0 0 1 -29.04 38.85"/>
+    <path d="M -8.67 79.09 A 44.00 44.00 0 0 1 -16.30 39.87"/>
+    <path d="M -14.62 46.17 A 28.00 28.00 0 0 1 -17.94 75.24"/>
+    <path d="M 44.15 71.52 A 48.00 48.00 0 0 1 42.35 37.17"/>
+    <path d="M 51.69 67.07 A 44.00 44.00 0 0 1 51.50 43.61"/>
+    <path d="M 71.85 44.50 A 34.00 34.00 0 0 1 73.22 46.62"/>
+  </g>
+  <g class="layer-primary" stroke="var(--med-fg, #eef2f7)" stroke-width="1.15" stroke-linecap="round" fill="none" opacity="1.0">
+    <path d="M -17.45 -43.56 A 25.50 25.50 0 0 1 25.75 -34.38"/>
+    <path d="M 23.33 -33.62 A 23.00 23.00 0 0 1 23.33 -16.38"/>
+    <path d="M 23.14 -20.13 A 14.50 14.50 0 0 1 22.30 -6.32"/>
+    <path d="M -2.67 -29.49 A 10.50 10.50 0 0 1 8.43 -30.27"/>
+    <path d="M -1.03 -26.33 A 6.40 6.40 0 0 1 7.78 -26.56"/>
+    <circle cx="3.80" cy="-26.40" r="1.00" fill="var(--med-fg, #eef2f7)"/>
+    <path d="M 12.49 -29.98 A 9.60 9.60 0 0 1 22.37 -29.46"/>
+    <path d="M 13.62 -26.51 A 5.80 5.80 0 0 1 21.38 -26.51"/>
+    <circle cx="18.10" cy="-26.30" r="0.95" fill="var(--med-fg, #eef2f7)"/>
+    <line x1="10.60" y1="-27.50" x2="14.80" y2="-12.50"/>
+    <path d="M 16.11 -12.87 A 2.60 2.60 0 0 1 11.24 -11.10"/>
+    <path d="M 9.52 -9.52 A 2.00 2.00 0 0 1 9.35 -13.21"/>
+    <path d="M -5.33 -6.60 A 10.20 10.20 0 0 1 8.91 -10.15"/>
+    <path d="M 13.40 -9.10 A 8.20 8.20 0 0 1 24.74 -5.85"/>
+    <path d="M 9.47 -4.08 A 7.20 7.20 0 0 1 15.33 -4.08"/>
+    <path d="M -19.50 -40.00 A 8.69 8.69 0 0 1 -22.42 -31.00"/>
+    <path d="M -22.42 -31.00 A 8.69 8.69 0 0 0 -25.33 -22.00"/>
+    <path d="M -25.33 -22.00 A 8.69 8.69 0 0 1 -28.25 -13.00"/>
+    <path d="M -28.25 -13.00 A 8.69 8.69 0 0 0 -31.17 -4.00"/>
+    <path d="M -31.17 -4.00 A 8.69 8.69 0 0 1 -34.08 5.00"/>
+    <path d="M -34.08 5.00 A 8.69 8.69 0 0 0 -37.00 14.00"/>
+    <path d="M 23.50 -34.00 A 6.93 6.93 0 0 1 24.87 -27.00"/>
+    <path d="M 24.88 -27.00 A 6.93 6.93 0 0 0 26.25 -20.00"/>
+    <path d="M 26.25 -20.00 A 6.93 6.93 0 0 1 27.62 -13.00"/>
+    <path d="M 27.63 -13.00 A 6.93 6.93 0 0 0 29.00 -6.00"/>
+    <path d="M -15.50 -4.00 A 5.58 5.58 0 0 0 -17.30 1.80"/>
+    <path d="M -17.30 1.80 A 5.58 5.58 0 0 1 -19.10 7.60"/>
+    <path d="M -19.10 7.60 A 5.58 5.58 0 0 0 -20.90 13.40"/>
+    <path d="M -20.90 13.40 A 5.58 5.58 0 0 1 -22.70 19.20"/>
+    <path d="M -22.70 19.20 A 5.58 5.58 0 0 0 -24.50 25.00"/>
+    <path d="M 3.50 -1.00 A 5.44 5.44 0 0 0 3.17 4.92"/>
+    <path d="M 3.17 4.92 A 5.44 5.44 0 0 1 2.83 10.83"/>
+    <path d="M 2.83 10.83 A 5.44 5.44 0 0 0 2.50 16.75"/>
+    <path d="M 2.50 16.75 A 5.44 5.44 0 0 1 2.17 22.67"/>
+    <path d="M 2.17 22.67 A 5.44 5.44 0 0 0 1.83 28.58"/>
+    <path d="M 1.83 28.58 A 5.44 5.44 0 0 1 1.50 34.50"/>
+    <path d="M 20.50 -5.50 A 6.49 6.49 0 0 1 20.62 1.38"/>
+    <path d="M 20.62 1.38 A 6.49 6.49 0 0 0 20.75 8.25"/>
+    <path d="M 20.75 8.25 A 6.49 6.49 0 0 1 20.88 15.12"/>
+    <path d="M 20.87 15.13 A 6.49 6.49 0 0 0 21.00 22.00"/>
+    <path d="M 9.51 32.96 A 8.50 8.50 0 0 1 -3.51 32.96"/>
+    <line x1="-79.20" y1="-37.00" x2="-80.80" y2="-21.00"/>
+    <line x1="-77.60" y1="-37.00" x2="-76.20" y2="-21.50"/>
+    <path d="M -79.20 -37.00 A 0.80 0.80 0 0 0 -77.60 -37.00"/>
+    <path d="M -73.60 -20.72 A 2.30 2.30 0 0 0 -75.17 -16.42"/>
+    <path d="M -70.51 -17.40 A 2.10 2.10 0 0 0 -72.45 -13.68"/>
+    <path d="M -70.19 -23.14 A 4.00 4.00 0 0 1 -66.67 -16.37"/>
+    <line x1="-80.80" y1="-21.00" x2="-83.50" y2="16.00"/>
+    <line x1="-69.00" y1="-15.20" x2="-66.50" y2="16.00"/>
+    <path d="M -66.39 16.01 A 9.50 9.50 0 0 1 -83.61 16.01"/>
+    <path d="M -74.94 24.60 A 38.00 38.00 0 0 1 -47.65 10.09"/>
+    <path d="M -58.01 17.51 A 26.00 26.00 0 0 1 -36.59 12.57"/>
+    <path d="M -67.85 52.77 A 34.00 34.00 0 0 1 -66.34 45.49"/>
+    <path d="M 23.70 36.09 A 59.00 59.00 0 0 1 -44.98 26.44"/>
+    <path d="M 22.75 30.83 A 53.50 53.50 0 0 1 -40.49 23.63"/>
+    <circle cx="-4.20" cy="43.20" r="2.60" fill="none"/>
+    <line x1="-5.80" y1="45.50" x2="-7.20" y2="62.50"/>
+    <line x1="-3.20" y1="45.80" x2="-3.20" y2="63.00"/>
+    <path d="M -3.21 62.67 A 2.00 2.00 0 0 1 -7.19 62.67"/>
+    <path d="M 18.90 6.38 A 63.00 63.00 0 0 1 81.76 29.36"/>
+    <path d="M 26.02 78.77 A 57.00 57.00 0 0 1 22.77 23.01"/>
+    <path d="M 35.50 75.42 A 53.00 53.00 0 0 1 32.86 30.15"/>
+    <path d="M 72.53 34.92 A 36.00 36.00 0 0 1 76.12 42.53"/>
+  </g>
+  <circle cx="0.00" cy="-8.00" r="95.20" stroke="var(--med-gold, #d4af37)" stroke-width="1.05" fill="none" opacity="0.88" class="layer-rim"/>
 </svg>
