@@ -8,7 +8,7 @@
     "title": "Geometor",
     "base_url": "https://geometor.com",
     "github_url": "https://github.com/geometor/geometor.com",
-    "emblem": "https://geometor.com/_static/logo.png"
+    "emblem": "https://geometor.com/_static/medallion.svg"
   },
   "cards": {
     "about": {
@@ -19,7 +19,7 @@
       "url": "https://geometor.com/about.html",
       "description": "GEOMETOR is created and stewarded by phi ARCHITECT.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "About"
     },
     "books/index": {
@@ -30,7 +30,7 @@
       "url": "https://geometor.com/books/",
       "description": "Live federated directory of GEOMETOR Book Codices and Mathematical Catalogs pulled directly from sister repositories via cards.json.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Books & Catalogs",
       "labels": [
         "books-and-catalogs"
@@ -44,7 +44,7 @@
       "url": "https://geometor.com/broadcasts/",
       "description": "Every proposition and triangle center in GEOMETOR is more than static ink: it is a temporal unfolding. On @geometor on YouTube, our automated rendering studio translates exact symbolic geometor.model constructions into dual-format QHD…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Broadcasts"
     },
     "catalog/index": {
@@ -55,7 +55,7 @@
       "url": "https://geometor.com/catalog/",
       "description": "Live zero-duplication card directory pulling canonical Book Codices, Projects, Shared People, and External Works directly from all 64 sister GEOMETOR repositories via cards.json.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Federated Catalog (Live Pull)",
       "labels": [
         "federated-catalog"
@@ -69,7 +69,7 @@
       "url": "https://geometor.com/changelog.html",
       "description": "Added first-class Books & Catalogs header directory (geometor.com/books/) listing all 74 working historical Book Codices across 39 author scriptoria and all 11 Mathematical Catalogs with direct treatise-level URLs.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Changelog"
     },
     "connect": {
@@ -80,7 +80,7 @@
       "url": "https://geometor.com/connect.html",
       "description": "GitHub Organization: github.com/geometor — All 23+ public repositories, symbolic engines, and Book Codex sources.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "contribute": {
@@ -91,7 +91,7 @@
       "url": "https://geometor.com/contribute.html",
       "description": "GEOMETOR welcomes thoughtful contributions from geometers, historians of mathematics and philosophy, classicists, botanists, and Python developers.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Contribute"
     },
     "foundations/circles_and_quadrance": {
@@ -102,7 +102,7 @@
       "url": "https://geometor.com/foundations/circles_and_quadrance.html",
       "description": "If a straight line projects linear extension, a circle is the locus of continuous perpendicular rotation of one point about another (G.10, G.15).",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Circles, Rotation & Quadrance"
     },
     "foundations/field_and_points": {
@@ -113,7 +113,7 @@
       "url": "https://geometor.com/foundations/field_and_points.html",
       "description": "Classical compass-and-straightedge geometry operates on a pure planar continuum using only two ideal instruments: an unmarked straightedge and a compass. Crucially, neither instrument can operate on a single isolated point—both require…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "The Planar Field & Two Starting Points"
     },
     "foundations/golden_ratio": {
@@ -124,7 +124,7 @@
       "url": "https://geometor.com/foundations/golden_ratio.html",
       "description": "Euclid defines division in extreme and mean ratio (Book VI, Def. 3) with austere precision: A straight line is said to have been cut in extreme and mean ratio when, as the whole line is to the greater segment, so is the greater to the less.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/svg/quadratic.svg",
       "image_alt": "Quadratic parabola x^2 - x - 1 = 0 and golden roots phi and 1 - phi"
     },
@@ -136,7 +136,7 @@
       "url": "https://geometor.com/foundations/",
       "description": "Before constructing 465 propositions of Euclid or 4,000 triangle centers, GEOMETOR examines the elementary primitives from which every figure arises: an unmarked planar field, two starting points, the line as linear proportion, the circle…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/svg/quadratic.svg",
       "image_alt": "Quadratic parabola x^2 - x - 1 = 0 and golden roots phi and 1 - phi"
     },
@@ -148,7 +148,7 @@
       "url": "https://geometor.com/foundations/lines_and_spreads.html",
       "description": "We are often taught to picture a line as an “infinite string of points.” Constructively, the truth is sharper:",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Lines, Proportions & Spreads"
     },
     "foundations/squaring_and_pyramids": {
@@ -159,7 +159,7 @@
       "url": "https://geometor.com/foundations/squaring_and_pyramids.html",
       "description": "Since Egyptian rope-stretchers and Greek geometers first sought a square equal in perimeter or area to a given circle, squaring the circle has stood at the threshold between algebraic constructibility and transcendental measure.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Squaring the Circle, Kepler’s Triangle & the Pyramids"
     },
     "glossary": {
@@ -170,7 +170,7 @@
       "url": "https://geometor.com/glossary.html",
       "description": "GEOMETOR’s multi-track digital scholarly format powered by photon-platform/publish, pairing synchronized source languages, formal pseudocode, executable Python, and interactive vector figures on every folio.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Glossary"
     },
     "index": {
@@ -181,7 +181,7 @@
       "url": "https://geometor.com/",
       "description": "GEOMETOR is the central portal and gateway to the interconnected semantic digital archive, symbolic software engine, and digital scriptorium investigating geometry as humanity’s most concise language for documenting nature, proportion…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/svg/vesica_to_phi.svg",
       "image_alt": "Exact symbolic construction unfolding from two starting points A and B through the Vesica Piscis and Equidistant Poles to George Odom's Golden Section G = (phi, 0)"
     },
@@ -193,7 +193,7 @@
       "url": "https://geometor.com/lineage/antiquity.html",
       "description": "GEOMETOR Edition: plato — Geometric & Mathematical Dialogues (Repo)",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Classical Antiquity: Demonstration, Elements, Conics & Projection"
     },
     "lineage/axiomatics_noetics": {
@@ -204,7 +204,7 @@
       "url": "https://geometor.com/lineage/axiomatics_noetics.html",
       "description": "GEOMETOR Edition: steiner — Die geometrischen Constructionen (1833) (Repo)",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Modern Axiomatics, Synthetic Mastery & Geometric Noetics"
     },
     "lineage/index": {
@@ -215,7 +215,7 @@
       "url": "https://geometor.com/lineage/",
       "description": "GEOMETOR does not invent a private geometry; it stands within a 2,400-year lineage of geometers, philosophers, artists, astronomers, botanists, and algebraists who recognized form and proportion as an intelligible bridge between nature…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Lineage"
     },
     "lineage/medieval_renaissance": {
@@ -226,7 +226,7 @@
       "url": "https://geometor.com/lineage/medieval_renaissance.html",
       "description": "GEOMETOR Edition: fibonacci — Liber Abaci (1202) & Practica Geometriae (1220) (Repo)",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Medieval Transmission, Renaissance Proportion & Classical Triangle Statics"
     },
     "lineage/nature_harmonics_modern": {
@@ -237,7 +237,7 @@
       "url": "https://geometor.com/lineage/nature_harmonics_modern.html",
       "description": "Naturalist, marine biologist, and scientific illustrator whose Kunstformen der Natur (Art Forms in Nature, 1899–1904) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians, diatoms…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Living Form, Harmonics & Symbolic Catalogs Today"
     },
     "log/22.348-054131": {
@@ -248,7 +248,7 @@
       "url": "https://geometor.com/log/22.348-054131.html",
       "description": "Initializing the Sphinx documentation portal for GEOMETOR.com and the golden quadratic x² - x - 1 = 0.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Welcome to GEOMETOR.com",
       "facets": {
         "date": "22.348-054131"
@@ -262,7 +262,7 @@
       "url": "https://geometor.com/log/23.324-124954/",
       "description": "Modularizing the symbolic engine into geometor.model, geometor.explorer, and geometor.divine.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Modularizing the Symbolic Engine",
       "facets": {
         "date": "23.324-124954"
@@ -276,7 +276,7 @@
       "url": "https://geometor.com/log/26.315-143000/",
       "description": "Uniting 23 repositories, multi-track Book Codices, interactive WebGL meristems, and 135+ visual broadcasts under One Language of Form.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "The Flowering of the Elementrium & Digital Scriptorium",
       "facets": {
         "date": "26.315-143000"
@@ -290,7 +290,7 @@
       "url": "https://geometor.com/log/26.316-143500/",
       "description": "Expanding GEOMETOR to 46 interconnected repositories uniting 22 classical Book Codices with one-item-per-page Symbolic Mathematical Catalogs.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Scholarly Editions & Mathematical Catalogs: The 46-Repository Canon",
       "facets": {
         "date": "26.316-143500"
@@ -304,7 +304,7 @@
       "url": "https://geometor.com/log/26.320-073000/",
       "description": "Launching the complete Books & Catalogs directory on geometor.com across 61 repositories, 74 Book Codices, 39 authors, 11 Mathematical Catalogs, and 8,400+ primary-source folio scans.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "The 61-Repository Library: 74 Working Book Codices & 11 Mathematical Catalogs",
       "facets": {
         "date": "26.320-073000"
@@ -317,7 +317,7 @@
       "title": "Chronicle",
       "url": "https://geometor.com/log/",
       "description_source": "empty",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Chronicle"
     },
     "media/index": {
@@ -328,7 +328,7 @@
       "url": "https://geometor.com/media/",
       "description": "Browse all 136 published YouTube broadcasts across Euclid’s Elements, the Encyclopedia of Triangle Centers (ETC), and Phyllotaxis—filter by language, series, or format (Widescreen / Short), and sort dynamically by publish date or title.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Media",
       "labels": [
         "media-directory"
@@ -342,7 +342,7 @@
       "url": "https://geometor.com/mission/earned_understanding.html",
       "description": "How does the human intellect—or a reasoning machine—arrive at universal, necessary geometric truth from a single constructed diagram?",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Earned Understanding & Geometric Noetics"
     },
     "mission/elementrium": {
@@ -353,7 +353,7 @@
       "url": "https://geometor.com/mission/elementrium.html",
       "description": "Across twenty-three centuries, geometry has been rewritten in dozens of mutually isolated dialects:",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "The Elementrium: One Language of Form"
     },
     "mission/index": {
@@ -364,7 +364,7 @@
       "url": "https://geometor.com/mission/",
       "description": "GEOMETOR is dedicated to exploring the ordering principles of form, proportion, and mind—beginning with the simplest compass-and-straightedge relationships on an unmarked plane and following them wherever exact deductive necessity leads.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/svg/root3-harmonics.svg",
       "image_alt": "Root-3 and Vesica Piscis harmonic field geometry"
     },
@@ -376,7 +376,7 @@
       "url": "https://geometor.com/mission/symbolic_precision.html",
       "description": "Most interactive geometry environments represent points as pairs of 64-bit IEEE-754 floating-point numbers. Within two or three nested circle-circle intersections, rounding error accumulates: three lines that ought to concur at a single…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Symbolic Precision, Quadrance & Spread"
     },
     "people/altshiller-court": {
@@ -387,7 +387,7 @@
       "url": "https://geometor.com/people/altshiller-court.html",
       "description": "Master pedagogue of modern synthetic geometry whose College Geometry (1925) systematically trains the geometer in the four-part constructive discipline (Analysis, Construction, Proof, Discussion), parsed one item per…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/altshiller-court.svg",
       "image_alt": "Nathan Altshiller-Court",
       "facets": {
@@ -411,7 +411,7 @@
       "url": "https://geometor.com/people/apollonius.html",
       "description": "“The Great Geometer,” whose Conics derived the parabola, ellipse, and hyperbola from a single oblique circular cone through symptomata of application of areas (parabole, elleipsis, hyperbole), conjugate diameters,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/apollonius.svg",
       "image_alt": "Apollonius of Perga",
       "facets": {
@@ -436,7 +436,7 @@
       "url": "https://geometor.com/people/aquinas.html",
       "description": "In Super Boetium De Trinitate (Questions 5 and 6) and his commentaries on Aristotle’s Posterior Analytics, Physics, De Anima, and Metaphysics, Aquinas articulated how mathematics stands uniquely poised between…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/aquinas.svg",
       "image_alt": "St. Thomas Aquinas",
       "facets": {
@@ -461,7 +461,7 @@
       "url": "https://geometor.com/people/archimedes.html",
       "description": "Greatest mathematician of antiquity. In Measurement of a Circle (), Quadrature of the Parabola (exact triangle ratio), On the Sphere and Cylinder ( volume and surface ratio), On Spirals, Book of Lemmas (arbelos,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/archimedes.svg",
       "image_alt": "Archimedes of Syracuse",
       "facets": {
@@ -486,7 +486,7 @@
       "url": "https://geometor.com/people/aristotle.html",
       "description": "In Posterior Analytics, Physics, De Anima, and Metaphysics IX.9 (1051a21–33), Aristotle formulated the classical theory of demonstrative science (episteme) and observed how latent geometric relations are brought from…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/aristotle.svg",
       "image_alt": "Aristotle",
       "facets": {
@@ -511,7 +511,7 @@
       "url": "https://geometor.com/people/bertrand-russell.html",
       "description": "Across An Essay on the Foundations of Geometry (1897) and Part VI (Space) of The Principles of Mathematics (1903), Bertrand Russell analyzed the philosophical relationship between projective order, Cayley–Klein…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/bertrand-russell.svg",
       "image_alt": "Bertrand Russell",
       "facets": {
@@ -535,7 +535,7 @@
       "url": "https://geometor.com/people/byrne.html",
       "description": "Civil engineer and mathematician whose 1847 Pickering edition replaced traditional lettered labels (AB, ∠ABC) with primary-colored Bauhaus-avant-la-lettre visual tokens—transforming Euclidean deduction into…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/byrne.svg",
       "image_alt": "Oliver Byrne",
       "facets": {
@@ -559,7 +559,7 @@
       "url": "https://geometor.com/people/casey.html",
       "description": "Irish geometer who bridged classical Euclid and late-nineteenth-century triangle and circle geometry, discovering Casey’s Generalized Ptolemy Theorem ( for four circles tangent to a fifth circle, providing a pure…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/casey.svg",
       "image_alt": "John Casey",
       "facets": {
@@ -583,7 +583,7 @@
       "url": "https://geometor.com/people/ceva.html",
       "description": "Milanese and Mantuan geometer who elevated Archimedes’ Law of the Lever into pure incidence geometry: by placing virtual statical weights at the vertices of a triangle (and tetrahedron), Ceva proved Ceva’s…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/ceva.svg",
       "image_alt": "Giovanni Ceva",
       "facets": {
@@ -608,7 +608,7 @@
       "url": "https://geometor.com/people/cusa.html",
       "description": "German cardinal, jurist, and philosopher whose De Docta Ignorantia (On Learned Ignorance, Book I) employed exact transsumptive mathematical symbolism to contemplate the Infinite: as radius grows without bound, the…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/cusa.svg",
       "image_alt": "Nicholas of Cusa",
       "facets": {
@@ -633,7 +633,7 @@
       "url": "https://geometor.com/people/divine.html",
       "description": "Artist and geometer who discovered one of the simplest golden section constructions in history (published as Problem E3007 in the American Mathematical Monthly, 1983, proved by H. S. M. Coxeter): joining the…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/divine.svg",
       "image_alt": "George Odom",
       "facets": {
@@ -657,7 +657,7 @@
       "url": "https://geometor.com/people/divine-2.html",
       "description": "Mathematician and master expositor whose encyclopedic portal Interactive Mathematics Miscellany and Puzzles (Cut-the-Knot) curated dozens of elegant golden section constructions discovered by Odom, Hofstetter, Tran…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/divine.png",
       "image_alt": "Alexander Bogomolny — Cut-the-Knot",
       "facets": {
@@ -681,7 +681,7 @@
       "url": "https://geometor.com/people/durer.html",
       "description": "Master printmaker and geometer of Nuremberg whose Underweysung der Messung mit dem Zirckel und Richtscheyt (1525) founded German constructive geometry: introducing parallel-projection conic sections (anticipating…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/durer.svg",
       "image_alt": "Albrecht Dürer",
       "facets": {
@@ -706,7 +706,7 @@
       "url": "https://geometor.com/people/ernst-haeckel.html",
       "description": "Naturalist, marine biologist, and scientific illustrator whose Kunstformen der Natur (Art Forms in Nature, 1899–1904) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/ernst-haeckel.svg",
       "image_alt": "Ernst Haeckel",
       "facets": {
@@ -729,7 +729,7 @@
       "url": "https://geometor.com/people/etc.html",
       "description": "Through the Encyclopedia of Triangle Centers (ETC, initiated 1994/1998 and now surpassing 53,000 centers) and the open-access journal Forum Geometricorum (founded by Paul Yiu), Clark Kimberling and collaborators…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/etc.svg",
       "image_alt": "Clark Kimberling & Forum Geometricorum",
       "facets": {
@@ -753,7 +753,7 @@
       "url": "https://geometor.com/people/euclid.html",
       "description": "Author of the thirteen books of the Elements and the 94-proposition Data (Δεδομένα), establishing the enduring deductive paradigm of plane, proportional, arithmetic, and solid geometry.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/euclid.svg",
       "image_alt": "Euclid of Alexandria",
       "facets": {
@@ -778,7 +778,7 @@
       "url": "https://geometor.com/people/euler.html",
       "description": "In St. Petersburg memoir E325 (Solutio facilis, 1765), Euler computed the exact algebraic distances among the four classical centers of any scalene triangle—discovering and proving the collinearity of the Euler Line ().",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/euler.svg",
       "image_alt": "Leonhard Euler",
       "facets": {
@@ -803,7 +803,7 @@
       "url": "https://geometor.com/people/feuerbach.html",
       "description": "In Nuremberg (Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, 1822), Feuerbach proved that the circle through the side-midpoints and altitude-feet (center , radius ) touches the incircle…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/feuerbach.svg",
       "image_alt": "Karl Wilhelm Feuerbach",
       "facets": {
@@ -828,7 +828,7 @@
       "url": "https://geometor.com/people/fibonacci.html",
       "description": "Pisan mathematician whose Liber Abaci introduced Hindu–Arabic positional arithmetic, unit-fraction decompositions, and the additive Fibonacci recurrence to Latin Europe, while his Practica Geometriae transmitted…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/fibonacci.svg",
       "image_alt": "Leonardo Pisano — Fibonacci",
       "facets": {
@@ -853,7 +853,7 @@
       "url": "https://geometor.com/people/fundamentals.html",
       "description": "Independent geometric researcher whose meticulous 353-folio manuscript archive and 59 analytical spreadsheets explore triangle concurrency, harmonic duality, circle–square proportions, and classical ratios from first…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/fundamentals.svg",
       "image_alt": "Fred W. Seelig",
       "facets": {
@@ -877,7 +877,7 @@
       "url": "https://geometor.com/people/gibert.html",
       "description": "Creator of the Catalogue of Triangle Cubics (CTC), a comprehensive classification of triangle cubics in barycentric coordinates and projective triangle geometry.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/gibert.svg",
       "image_alt": "Bernard Gibert",
       "facets": {
@@ -901,7 +901,7 @@
       "url": "https://geometor.com/people/hambidge.html",
       "description": "Artist and scholar of classical design who distinguished passive static symmetry (rational linear grids) from dynamic symmetry—proportions commensurable in square (potentia, Euclid Book X): root-, root-, and root-…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/hambidge.svg",
       "image_alt": "Jay Hambidge",
       "facets": {
@@ -925,7 +925,7 @@
       "url": "https://geometor.com/people/hans-kayser.html",
       "description": "Founder of modern Pythagorean Harmonics (Akróasis: The Theory of World Harmonics, Lehrbuch der Harmonik). Kayser investigated integer and superparticular string ratios, the lambdoma matrix, crystallographic…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/hans-kayser.svg",
       "image_alt": "Hans Kayser",
       "facets": {
@@ -948,7 +948,7 @@
       "url": "https://geometor.com/people/heron.html",
       "description": "Synthesist of Alexandrian pure proof and algorithmic engineering. In Metrica (rediscovered in 1896 in the Codex Constantinopolitanus), Heron proved Heron’s Area Formula via cyclic quadrilaterals alongside iterative…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/heron.svg",
       "image_alt": "Heron of Alexandria",
       "facets": {
@@ -973,7 +973,7 @@
       "url": "https://geometor.com/people/hilbert.html",
       "description": "In Grundlagen der Geometrie (1899), Hilbert completed Euclid’s deductive program for the modern era by making explicit the order (betweenness) and continuity postulates tacitly read off diagrams since antiquity,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/hilbert.svg",
       "image_alt": "David Hilbert",
       "facets": {
@@ -998,7 +998,7 @@
       "url": "https://geometor.com/people/hoenen.html",
       "description": "Dutch Jesuit physicist and philosopher at the Pontifical Gregorian University in Rome. In De Noetica Geometriae Origine Theoriae Cognitionis (1954), Hoenen engaged Hilbert, Russell, and non-Euclidean geometry…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/hoenen.svg",
       "image_alt": "Petrus Hoenen, S.J.",
       "facets": {
@@ -1023,7 +1023,7 @@
       "url": "https://geometor.com/people/huntley.html",
       "description": "Across The Divine Proportion (Huntley, 1970), The Golden Ratio (Livio, 2002), and The Glorious Golden Ratio (Posamentier & Lehmann, 2011), modern mathematical expositors synthesized Fibonacci matrix algebra, spira…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/huntley.svg",
       "image_alt": "H. E. Huntley, Mario Livio & Alfred S. Posamentier / Ingmar Lehmann",
       "facets": {
@@ -1047,7 +1047,7 @@
       "url": "https://geometor.com/people/",
       "description": "Browse all 50 figures across the GEOMETOR lineage—filter by source language or era, search by name or treatise, and sort by death date or name.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/altshiller-court.svg",
       "image_alt": "Nathan Altshiller-Court",
       "labels": [
@@ -1062,7 +1062,7 @@
       "url": "https://geometor.com/people/kepler.html",
       "description": "In Mysterium Cosmographicum (1596), Strena seu de Nive Sexangula (1611), and Harmonices Mundi (1619), Kepler famously declared: .. epigraph:: Kepler nested the five Platonic solids among the planetary spheres,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/kepler.svg",
       "image_alt": "Johannes Kepler",
       "facets": {
@@ -1087,7 +1087,7 @@
       "url": "https://geometor.com/people/klein.html",
       "description": "In his Erlangen Program (1872), Klein unified Euclidean, affine, elliptic, hyperbolic, inversive, and projective geometries as invariant theories of nested transformation groups. In Famous Problems of Elementary…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/klein.svg",
       "image_alt": "Felix Klein",
       "facets": {
@@ -1112,7 +1112,7 @@
       "url": "https://geometor.com/people/knott.html",
       "description": "Mathematician at the University of Surrey whose acclaimed educational corpus connected Fibonacci recurrences, Lucas identities, Pisano modular periods, Pythagorean triple generators, Zeckendorf representations,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/knott.svg",
       "image_alt": "Ron Knott — Fibonacci Numbers & the Golden Section",
       "facets": {
@@ -1136,7 +1136,7 @@
       "url": "https://geometor.com/people/lemoine.html",
       "description": "Discoverer of the Symmedian / Lemoine Point (1873) and creator of Géométrographie (La Géométrographie ou l’art des constructions géométriques, 1902)—the first quantitative operational complexity calculus (,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/lemoine.svg",
       "image_alt": "Émile Lemoine",
       "facets": {
@@ -1161,7 +1161,7 @@
       "url": "https://geometor.com/people/mascheroni.html",
       "description": "Pavian mathematician and poet whose La Geometria del Compasso (1797) proved that every Euclidean ruler-and-compass construction—including circle division and straight-line intersection—can be executed cleanly with…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/mascheroni.svg",
       "image_alt": "Lorenzo Mascheroni",
       "facets": {
@@ -1186,7 +1186,7 @@
       "url": "https://geometor.com/people/menelaus.html",
       "description": "Founder of intrinsic spherical geometry. Defining the spherical triangle formed by arcs of three great circles (Sphaerica Book I, where angle sums strictly exceed two right angles without parallel lines) and proving…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/menelaus.svg",
       "image_alt": "Menelaus of Alexandria",
       "facets": {
@@ -1212,7 +1212,7 @@
       "url": "https://geometor.com/people/nicomachus.html",
       "description": "Neo-Pythagorean philosopher whose Introductio Arithmetica codified the fourfold Quadrivium (Arithmetic, Music, Geometry, Astronomy), proved that all superparticular and superpartient ratios unfold deductively from…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/nicomachus.svg",
       "image_alt": "Nicomachus of Gerasa",
       "facets": {
@@ -1237,7 +1237,7 @@
       "url": "https://geometor.com/people/pacioli.html",
       "description": "Franciscan mathematician Luca Pacioli—steward of Piero della Francesca’s polyhedral geometry and mathematical collaborator with Leonardo da Vinci at the court of Milan—published both the encyclopedic Summa (1494) and…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/pacioli.svg",
       "image_alt": "Fra Luca Pacioli & Leonardo da Vinci",
       "facets": {
@@ -1262,7 +1262,7 @@
       "url": "https://geometor.com/people/pappus.html",
       "description": "Last great synthesist of the Alexandrian mathematical school. Across Books III–VIII of his Synagoge (Mathematical Collection), Pappus united the three classical means in one semicircle (Book III), generalized…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/pappus.svg",
       "image_alt": "Pappus of Alexandria",
       "facets": {
@@ -1287,7 +1287,7 @@
       "url": "https://geometor.com/people/pascal.html",
       "description": "At age sixteen, Pascal generalized Pappus’s two-line hexagon theorem to any six points inscribed on a non-degenerate conic (Essay pour les Coniques, 1640): opposite sides of an inscribed hexagon meet in three…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/pascal.svg",
       "image_alt": "Blaise Pascal",
       "facets": {
@@ -1312,7 +1312,7 @@
       "url": "https://geometor.com/people/pasch.html",
       "description": "Pioneer of modern axiomatic rigor whose Vorlesungen über neuere Geometrie (1882) exposed Euclid’s unstated planar order assumptions—formulating Pasch’s Axiom (a line meeting one side of a triangle and missing the…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/pasch.svg",
       "image_alt": "Moritz Pasch",
       "facets": {
@@ -1337,7 +1337,7 @@
       "url": "https://geometor.com/people/petersen.html",
       "description": "Danish geometer and graph-theorist whose 1879 handbook codified compass-and-straightedge problem solving into systematic two-locus intersection (Method of Loci) and geometric transformations (translation, rotation,…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/petersen.svg",
       "image_alt": "Julius Petersen",
       "facets": {
@@ -1361,7 +1361,7 @@
       "url": "https://geometor.com/people/phyllotaxis.html",
       "description": "Mathematician whose treatise Phyllotaxis: A Systemic Study in Plant Morphogenesis (Cambridge University Press, 1994) unified continued-fraction divergence theory, visible opposed parastichy pairs, allometric growth…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/phyllotaxis.svg",
       "image_alt": "Roger V. Jean",
       "facets": {
@@ -1385,7 +1385,7 @@
       "url": "https://geometor.com/people/piero.html",
       "description": "Master painter and mathematician of Borgo Sansepolcro whose Libellus de Quinque Corporibus Regularibus (Codex Vaticanus Urbinas latinus 632) computed exact quadratic and golden radical coordinates, reciprocal dual…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/piero.svg",
       "image_alt": "Piero della Francesca",
       "facets": {
@@ -1410,7 +1410,7 @@
       "url": "https://geometor.com/people/plato.html",
       "description": "Across Meno (doubling the square via the diagonal), Republic VI–VII (the Divided Line and the four mathematical sciences lifting the soul toward Being), and Timaeus (the harmonic World-Soul scale and construction of…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/plato.svg",
       "image_alt": "Plato",
       "facets": {
@@ -1435,7 +1435,7 @@
       "url": "https://geometor.com/people/poincare.html",
       "description": "Universal mathematician whose philosophy of geometric conventionalism traced perceptual space to Lie groups of rigid displacements and introduced the Poincaré conformal disk dictionary—translating every hyperbolic…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/poincare.svg",
       "image_alt": "Henri Poincaré",
       "facets": {
@@ -1460,7 +1460,7 @@
       "url": "https://geometor.com/people/proclus.html",
       "description": "Head (diadochus) of the Athenian Academy whose Commentary on the First Book of Euclid’s Elements preserves both Eudemus’s lost history of early Greek geometry and a profound philosophy of mathematical imagination…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/proclus.svg",
       "image_alt": "Proclus Lycius",
       "facets": {
@@ -1485,7 +1485,7 @@
       "url": "https://geometor.com/people/ptolemy.html",
       "description": "In Almagest Book I.10, Ptolemy gave antiquity’s most economical single-circle construction of both the regular decagon and regular pentagon via the Golden Section alongside Ptolemy’s Cyclic Quadrilateral Theorem ()…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/ptolemy.svg",
       "image_alt": "Claudius Ptolemy",
       "facets": {
@@ -1511,7 +1511,7 @@
       "url": "https://geometor.com/people/russell.html",
       "description": "Artist, sculptor, and natural philosopher Walter Russell and co-author Lao Russell articulated a geometric wave-field cosmogony built on the interpenetrating cube and sphere—modeling compression and expansion as…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/walter-russell.svg",
       "image_alt": "Walter Russell & Lao Russell",
       "facets": {
@@ -1535,7 +1535,7 @@
       "url": "https://geometor.com/people/staudt.html",
       "description": "Architect of pure synthetic projective geometry. In Geometrie der Lage (1847) and Beiträge (1857), von Staudt liberated projective space from metric length by defining the fourth harmonic point purely via the…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/staudt.svg",
       "image_alt": "Karl Georg Christian von Staudt",
       "facets": {
@@ -1560,7 +1560,7 @@
       "url": "https://geometor.com/people/steiner.html",
       "description": "Swiss synthetic geometer whose 1833 Berlin treatise proved the Poncelet–Steiner Theorem: given a single fixed circle and its center drawn once on the plane, every Euclidean ruler-and-compass construction can be…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/steiner.svg",
       "image_alt": "Jakob Steiner",
       "facets": {
@@ -1585,7 +1585,7 @@
       "url": "https://geometor.com/people/thompson.html",
       "description": "Scottish biologist, mathematician, and classical scholar whose On Growth and Form (1917) revealed physical forces and geometric invariance across living structures: Plateau’s and minimal-surface junctions, Maraldi’s…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/thompson.svg",
       "image_alt": "Sir D'Arcy Wentworth Thompson",
       "facets": {
@@ -1609,7 +1609,7 @@
       "url": "https://geometor.com/people/wildberger.html",
       "description": "Author of Divine Proportions: Rational Trigonometry to Universal Geometry (2005). By replacing distance with quadrance and transcendental angle with spread , Wildberger stripped trigonometry of infinite power series…",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/wildberger.svg",
       "image_alt": "Norman J. Wildberger",
       "facets": {
@@ -1633,7 +1633,7 @@
       "url": "https://geometor.com/projects/core.html",
       "description": "The symbolic core provides the mathematical substrate on which every GEOMETOR construction, verification script, and studio broadcast runs—paired with structured catalogs of golden constructions and open-source geometric proving engines.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/model.svg",
       "image_alt": "GEOMETOR model featured construction"
     },
@@ -1645,7 +1645,7 @@
       "url": "https://geometor.com/projects/elementrium.html",
       "description": "Pillar II recasts foundational mathematical treatises and modern synthetic canons into interactive Book Codices (for public-domain treatises) and Mathematical Catalogs (for modern research archives), where historical prose, formal…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/euclid.svg",
       "image_alt": "GEOMETOR euclid featured construction"
     },
@@ -1657,7 +1657,7 @@
       "url": "https://geometor.com/projects/",
       "description": "Live federated medallion directory of all 64 GEOMETOR repositories pulled directly from sister cards.json manifests.",
       "description_source": "meta",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/model.svg",
       "image_alt": "GEOMETOR model featured construction",
       "labels": [
@@ -1672,7 +1672,7 @@
       "url": "https://geometor.com/projects/living_geometry.html",
       "description": "Nature makes visible what symbolic algebra proves: when growing primordia emerge sequentially from an apical meristem, when soap films and bee cells minimize surface energy, and when chambered shells expand by self-similar gnomons, the…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/phyllotaxis.png",
       "image_alt": "GEOMETOR phyllotaxis featured construction"
     },
@@ -1684,7 +1684,7 @@
       "url": "https://geometor.com/projects/reasoning.html",
       "description": "Can a machine reason like a geometer—observing only a handful of visual transformations, abstracting the underlying invariant law, and expressing it as an exact, verifiable program rather than a statistical pixel guess?",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "V. Machine Reasoning & Program Synthesis"
     },
     "projects/scriptorium": {
@@ -1695,7 +1695,7 @@
       "url": "https://geometor.com/projects/scriptorium.html",
       "description": "To understand what geometric objects are and how the mind knows their necessity, Pillar III publishes critical multi-language Book Codices of the seventeen thinkers and traditions that shaped the philosophy, harmonic theory, aesthetics…",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/plato.svg",
       "image_alt": "GEOMETOR plato featured construction"
     },
@@ -1707,7 +1707,7 @@
       "url": "https://geometor.com/usage/",
       "description": "You can explore all GEOMETOR Book Codices and WebGL laboratories directly in your browser without installing anything, or install the symbolic Python libraries locally to construct models, verify invariants, and scan for golden sections.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Quickstart"
     },
     "usage/installation": {
@@ -1718,7 +1718,7 @@
       "url": "https://geometor.com/usage/installation.html",
       "description": "GEOMETOR packages target modern Python 3.13+ and recommend uv for fast, reproducible virtual environments.",
       "description_source": "fallback",
-      "emblem": "https://geometor.com/_static/logo.png",
+      "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Installation & Workspace Setup"
     }
   },
