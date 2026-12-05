@@ -61,6 +61,7 @@ GEOMETOR_SISTERS = (
     "menelaus",
     "model",
     "nicomachus",
+    "orders",
     "pacioli",
     "pappus",
     "pascal",
@@ -168,6 +169,22 @@ def _load_central_shelf_meta() -> dict[str, dict]:
 
 
 card_site_meta = _load_central_shelf_meta()
+card_site_meta.setdefault(
+    "orders",
+    {
+        "kinds": ["Catalogs"],
+        "book_kind": "Catalog",
+        "topics": ["Proportion", "Construction", "Euclidean"],
+        "languages": [],
+        "project_description": (
+            "Exact symbolic SymPy and geometor.model canons of geometric order — "
+            "deductive, proportional, symmetry/polyhedral, and constructive hierarchies "
+            "under the five-organization Orders Protocol v1.0."
+        ),
+        "github_url": "https://github.com/geometor/orders",
+        "works": {},
+    },
+)
 
 if "autoapi.extension" in extensions:
     extensions.remove("autoapi.extension")
