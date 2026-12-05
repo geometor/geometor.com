@@ -132,6 +132,22 @@ Curates the master bibliographic census, typographic grid, cover geometry, and p
 
 ----
 
+``orders`` — Geometric Orders (*Orders Protocol v1.0*)
+------------------------------------------------------
+
+* **Live Catalog**: `geometor.github.io/orders <https://geometor.github.io/orders/>`_
+* **Repository**: `github.com/geometor/orders <https://github.com/geometor/orders>`_
+
+.. image:: ../_static/heroes/orders.svg
+   :alt: Exact Symbolic Dynamic Symmetry Root-Rectangle and Golden Section Ladder
+   :target: https://geometor.github.io/orders/
+   :width: 280px
+   :align: right
+
+Distills the mathematical orders underlying architecture (`phiarchitect/orders <https://phiarchitect.github.io/orders/>`_) and information (`photon-platform/orders <https://photon-platform.github.io/orders/>`_) into 100% exact symbolic ``SymPy`` algebra and straightedge-and-compass ``geometor.model`` canons spanning deductive hierarchies, dynamic-symmetry proportional ladders, symmetry/polyhedral orders, and constructive hierarchies.
+
+----
+
 ``animations`` & ``trees`` — Proportional Studies & Monotone Tree Layouts
 -------------------------------------------------------------------------
 
