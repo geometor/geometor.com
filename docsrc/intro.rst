@@ -12,7 +12,7 @@ GEOMETOR
 
 When we watch a botanical meristem pack florets at the golden angle, examine crystal lattices, or trace projective collineations, one foundational question recurs: *How do the simplest axiomatic relationships unfold into the full complexity of form and mind?*
 
-Across **sixty-five interconnected repositories**, GEOMETOR recasts 2,400 years of classical treatises, projective and rational geometry, natural morphogenesis, epistemological philosophy, and machine reasoning into **one consistent, exact symbolic grammar**—uniting two complementary modes of work:
+Across **sixty-four interconnected repositories**, GEOMETOR recasts 2,400 years of classical treatises, projective and rational geometry, natural morphogenesis, epistemological philosophy, and machine reasoning into **one consistent, exact symbolic grammar**—uniting two complementary modes of work:
 
 * **Scholarly Editions (*72 Book Codices · 39 Authors*)**: Multi-language critical editions of public-domain works (*Greek, Latin, Italian, German, French, and English*) paired with over **8,900 tracked primary-source folio scans** and calibrated ``.euclid-graphic`` SVGs.
 * **Mathematical Catalogs (*13 Compendia*)**: One-item-per-page symbolic catalogs documenting the dependency graphs, golden constructions, triangle centers, triangle cubics, polyhedra, rational trigonometry laws, Fibonacci identities, geometric orders, and proving engines of modern mathematics (``elements``, ``etc``, ``gibert``, ``wildberger``, ``fundamentals``, ``divine``, ``polyhedra``, ``knott``, ``huntley``, ``livio``, ``posamentier``, ``codes``, ``orders``) with full scholarly citation.
@@ -20,7 +20,7 @@ Across **sixty-five interconnected repositories**, GEOMETOR recasts 2,400 years 
 .. admonition:: Browse the Complete Digital Scriptorium & Symbolic Catalogs
    :class: note
 
-   Explore all **72 working Book Codices** (direct links to every treatise across all 39 authors) and **13 Mathematical Catalogs** in the :doc:`Books & Catalogs Directory <books/index>`, or view the full 65-repository architecture in :doc:`Projects <projects/index>`.
+   Explore all **72 working Book Codices** (direct links to every treatise across all 39 authors) and **13 Mathematical Catalogs** in the :doc:`Books & Catalogs Directory <books/index>`, or view the full 64-repository architecture in :doc:`Projects <projects/index>`.
 
 ----
 
@@ -75,7 +75,7 @@ One Language of Form: Method & Principles
 Key Projects Across Five Pillars
 --------------------------------
 
-*(See the complete list of all 72 historical treatises and 13 catalogs in* :doc:`Books & Catalogs <books/index>` *, or all 65 repositories in* :doc:`Projects <projects/index>` *.)*
+*(See the complete list of all 72 historical treatises and 13 catalogs in* :doc:`Books & Catalogs <books/index>` *, or all 64 repositories in* :doc:`Projects <projects/index>` *.)*
 
 I. The Symbolic Core, Discovery & Archive Architecture
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -84,7 +84,7 @@ I. The Symbolic Core, Discovery & Archive Architecture
 * `explorer <https://geometor.github.io/explorer/>`_ (`GitHub <https://github.com/geometor/explorer>`_): Interactive SVG workbench, symbolic CLI, scrubbable construction timeline, and publication sheet exporter.
 * `divine <https://geometor.github.io/divine/>`_ (`GitHub <https://github.com/geometor/divine>`_ · `PyPI <https://pypi.org/project/geometor-divine/>`_): Automated golden-section & harmonic-range scanner paired with a **Catalog** of *Cut-the-Knot* golden ratio constructions (`constructions/ <https://geometor.github.io/divine/constructions/>`_).
 * `polyhedra <https://geometor.github.io/polyhedra/>`_ (`GitHub <https://github.com/geometor/polyhedra>`_): Exact 3D symbolic **Catalog** of Platonic, Archimedean, Catalan, and Kepler–Poinsot solids alongside Leonardo da Vinci's 1509 polyhedral plates.
-* `codes <https://geometor.github.io/codes/>`_ · `orders <https://geometor.github.io/orders/>`_ · `elementarium <https://geometor.github.io/elementarium/>`_ · `press <https://geometor.github.io/press/>`_ · `animations <https://geometor.github.io/animations/>`_ · `trees <https://geometor.github.io/trees/>`_: Theorem-proving engine **Catalog**, exact symbolic **Geometric Orders** (*Orders Protocol v1.0*), 100,000-year optical bootstrap archive, Digital Scriptorium Press shelf, proportional studies, and monotone planar tree layouts.
+* `codes <https://geometor.github.io/codes/>`_ · `orders <https://geometor.github.io/orders/>`_ · `elementarium <https://geometor.github.io/elementarium/>`_ · `animations <https://geometor.github.io/animations/>`_ · `trees <https://geometor.github.io/trees/>`_: Theorem-proving engine **Catalog**, exact symbolic **Geometric Orders** (*Orders Protocol v1.0*), 100,000-year optical bootstrap archive, proportional studies, and monotone planar tree layouts.
 
 II. The Unfolding Canon (*The Elementrium* & Constructive Geometry)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

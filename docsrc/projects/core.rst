@@ -116,22 +116,6 @@ Investigates 100,000-year knowledge preservation on fused-silica optical plates:
 
 ----
 
-``press`` — Digital Scriptorium Press & Master Shelf
-----------------------------------------------------
-
-* **Documentation**: `geometor.github.io/press <https://geometor.github.io/press/>`_
-* **Repository**: `github.com/geometor/press <https://github.com/geometor/press>`_
-
-.. image:: ../_static/heroes/press.jpg
-   :alt: GEOMETOR press featured construction
-   :target: https://geometor.github.io/press/
-   :width: 280px
-   :align: right
-
-Curates the master bibliographic census, typographic grid, cover geometry, and print-edition specifications across the GEOMETOR Digital Scriptorium.
-
-----
-
 ``orders`` — Geometric Orders (*Orders Protocol v1.0*)
 ------------------------------------------------------
 

@@ -1,7 +1,6 @@
 from pathlib import Path
 import json
 import sys
-import urllib.request
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
@@ -73,7 +72,6 @@ GEOMETOR_SISTERS = (
     "poincare",
     "polyhedra",
     "posamentier",
-    "press",
     "proclus",
     "ptolemy",
     "seer",
@@ -92,12 +90,13 @@ card_sites["constructions"] = "https://geometor.github.io/animations"
 
 
 def _load_central_shelf_meta() -> dict[str, dict]:
-    """Load central GEOMETOR taxonomy & descriptions from `press/resources/shelf.json`
-    (local sibling first, live HTTPS fallback for CI)."""
+    """Load public GEOMETOR taxonomy & descriptions from local sibling
+    `press/resources/shelf.json` or the sanitized public snapshot in
+    `docsrc/_static/data/taxonomy.json` (used during GitHub Actions CI)."""
     shelf_data = None
     local_candidates = (
         Path(__file__).resolve().parents[2] / "press" / "resources" / "shelf.json",
-        Path(__file__).resolve().parents[2] / "press" / "docsrc" / "_static" / "shelf.json",
+        Path(__file__).resolve().parent / "_static" / "data" / "taxonomy.json",
     )
     for cand in local_candidates:
         if cand.is_file():
@@ -107,15 +106,7 @@ def _load_central_shelf_meta() -> dict[str, dict]:
             except (OSError, json.JSONDecodeError):
                 pass
     if shelf_data is None:
-        try:
-            req = urllib.request.Request(
-                "https://geometor.github.io/press/_static/shelf.json",
-                headers={"User-Agent": "geometor-portal/shelf"},
-            )
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                shelf_data = json.loads(resp.read().decode("utf-8"))
-        except Exception:
-            return {}
+        return {}
 
     topics_def = shelf_data.get("topics") or {}
     kind_labels = {
@@ -127,7 +118,7 @@ def _load_central_shelf_meta() -> dict[str, dict]:
     meta: dict[str, dict] = {}
     for entry in shelf_data.get("catalog") or []:
         repo_slug = str(entry.get("repo") or "").strip()
-        if not repo_slug or repo_slug == "geometor.com":
+        if not repo_slug or repo_slug in ("geometor.com", "press"):
             continue
         raw_kinds = [str(k).strip().lower() for k in (entry.get("kinds") or []) if str(k).strip()]
         kinds_disp = [kind_labels.get(k, k.title()) for k in raw_kinds]

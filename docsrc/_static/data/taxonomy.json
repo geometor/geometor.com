@@ -1,0 +1,1500 @@
+{
+  "topics": {
+    "euclidean": {
+      "title": "Euclidean"
+    },
+    "construction": {
+      "title": "Construction"
+    },
+    "triangle": {
+      "title": "Triangle"
+    },
+    "conics": {
+      "title": "Conics"
+    },
+    "polyhedra": {
+      "title": "Polyhedra"
+    },
+    "proportion": {
+      "title": "Proportion"
+    },
+    "nature": {
+      "title": "Nature"
+    },
+    "knowledge": {
+      "title": "Knowledge"
+    },
+    "logic": {
+      "title": "Logic"
+    },
+    "computation": {
+      "title": "Computation"
+    }
+  },
+  "catalog": [
+    {
+      "repo": "hoenen",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "logic"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Petrus Hoenen, S.J. • The Noetics of Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "de_noetica_geometriae",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "euclid",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "euclidean",
+        "construction",
+        "logic"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Euclid of Alexandria • Elements, Data • semantic digital archive",
+      "works": [
+        {
+          "slug": "heath",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "elements",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "euclidean",
+        "construction",
+        "logic"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Elements 2.0 • Constructive G-Index (G.1–G.601) of Euclid's Elements • semantic digital archive",
+      "works": [
+        {
+          "slug": "elements2",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pacioli",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "polyhedra"
+      ],
+      "languages": [
+        "Italian",
+        "German",
+        "English"
+      ],
+      "description": "Fra Luca Pacioli • On the Divine Proportion, Summary of Arithmetic & Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "de_divina_proportione",
+          "languages": [
+            "Italian",
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "divine",
+      "kinds": [
+        "catalogs",
+        "modules"
+      ],
+      "topics": [
+        "proportion",
+        "construction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Divine Proportion • Golden Ratio Discovery Engine & Constructions • semantic digital archive",
+      "works": [
+        {
+          "slug": "constructions",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "etc",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "triangle"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Encyclopedia of Triangle Centers • Clark Kimberling's X(1)–X(53144) • semantic digital archive",
+      "works": [
+        {
+          "slug": "centers",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "altshiller-court",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "euclidean",
+        "triangle"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Nathan Altshiller-Court • College Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "college_geometry",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "plato",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "polyhedra",
+        "proportion"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Plato • Meno, Theaetetus, Republic, Timaeus, Dialogues on Measure • semantic digital archive",
+      "works": [
+        {
+          "slug": "loci_mathematici",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "casey",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "euclidean",
+        "triangle"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "John Casey • A Sequel to the First Six Books of the Elements of Euclid • semantic digital archive",
+      "works": [
+        {
+          "slug": "sequel_to_euclid",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "lemoine",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "construction"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "description": "Émile Lemoine • Geometrography • semantic digital archive",
+      "works": [
+        {
+          "slug": "geometrographie",
+          "languages": [
+            "French",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "knott",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Ron Knott • Fibonacci Numbers, Golden Section & Wythoff Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "walter-russell",
+      "github_repo": "russell",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "nature",
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Walter & Lao Russell • Home Study Course, Wave-Field Cosmogony • semantic digital archive",
+      "works": [
+        {
+          "slug": "cosmogony",
+          "languages": [
+            "English"
+          ]
+        },
+        {
+          "slug": "home_study_course",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "fundamentals",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "euclidean",
+        "construction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Fred W. Seelig • Fundamentals of Constructive Geometry (F.1–F.55) • semantic digital archive",
+      "works": [
+        {
+          "slug": "topics",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "bertrand-russell",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "logic"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Bertrand Russell • Foundations of Geometry, Principles of Mathematics (Space) • semantic digital archive",
+      "works": [
+        {
+          "slug": "foundations_of_geometry",
+          "languages": [
+            "English"
+          ]
+        },
+        {
+          "slug": "principles_of_mathematics",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "wildberger",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "logic",
+        "triangle"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Norman J. Wildberger • Divine Proportions & Rational Trigonometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "topics",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "aristotle",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "logic"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Aristotle • Organon, Posterior Analytics, Physics, De Anima, Metaphysics • semantic digital archive",
+      "works": [
+        {
+          "slug": "loci_geometrici",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "hilbert",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "logic",
+        "euclidean"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "David Hilbert • Foundations of Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "grundlagen",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "proclus",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "euclidean",
+        "knowledge"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Proclus Diadochus • Commentary on the First Book of Euclid's Elements • semantic digital archive",
+      "works": [
+        {
+          "slug": "in_euclidem",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "aquinas",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "logic"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "St. Thomas Aquinas • On the Trinity, Summa Theologiae & Aristotelian Commentaries • semantic digital archive",
+      "works": [
+        {
+          "slug": "scientia_mathematica",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "codes",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "logic",
+        "computation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Geometric Codes • Theorem-Proving Engines & Symbolic Grammars • semantic digital archive",
+      "works": [
+        {
+          "slug": "codes",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "menelaus",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "triangle"
+      ],
+      "languages": [
+        "Greek",
+        "Latin",
+        "English"
+      ],
+      "description": "Menelaus of Alexandria • Spherics • semantic digital archive",
+      "works": [
+        {
+          "slug": "sphaerica",
+          "languages": [
+            "Greek",
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pappus",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "construction",
+        "euclidean"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Pappus of Alexandria • Mathematical Collection • semantic digital archive",
+      "works": [
+        {
+          "slug": "synagoge",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "phyllotaxis",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "nature",
+        "proportion",
+        "computation"
+      ],
+      "description": "Phyllotaxis • Golden-angle botanical morphogenesis & 2D/3D WebGL studios",
+      "works": [
+        {
+          "slug": "phyllotaxis",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "byrne",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "euclidean",
+        "construction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Oliver Byrne • The First Six Books of the Elements of Euclid (Coloured Diagrams) • semantic digital archive",
+      "works": [
+        {
+          "slug": "coloured_euclid",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "heron",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "polyhedra",
+        "nature",
+        "construction"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Heron of Alexandria • Metrica, Definitions, Catoptrics, On the Dioptra • semantic digital archive",
+      "works": [
+        {
+          "slug": "metrica",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "thompson",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "nature",
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Sir D'Arcy Wentworth Thompson • On Growth and Form • semantic digital archive",
+      "works": [
+        {
+          "slug": "on_growth_and_form",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "durer",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "construction",
+        "polyhedra"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Albrecht Dürer • Instruction in Measurement • semantic digital archive",
+      "works": [
+        {
+          "slug": "underweysung",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "apollonius",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "construction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Apollonius of Perga • Conics, Reconstructed Analytic Works • semantic digital archive",
+      "works": [
+        {
+          "slug": "conics",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "archimedes",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "polyhedra",
+        "nature"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Archimedes of Syracuse • Circle, Parabola, Equilibrium, Sphere & Spirals, Lemmas, Arenarius, The Method • semantic digital archive",
+      "works": [
+        {
+          "slug": "works",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "poincare",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "logic"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "description": "Henri Poincaré • Science and Hypothesis • semantic digital archive",
+      "works": [
+        {
+          "slug": "science_et_hypothese",
+          "languages": [
+            "French",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "staudt",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "logic"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Karl Georg Christian von Staudt • Geometry of Position, Contributions to the Geometry of Position • semantic digital archive",
+      "works": [
+        {
+          "slug": "geometrie_der_lage",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "fibonacci",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "construction"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Leonardo Pisano (Fibonacci) • The Book of Calculation, Practice of Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "practica_geometriae",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "nicomachus",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "knowledge"
+      ],
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "description": "Nicomachus of Gerasa • Introduction to Arithmetic • semantic digital archive",
+      "works": [
+        {
+          "slug": "introductio_arithmetica",
+          "languages": [
+            "Greek",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "feuerbach",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "triangle"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Karl Wilhelm Feuerbach • Properties of Remarkable Points of the Rectilinear Triangle • semantic digital archive",
+      "works": [
+        {
+          "slug": "nine_point_trilogy",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "petersen",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "construction"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Julius Petersen • Methods and Theories for Geometrical Constructions • semantic digital archive",
+      "works": [
+        {
+          "slug": "methods_and_theories",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "kepler",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "polyhedra",
+        "proportion",
+        "nature"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Johannes Kepler • Cosmographic Mystery, Six-Cornered Snowflake, Harmony of the World • semantic digital archive",
+      "works": [
+        {
+          "slug": "strena",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        },
+        {
+          "slug": "mysterium_harmonices",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "ptolemy",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics",
+        "nature"
+      ],
+      "languages": [
+        "Greek",
+        "Latin",
+        "English"
+      ],
+      "description": "Claudius Ptolemy • The Almagest, Planisphere • semantic digital archive",
+      "works": [
+        {
+          "slug": "almagest_planisphaerium",
+          "languages": [
+            "Greek",
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "klein",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "logic",
+        "conics",
+        "construction"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Felix Klein • Erlangen Program, Famous Problems of Elementary Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "erlangen_elementary",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "ceva",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "triangle",
+        "conics"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Giovanni Ceva • On Straight Lines Mutually Intersecting • semantic digital archive",
+      "works": [
+        {
+          "slug": "de_lineis_rectis",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "trees",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "construction",
+        "computation"
+      ],
+      "description": "Constructive Dependency Trees • Stern–Brocot & monotone planar tree drawings",
+      "works": [
+        {
+          "slug": "stern_brocot_trees",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "model",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "construction",
+        "computation"
+      ],
+      "description": "Symbolic Geometry Model • Exact SymPy compass-and-straightedge construction engine",
+      "works": [
+        {
+          "slug": "symbolic_manual",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "explorer",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "construction",
+        "computation"
+      ],
+      "description": "Geometry Explorer • Interactive SVG workbench and symbolic construction CLI"
+    },
+    {
+      "repo": "seer",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "logic",
+        "computation"
+      ],
+      "description": "SEER • Multi-agent Python program-synthesis engine for abstract visual reasoning (ARC-AGI)"
+    },
+    {
+      "repo": "seer_navigator",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "computation"
+      ],
+      "description": "SEER Navigator • Textual TUI browser for inspecting SEER reasoning sessions and trials"
+    },
+    {
+      "repo": "seer_sessions",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "logic",
+        "computation"
+      ],
+      "description": "SEER Sessions • Empirical archive of 8,514 ARC-AGI reasoning trials • semantic digital archive",
+      "works": [
+        {
+          "slug": "seer_observatory",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "cusa",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "knowledge",
+        "proportion"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Nicholas of Cusa • On Learned Ignorance, On Mathematical Complements • semantic digital archive",
+      "works": [
+        {
+          "slug": "de_docta_ignorantia",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        },
+        {
+          "slug": "de_mathematicis_complementis",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "piero",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "polyhedra"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Piero della Francesca • On the Five Regular Bodies • semantic digital archive",
+      "works": [
+        {
+          "slug": "quinque_corporibus",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pascal",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "conics"
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "description": "Blaise Pascal • Essay on Conics • semantic digital archive",
+      "works": [
+        {
+          "slug": "essay_coniques_1640",
+          "languages": [
+            "French",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pasch",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "logic"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Moritz Pasch • Lectures on Modern Geometry • semantic digital archive",
+      "works": [
+        {
+          "slug": "vorlesungen_1882",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "euler",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "triangle",
+        "construction"
+      ],
+      "languages": [
+        "Latin",
+        "English"
+      ],
+      "description": "Leonhard Euler • An Easy Solution of Certain Very Difficult Geometric Problems • semantic digital archive",
+      "works": [
+        {
+          "slug": "solutio_facilis_1765",
+          "languages": [
+            "Latin",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "mascheroni",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "construction"
+      ],
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "description": "Lorenzo Mascheroni • The Geometry of the Compass • semantic digital archive",
+      "works": [
+        {
+          "slug": "geometria_del_compasso",
+          "languages": [
+            "Italian",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "steiner",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "construction",
+        "conics"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "description": "Jakob Steiner • Geometrical Constructions • semantic digital archive",
+      "works": [
+        {
+          "slug": "constructionen_1833",
+          "languages": [
+            "German",
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "levels",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "euclidean",
+        "construction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Levels • Constructive geometry challenge levels & round-robin studies • semantic digital archive",
+      "works": [
+        {
+          "slug": "levels",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "polyhedra",
+      "kinds": [
+        "catalogs",
+        "modules"
+      ],
+      "topics": [
+        "polyhedra",
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Polyhedra • Platonic, Archimedean, Keplerian Solids & Leonardo Plates • semantic digital archive",
+      "works": [
+        {
+          "slug": "solids",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "gibert",
+      "kinds": [
+        "catalogs",
+        "people",
+        "modules"
+      ],
+      "topics": [
+        "triangle",
+        "conics"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Bernard Gibert • Catalogue of Triangle Cubics (CTC) & SymPy toolkit • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "heptadecagon",
+      "kinds": [
+        "catalogs",
+        "modules"
+      ],
+      "topics": [
+        "construction",
+        "euclidean"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Heptadecagon (17-gon) • Exact Symbolic Constructions (Richmond, Carlyle, Mascheroni) & Gaussian Radical Tower • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "huntley",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "nature"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "H. E. Huntley • The Divine Proportion • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "livio",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Mario Livio • The Golden Ratio & Myth Triage • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "posamentier",
+      "kinds": [
+        "catalogs",
+        "people"
+      ],
+      "topics": [
+        "proportion"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Posamentier & Lehmann • The Glorious Golden Ratio • semantic digital archive",
+      "works": [
+        {
+          "slug": "catalog",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "hambidge",
+      "kinds": [
+        "books",
+        "people"
+      ],
+      "topics": [
+        "proportion",
+        "nature"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "Jay Hambidge • The Elements of Dynamic Symmetry • semantic digital archive",
+      "works": [
+        {
+          "slug": "dynamic_symmetry",
+          "languages": [
+            "English"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "catalog",
+      "kinds": [
+        "catalogs"
+      ],
+      "topics": [
+        "computation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "description": "GEOMETOR Catalog • Shared prosopography, bibliography & glossary Card registry • semantic digital archive"
+    },
+    {
+      "repo": "constructions",
+      "github_repo": "animations",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "construction",
+        "proportion",
+        "computation"
+      ],
+      "description": "Geometric Animations • Proportional golden-section studies & root lattices"
+    },
+    {
+      "repo": "elementarium",
+      "kinds": [
+        "modules"
+      ],
+      "topics": [
+        "euclidean",
+        "computation"
+      ],
+      "description": "Elementarium • Zero-context optical bootstrap & 100,000-year geometric archive"
+    },
+    {
+      "repo": "phiarchitect/GOR-9",
+      "works": [
+        {
+          "slug": "gor9_operator_manual",
+          "languages": [
+            "en"
+          ]
+        }
+      ]
+    }
+  ]
+}
