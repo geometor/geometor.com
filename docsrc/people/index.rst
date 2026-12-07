@@ -2,6 +2,10 @@
 :order: 7
 :nav_title: People
 :breadcrumb_title: People
+:kicker: 50 Thinkers · 2,400 Years
+:topics: Antiquity, Renaissance, Modern
+:card_image: _static/heroes/archimedes.svg
+:description: Geometers, philosophers, artists, and naturalists across the GEOMETOR lineage — from Plato and Euclid to Hilbert and Wildberger.
 
 .. _people-directory:
 

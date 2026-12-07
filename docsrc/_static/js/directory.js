@@ -260,7 +260,21 @@
       });
   }
 
+  function revealHeroConstruction() {
+    var heroSvg = document.querySelector('svg[data-graphic="vesica_to_phi"]');
+    if (!heroSvg) return;
+    if (new URLSearchParams(window.location.search).has("step")) return;
+    var gi = window.GeometorInteractive;
+    if (gi && gi.stepState && Array.isArray(gi.stepState.steps) && gi.stepState.steps.length) {
+      gi.setStep(gi.stepState.steps.length, { smooth: false });
+      return;
+    }
+    var allBtn = document.querySelector(".geom-step-all");
+    if (allBtn) allBtn.click();
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".geometor-directory[data-kind]").forEach(initDirectory);
+    revealHeroConstruction();
   });
 })();

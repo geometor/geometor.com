@@ -2,7 +2,10 @@
 :order: 3
 :nav_title: Projects
 :breadcrumb_title: Projects
-:description: Live federated medallion directory of all 64 public GEOMETOR repositories pulled directly from sister cards.json manifests.
+:kicker: 64 Open-Source Repositories
+:topics: Atlas, Medallions, SymPy
+:card_image: _static/medallion.svg
+:description: Searchable medallion atlas of all 64 public GEOMETOR repositories pulled live from cards.json.
 
 .. _projects-directory:
 
