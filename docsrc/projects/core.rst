@@ -22,8 +22,8 @@ The symbolic core provides the mathematical substrate on which every GEOMETOR co
 ``geometor.model`` implements compass-and-straightedge geometry in pure symbolic algebra (`SymPy <https://www.sympy.org/>`_):
 
 * **Exact Primitives & Closed-Form 2D Intersections**: Points, infinite lines ``[ A B ]``, circles ``( A B )``, segments ``/ A B /``, polygons ``< A B C >``, wedges, and polynomial loci—with fast closed-form algebraic intersection deduplication and scoped subconstructions.
-* **Rational & Projective Invariants (`invariants.py`)**: Exact symbolic ``quadrance``, ``line_spread``, ``vertex_spread``, ``cross``, ``cross_ratio``, and ``is_harmonic`` verification without transcendental rounding error.
-* **Constructive Proof & Ancestral DAGs (`proof.py`, `ancestors.py`)**: Every derived point records the exact ancestral chain of givens, lines, and circles required to construct it, paired with ``@proposition`` deductive step ledgers and JSON serialization.
+* **Rational & Projective Invariants** (``invariants.py``): Exact symbolic ``quadrance``, ``line_spread``, ``vertex_spread``, ``cross``, ``cross_ratio``, and ``is_harmonic`` verification without transcendental rounding error.
+* **Constructive Proof & Ancestral DAGs** (``proof.py``, ``ancestors.py``): Every derived point records the exact ancestral chain of givens, lines, and circles required to construct it, paired with ``@proposition`` deductive step ledgers and JSON serialization.
 
 ----
 

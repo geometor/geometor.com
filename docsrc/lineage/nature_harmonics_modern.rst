@@ -58,9 +58,9 @@ Across *The Divine Proportion* (Huntley, 1970), *The Golden Ratio* (Livio, 2002)
 George Odom (1941–2010)
 -----------------------
 
-* **Featured on**: :doc:`../index` (*Interactive Hero Construction*) · `divine — Golden Ratio Catalog <https://geometor.github.io/divine/constructions/>`_
+* **GEOMETOR Catalog**: `divine — Golden Ratio Catalog <https://geometor.github.io/divine/constructions/>`_
 
-Artist and geometer who discovered one of the simplest golden section constructions in history (published as Problem E3007 in the *American Mathematical Monthly*, 1983, proved by H. S. M. Coxeter): joining the midpoints :math:`A` and :math:`B` of two sides of an equilateral triangle and extending :math:`[A B]` to its circumcircle cuts the chord in **Extreme and Mean Ratio** :math:`\phi`—the exact climax of the Vesica-to-:math:`\phi` figure on the threshold of ``geometor.com``.
+Artist and geometer who discovered one of the simplest golden section constructions in history (published as Problem E3007 in the *American Mathematical Monthly*, 1983, proved by H. S. M. Coxeter): joining the midpoints :math:`A` and :math:`B` of two sides of an equilateral triangle and extending :math:`[A B]` to its circumcircle cuts the chord in **Extreme and Mean Ratio** :math:`\phi`.
 
 ----
 

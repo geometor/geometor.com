@@ -225,6 +225,10 @@ def build_media() -> list[dict[str, Any]]:
             m_g = re.search(r"G\.\d+", str(prop_id) + " " + str(yp))
             if m_g:
                 codex_url = f"https://geometor.github.io/elements/elements2/{m_g.group(0)}/"
+        elif repo == "etc":
+            m_etc = re.search(r"/etc/centers/c-\d+-\d+/x-0*(\d+)/?$", str(codex_url))
+            if m_etc:
+                codex_url = f"https://geometor.github.io/etc/centers/explore.html#X_{int(m_etc.group(1))}"
 
         uploads = data.get("uploads", {})
         for fmt_key, fmt_label, title_key in (
