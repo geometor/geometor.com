@@ -50,6 +50,6 @@ Below is a complete, runnable Python script using ``SymPy`` and ``geometor.model
 Interactive Workbench & Discovery
 ---------------------------------
 
-* **Visual Exploration (`explorer`)**: Launch the interactive SVG workbench and CLI via `geometor/explorer <https://geometor.github.io/explorer/>`_.
-* **Golden Ratio Scanning (`divine`)**: Pass any constructed ``Model`` into `geometor/divine <https://geometor.github.io/divine/>`_ to detect all collinear golden sections, golden chains, and harmonic quadruples automatically.
-* **Publishing Book Codices (`publish`)**: All GEOMETOR documentation repositories build from ``docsrc/`` into ``docs/`` via ``publish build`` (`photon-platform/publish <https://github.com/photon-platform/publish>`_).
+* **Visual Exploration** (``explorer``): Launch the interactive SVG workbench and CLI via `geometor/explorer <https://geometor.github.io/explorer/>`_.
+* **Golden Ratio Scanning** (``divine``): Pass any constructed ``Model`` into `geometor/divine <https://geometor.github.io/divine/>`_ to detect all collinear golden sections, golden chains, and harmonic quadruples automatically.
+* **Publishing Book Codices** (``publish``): All GEOMETOR documentation repositories build from ``docsrc/`` into ``docs/`` via ``publish build`` (`photon-platform/publish <https://github.com/photon-platform/publish>`_).

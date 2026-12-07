@@ -197,3 +197,69 @@ body.light-mode .geometor-svg,
   max-height: none;
   overflow-y: visible;
 }
+
+.geom-yt-preview {
+  position: relative;
+  display: block;
+  margin: 1.25rem 0 1.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: #111114;
+  text-decoration: none;
+  aspect-ratio: 16 / 9;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.geom-yt-preview:hover {
+  border-color: rgba(232, 184, 90, 0.8);
+  transform: translateY(-2px);
+}
+
+.geom-yt-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.92;
+  transition: opacity 0.18s ease;
+}
+
+.geom-yt-preview:hover img {
+  opacity: 1;
+}
+
+.geom-yt-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 4.2rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  background: rgba(15, 15, 18, 0.82);
+  border: 1.5px solid rgba(232, 184, 90, 0.9);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  padding-left: 0.2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.geom-yt-preview:hover .geom-yt-play {
+  background: rgba(232, 184, 90, 0.95);
+  color: #111114;
+}
+
+.geom-yt-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(transparent, rgba(10, 10, 14, 0.9));
+  color: #f8fafc;
+  font-size: 0.92rem;
+}

@@ -103,7 +103,7 @@
       "title": "Connect",
       "url": "https://geometor.com/connect.html",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "GitHub Organization: github.com/geometor — All 23+ public repositories, symbolic engines, and Book Codex sources.",
+      "description": "GitHub Organization: github.com/geometor — All 64 public repositories, symbolic engines, and Book Codex sources.",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Connect"
@@ -381,7 +381,7 @@
       "title": "Media",
       "url": "https://geometor.com/media/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Browse all 136 published YouTube broadcasts across Euclid’s Elements, the Encyclopedia of Triangle Centers (ETC), and Phyllotaxis—filter by language, series, or format (Widescreen / Short), and sort dynamically by publish date or title.",
+      "description": "Browse all 136 published YouTube broadcasts across Euclid’s Elements (Book I) and the Encyclopedia of Triangle Centers (ETC)—filter by language, series, or format (Widescreen / Short), and sort dynamically by publish date or title.",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Media",

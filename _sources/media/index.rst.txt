@@ -10,7 +10,7 @@ Media
 
 .. rubric:: Interactive Catalog of GEOMETOR Broadcasts & Visual Proofs
 
-Browse all **136 published YouTube broadcasts** across *Euclid's Elements*, the *Encyclopedia of Triangle Centers (ETC)*, and *Phyllotaxis*—filter by **language**, **series**, or **format** (*Widescreen* / *Short*), and sort dynamically by **publish date** or **title**.
+Browse all **136 published YouTube broadcasts** across *Euclid's Elements* (Book I) and the *Encyclopedia of Triangle Centers (ETC)*—filter by **language**, **series**, or **format** (*Widescreen* / *Short*), and sort dynamically by **publish date** or **title**.
 
 .. raw:: html
 

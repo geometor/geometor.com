@@ -18,7 +18,7 @@ Ways to Contribute
    Report diplomatic transcription errata, folio alignment notes, `:g:` diagram bindings, or commentary improvements across our primary Book Codices (`euclid <https://github.com/geometor/euclid>`_, `proclus <https://github.com/geometor/proclus>`_, `aristotle <https://github.com/geometor/aristotle>`_, `aquinas <https://github.com/geometor/aquinas>`_, `pacioli <https://github.com/geometor/pacioli>`_, `hilbert <https://github.com/geometor/hilbert>`_, `bertrand-russell <https://github.com/geometor/bertrand-russell>`_, `hoenen <https://github.com/geometor/hoenen>`_, `altshiller-court <https://github.com/geometor/altshiller-court>`_).
 
 3. **Core Engineering Principles**
-   - **Exact Symbolic Algebra**: Use exact ``SymPy`` expressions (`sp.Rational`, `sp.sqrt`, algebraic roots) rather than floating-point approximations for geometric truth tests.
-   - **Clean Python 3.13 & ``uv``**: Format and lint with ``ruff`` and include ``pytest`` verification for algebraic assertions.
+   - **Exact Symbolic Algebra**: Use exact ``SymPy`` expressions (``sp.Rational``, ``sp.sqrt``, algebraic roots) rather than floating-point approximations for geometric truth tests.
+   - **Clean Python 3.13 & uv**: Format and lint with ``ruff`` and include ``pytest`` verification for algebraic assertions.
 
-To start a conversation or propose an idea before opening a pull request, visit `GEOMETOR GitHub Discussions <https://github.com/orgs/geometor/discussions>`_.
+To start a conversation or propose an idea before opening a pull request, open an issue in `GEOMETOR Issues <https://github.com/geometor/geometor.com/issues>`_.
