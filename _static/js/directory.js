@@ -261,7 +261,7 @@
   }
 
   function revealHeroConstruction() {
-    var heroSvg = document.querySelector('svg[data-graphic="vesica_to_phi"]');
+    var heroSvg = document.querySelector('svg[data-graphic-id$="vesica_golden_chain"]');
     if (!heroSvg) return;
     if (new URLSearchParams(window.location.search).has("step")) return;
     var gi = window.GeometorInteractive;

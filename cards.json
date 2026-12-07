@@ -225,8 +225,8 @@
       "description": "Beginning from two points in an empty field, GEOMETOR unites 100% exact symbolic algebra (SymPy), 72+ multi-track Book Codices, and 13 executable Mathematical Catalogs across 64 open-source repositories.",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image": "https://geometor.com/_static/svg/vesica_to_phi.svg",
-      "image_alt": "Exact symbolic construction unfolding from two starting points A and B through the Vesica Piscis and Equidistant Poles to George Odom's Golden Section G = (phi, 0)"
+      "image": "https://geometor.com/_static/svg/vesica_golden_chain.svg",
+      "image_alt": "Exact symbolic Vesica Piscis Golden Harmonic Chain rendered in Explorer math space, extending from given points A and B through circles (A D), (B C), (E F), (F E), (E I), and (F J) to form the highlighted 8-point palindromic golden chain S — I — E — P — Q — F — J — T down the center axis [ E F ]"
     },
     "lineage/antiquity": {
       "id": "lineage/antiquity",

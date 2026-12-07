@@ -158,3 +158,42 @@
   font-size: 0.84rem;
   font-weight: 500;
 }
+
+/* Unified GeometorStage hero guardrails:
+   1. Keep construction circles unfilled when highlighted by GeometorInteractive.
+   2. Ensure Light Theme tokens override .geometor-svg dark defaults cleanly.
+   3. Show all 5 concise hero steps without internal scroll clipping. */
+.geometor-svg [data-layer="elements"] circle.geom-highlight-active,
+.geometor-svg [data-layer="elements"] circle.geom-assert-active,
+.geometor-svg [data-layer="elements"] circle.geom-coincide-active,
+.geometor-svg #elements circle.geom-highlight-active,
+.geometor-svg #elements circle.geom-assert-active,
+.geometor-svg #elements circle.geom-coincide-active {
+  fill: none !important;
+  stroke-width: 3.5 !important;
+}
+
+body.light-mode .geometor-stage,
+body.light-mode .geometor-svg,
+[data-theme="light"] .geometor-stage,
+[data-theme="light"] .geometor-svg {
+  --geom-bg: #ffffff;
+  --geom-canvas-bg: #ffffff;
+  --geom-fg: #18181b;
+  --geom-muted: #71717a;
+  --geom-border: #d4d4d8;
+  --geom-point-stroke: #ffffff;
+  --geom-label-halo: #ffffff;
+  --geom-line: #666666;
+  --geom-circle: #ff00cc;
+  --geom-given: #009900;
+  --geom-given-label: #009900;
+  --geom-golden: #b07f10;
+  --geom-golden-dim: rgba(204, 153, 0, 0.14);
+  --geom-select: #00a8b5;
+}
+
+.is-home-page .geom-steps-viewport {
+  max-height: none;
+  overflow-y: visible;
+}
