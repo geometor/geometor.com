@@ -10,28 +10,28 @@ GEOMETOR
 
 Beginning from **two points in an empty field**, **GEOMETOR** unites **100% exact symbolic algebra** (`SymPy <https://www.sympy.org/>`_), **72+ multi-track Book Codices**, and **13 executable Mathematical Catalogs** across **64 open-source repositories**.
 
-.. picture:: _static/svg/vesica_to_phi.svg
-   :alt: Exact symbolic construction unfolding from two starting points A and B through the Vesica Piscis and Equidistant Poles to George Odom's Golden Section G = (phi, 0)
+.. picture:: _static/svg/vesica_golden_chain.svg
+   :alt: Exact symbolic Vesica Piscis Golden Harmonic Chain rendered in Explorer math space, extending from given points A and B through circles (A D), (B C), (E F), (F E), (E I), and (F J) to form the highlighted 8-point palindromic golden chain S — I — E — P — Q — F — J — T down the center axis [ E F ]
 
 .. step:: given
 
-   :g:`A <vesica_to_phi:A>`, :g:`B <vesica_to_phi:B>` — Unit measure :g:`/ A B / <vesica_to_phi:/ A B />` on baseline :g:`[ A B ] <vesica_to_phi:[ A B ]>`.
+   :g:`A <vesica_golden_chain:A>`, :g:`B <vesica_golden_chain:B>` — Starting points on baseline :g:`[ A B ] <vesica_golden_chain:[ A B ]>`.
 
 .. step:: construct
 
-   :fn:`circle <G.15>`\ (:g:`A <vesica_to_phi:A>`, :g:`B <vesica_to_phi:B>`) and :fn:`circle <G.15>`\ (:g:`B <vesica_to_phi:B>`, :g:`A <vesica_to_phi:A>`) sweep the **Vesica Piscis**.
+   :g:`( A B ) <vesica_golden_chain:( A B )>`, :g:`( B A ) <vesica_golden_chain:( B A )>` sweep the **Vesica Piscis** → :g:`C <vesica_golden_chain:C>`, :g:`D <vesica_golden_chain:D>`, poles :g:`E <vesica_golden_chain:E>`, :g:`F <vesica_golden_chain:F>`, axis :g:`[ E F ] <vesica_golden_chain:[ E F ]>`.
 
 .. step:: intersect
 
-   :g:`( A B ) <vesica_to_phi:( A B )>` ∩ :g:`( B A ) <vesica_to_phi:( B A )>` → :g:`C <vesica_to_phi:C>`, :g:`C′ <vesica_to_phi:D>` — Equilateral triangle :g:`< A B C > <vesica_to_phi:< A B C >>` and axis :g:`[ C C′ ] <vesica_to_phi:[ C D ]>`.
+   :g:`( A D ) <vesica_golden_chain:( A D )>`, :g:`( B C ) <vesica_golden_chain:( B C )>` ∩ :g:`[ E F ] <vesica_golden_chain:[ E F ]>` → :g:`I <vesica_golden_chain:I>`, :g:`J <vesica_golden_chain:J>` — **Golden Section** (:math:`|EF|/|IE| = \phi`).
 
 .. step:: construct
 
-   Enlarged frame :g:`< C′ P Q > <vesica_to_phi:< D P Q >>`, circumcenter :g:`O <vesica_to_phi:O>`, and circumcircle :g:`( O C′ ) <vesica_to_phi:( O D )>`.
+   :g:`( E F ) <vesica_golden_chain:( E F )>`, :g:`( F E ) <vesica_golden_chain:( F E )>` → :g:`S <vesica_golden_chain:S>`, :g:`T <vesica_golden_chain:T>`; :g:`( E I ) <vesica_golden_chain:( E I )>`, :g:`( F J ) <vesica_golden_chain:( F J )>` → :g:`P <vesica_golden_chain:P>`, :g:`Q <vesica_golden_chain:Q>`.
 
 .. step:: conclude
 
-   :g:`( O C′ ) <vesica_to_phi:( O D )>` ∩ :g:`[ A B ] <vesica_to_phi:[ A B ]>` → :g:`G <vesica_to_phi:G>` — :eq:`Extreme and Mean Ratio <vesica_to_phi:/ A G / = vesica_to_phi:/ A B / = vesica_to_phi:/ B G />`, :math:`\phi = \frac{1 + \sqrt{5}}{2}`.
+   **Harmonic Chain** :g:`S — I — E — P — Q — F — J — T <vesica_golden_chain:/ S I E /; vesica_golden_chain:/ I E P /; vesica_golden_chain:/ E P Q /; vesica_golden_chain:/ P Q F /; vesica_golden_chain:/ Q F J /; vesica_golden_chain:/ F J T />` — 6 linked golden sections (flow ``<>><<>``, ratio :math:`\phi`).
 
 ----
 
