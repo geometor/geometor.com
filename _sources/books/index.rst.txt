@@ -2,7 +2,10 @@
 :order: 2
 :nav_title: Books & Catalogs
 :breadcrumb_title: Books & Catalogs
-:description: Live federated directory of GEOMETOR Book Codices and Mathematical Catalogs pulled directly from sister repositories via cards.json.
+:kicker: 72+ Codices · 13 Catalogs
+:topics: Codices, Catalogs, Multi-Track
+:card_image: _static/heroes/euclid.svg
+:description: 72+ multi-track scholarly Book Codices and 13 Mathematical Catalogs — filterable by kind, topic, and language.
 
 .. _books-and-catalogs:
 

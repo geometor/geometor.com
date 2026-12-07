@@ -30,10 +30,19 @@
       "title": "Books & Catalogs",
       "url": "https://geometor.com/books/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Live federated directory of GEOMETOR Book Codices and Mathematical Catalogs pulled directly from sister repositories via cards.json.",
+      "hero_kicker": "72+ Codices · 13 Catalogs",
+      "description": "72+ multi-track scholarly Book Codices and 13 Mathematical Catalogs — filterable by kind, topic, and language.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
+      "image": "https://geometor.com/_static/heroes/euclid.svg",
       "image_alt": "Books & Catalogs",
+      "facets": {
+        "topics": [
+          "Codices",
+          "Catalogs",
+          "Multi-Track"
+        ]
+      },
       "labels": [
         "books-and-catalogs"
       ]
@@ -45,10 +54,20 @@
       "title": "Broadcasts",
       "url": "https://geometor.com/broadcasts/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Every proposition and triangle center in GEOMETOR is more than static ink: it is a temporal unfolding. On @geometor on YouTube, our automated rendering studio translates exact symbolic geometor.model constructions into dual-format QHD…",
-      "description_source": "fallback",
+      "hero_kicker": "135+ QHD Visual Proofs",
+      "description": "135+ dual-format 2560x1440 QHD propositions and vertical Shorts on @geometor with harmonic cues.",
+      "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image_alt": "Broadcasts"
+      "image": "https://geometor.com/_static/geom-banner.png",
+      "image_alt": "Broadcasts",
+      "facets": {
+        "topics": [
+          "YouTube",
+          "QHD",
+          "Elements",
+          "ETC"
+        ]
+      }
     },
     "catalog/index": {
       "id": "catalog/index",
@@ -145,11 +164,20 @@
       "title": "Foundations",
       "url": "https://geometor.com/foundations/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Before constructing 465 propositions of Euclid or 4,000 triangle centers, GEOMETOR examines the elementary primitives from which every figure arises: an unmarked planar field, two starting points, the line as linear proportion, the circle…",
-      "description_source": "fallback",
+      "hero_kicker": "First Principles",
+      "description": "From two points on an unmarked plane to lines, circles, rational spreads, quadrance, and the Golden Ratio.",
+      "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image": "https://geometor.com/_static/svg/quadratic.svg",
-      "image_alt": "Quadratic parabola x^2 - x - 1 = 0 and golden roots phi and 1 - phi"
+      "image": "https://geometor.com/_static/svg/root3-harmonics.svg",
+      "image_alt": "Foundations",
+      "facets": {
+        "topics": [
+          "Field",
+          "Spread",
+          "Quadrance",
+          "Phi"
+        ]
+      }
     },
     "foundations/lines_and_spreads": {
       "id": "foundations/lines_and_spreads",
@@ -194,7 +222,7 @@
       "title": "GEOMETOR",
       "url": "https://geometor.com/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "GEOMETOR is the central portal and gateway to the interconnected semantic digital archive, symbolic software engine, and digital scriptorium investigating geometry as humanity’s most concise language for documenting nature, proportion…",
+      "description": "Beginning from two points in an empty field, GEOMETOR unites 100% exact symbolic algebra (SymPy), 72+ multi-track Book Codices, and 13 executable Mathematical Catalogs across 64 open-source repositories.",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/svg/vesica_to_phi.svg",
@@ -392,11 +420,19 @@
       "title": "Mission",
       "url": "https://geometor.com/mission/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "GEOMETOR is dedicated to exploring the ordering principles of form, proportion, and mind—beginning with the simplest compass-and-straightedge relationships on an unmarked plane and following them wherever exact deductive necessity leads.",
-      "description_source": "fallback",
+      "hero_kicker": "Exact Symbolic Method",
+      "description": "Gather knowledge, uncover exact algebraic patterns without floating-point drift, and share mathematical wonder openly.",
+      "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image": "https://geometor.com/_static/svg/root3-harmonics.svg",
-      "image_alt": "Root-3 and Vesica Piscis harmonic field geometry"
+      "image": "https://geometor.com/_static/svg/quadratic.svg",
+      "image_alt": "Root-3 and Vesica Piscis harmonic field geometry",
+      "facets": {
+        "topics": [
+          "Noetics",
+          "SymPy",
+          "Open Archive"
+        ]
+      }
     },
     "mission/symbolic_precision": {
       "id": "mission/symbolic_precision",
@@ -1104,11 +1140,19 @@
       "title": "People",
       "url": "https://geometor.com/people/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Browse all 50 figures across the GEOMETOR lineage—filter by source language or era, search by name or treatise, and sort by death date or name.",
-      "description_source": "fallback",
+      "hero_kicker": "50 Thinkers · 2,400 Years",
+      "description": "Geometers, philosophers, artists, and naturalists across the GEOMETOR lineage — from Plato and Euclid to Hilbert and Wildberger.",
+      "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image": "https://geometor.com/_static/medallions/altshiller-court.svg",
-      "image_alt": "Nathan Altshiller-Court",
+      "image": "https://geometor.com/_static/heroes/archimedes.svg",
+      "image_alt": "People",
+      "facets": {
+        "topics": [
+          "Antiquity",
+          "Renaissance",
+          "Modern"
+        ]
+      },
       "labels": [
         "people-directory"
       ]
@@ -1740,11 +1784,19 @@
       "title": "Projects",
       "url": "https://geometor.com/projects/",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Live federated medallion directory of all 64 public GEOMETOR repositories pulled directly from sister cards.json manifests.",
+      "hero_kicker": "64 Open-Source Repositories",
+      "description": "Searchable medallion atlas of all 64 public GEOMETOR repositories pulled live from cards.json.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image": "https://geometor.com/_static/heroes/model.svg",
-      "image_alt": "GEOMETOR model featured construction",
+      "image": "https://geometor.com/_static/medallion.svg",
+      "image_alt": "Projects",
+      "facets": {
+        "topics": [
+          "Atlas",
+          "Medallions",
+          "SymPy"
+        ]
+      },
       "labels": [
         "projects-directory"
       ]
