@@ -6,7 +6,7 @@
 :languages: French, English
 :site_url: https://geometor.github.io/pascal/
 :github_url: https://github.com/geometor/pascal
-:excerpt: At age sixteen, Pascal generalized Pappus's two-line hexagon theorem to any six points inscribed on a non-degenerate conic (Essay pour les Coniques, 1640): opposite sides of an inscribed hexagon meet in three…
+:excerpt: French mathematician and philosopher who at age sixteen generalized Pappus's hexagon theorem to arbitrary conics (Essay pour les Coniques, 1640): opposite sides of an inscribed hexagon meet in three collinear points.
 
 Blaise Pascal
 =============
@@ -14,7 +14,7 @@ Blaise Pascal
 .. image:: /_static/medallions/pascal.svg
    :alt: Blaise Pascal
 
-At age sixteen, Pascal generalized Pappus's two-line hexagon theorem to any six points inscribed on a non-degenerate conic (Essay pour les Coniques, 1640): opposite sides of an inscribed hexagon meet in three…
+French mathematician and philosopher who at age sixteen generalized Pappus's hexagon theorem to arbitrary conics (Essay pour les Coniques, 1640): opposite sides of an inscribed hexagon meet in three collinear points.
 
 * **GEOMETOR Website**: `Blaise Pascal <https://geometor.github.io/pascal/>`_
 * **GitHub Repository**: `github.com/geometor/pascal <https://github.com/geometor/pascal>`_

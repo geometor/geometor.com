@@ -6,7 +6,7 @@
 :languages: English
 :site_url: https://geometor.github.io/divine/
 :github_url: https://github.com/geometor/divine
-:excerpt: Artist and geometer who discovered one of the simplest golden section constructions in history (published as Problem E3007 in the American Mathematical Monthly, 1983, proved by H. S. M. Coxeter): joining the…
+:excerpt: Artist, geometer, and creator of Cut-the-Knot golden-section showcases—uniting classical Euclidean constructions, Odom's equilateral triangle-incircle construction, and Hofstetter's compass-only golden cuts.
 
 George Odom
 ===========
@@ -14,7 +14,7 @@ George Odom
 .. image:: /_static/medallions/divine.svg
    :alt: George Odom
 
-Artist and geometer who discovered one of the simplest golden section constructions in history (published as Problem E3007 in the American Mathematical Monthly, 1983, proved by H. S. M. Coxeter): joining the…
+Artist, geometer, and creator of Cut-the-Knot golden-section showcases—uniting classical Euclidean constructions, Odom's equilateral triangle-incircle construction, and Hofstetter's compass-only golden cuts.
 
 * **GEOMETOR Website**: `George Odom <https://geometor.github.io/divine/>`_
 * **GitHub Repository**: `github.com/geometor/divine <https://github.com/geometor/divine>`_

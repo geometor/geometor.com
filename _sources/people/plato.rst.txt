@@ -6,7 +6,7 @@
 :languages: Greek, English
 :site_url: https://geometor.github.io/plato/
 :github_url: https://github.com/geometor/plato
-:excerpt: Across Meno (doubling the square via the diagonal), Republic VI–VII (the Divided Line and the four mathematical sciences lifting the soul toward Being), and Timaeus (the harmonic World-Soul scale and construction of…
+:excerpt: Athenian philosopher whose Meno (doubling the square), Republic VI–VII (the Divided Line and quadrivial sciences), and Timaeus (regular polyhedra and World-Soul harmony) framed classical mathematical epistemology.
 
 Plato
 =====
@@ -14,7 +14,7 @@ Plato
 .. image:: /_static/medallions/plato.svg
    :alt: Plato
 
-Across Meno (doubling the square via the diagonal), Republic VI–VII (the Divided Line and the four mathematical sciences lifting the soul toward Being), and Timaeus (the harmonic World-Soul scale and construction of…
+Athenian philosopher whose Meno (doubling the square), Republic VI–VII (the Divided Line and quadrivial sciences), and Timaeus (regular polyhedra and World-Soul harmony) framed classical mathematical epistemology.
 
 * **GEOMETOR Website**: `Plato <https://geometor.github.io/plato/>`_
 * **GitHub Repository**: `github.com/geometor/plato <https://github.com/geometor/plato>`_

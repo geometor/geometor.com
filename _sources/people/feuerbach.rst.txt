@@ -6,7 +6,7 @@
 :languages: German, English
 :site_url: https://geometor.github.io/feuerbach/
 :github_url: https://github.com/geometor/feuerbach
-:excerpt: In Nuremberg (Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, 1822), Feuerbach proved that the circle through the side-midpoints and altitude-feet (center , radius ) touches the incircle…
+:excerpt: Nuremberg mathematician who proved in 1822 that the nine-point circle through the side midpoints and altitude feet is internally tangent to the incircle and externally tangent to all three excircles.
 
 Karl Wilhelm Feuerbach
 ======================
@@ -14,7 +14,7 @@ Karl Wilhelm Feuerbach
 .. image:: /_static/medallions/feuerbach.svg
    :alt: Karl Wilhelm Feuerbach
 
-In Nuremberg (Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks, 1822), Feuerbach proved that the circle through the side-midpoints and altitude-feet (center , radius ) touches the incircle…
+Nuremberg mathematician who proved in 1822 that the nine-point circle through the side midpoints and altitude feet is internally tangent to the incircle and externally tangent to all three excircles.
 
 * **GEOMETOR Website**: `Karl Wilhelm Feuerbach <https://geometor.github.io/feuerbach/>`_
 * **GitHub Repository**: `github.com/geometor/feuerbach <https://github.com/geometor/feuerbach>`_

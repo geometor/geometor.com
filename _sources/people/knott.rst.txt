@@ -6,7 +6,7 @@
 :languages: English
 :site_url: https://geometor.github.io/knott/
 :github_url: https://github.com/geometor/knott
-:excerpt: Mathematician at the University of Surrey whose acclaimed educational corpus connected Fibonacci recurrences, Lucas identities, Pisano modular periods, Pythagorean triple generators, Zeckendorf representations,…
+:excerpt: Mathematician at the University of Surrey whose acclaimed educational corpus connects Fibonacci and Lucas numbers, Pisano modular periods, Pythagorean triples, and golden-ratio geometry.
 
 Ron Knott — Fibonacci Numbers & the Golden Section
 ==================================================
@@ -14,7 +14,7 @@ Ron Knott — Fibonacci Numbers & the Golden Section
 .. image:: /_static/medallions/knott.svg
    :alt: Ron Knott — Fibonacci Numbers & the Golden Section
 
-Mathematician at the University of Surrey whose acclaimed educational corpus connected Fibonacci recurrences, Lucas identities, Pisano modular periods, Pythagorean triple generators, Zeckendorf representations,…
+Mathematician at the University of Surrey whose acclaimed educational corpus connects Fibonacci and Lucas numbers, Pisano modular periods, Pythagorean triples, and golden-ratio geometry.
 
 * **GEOMETOR Website**: `Ron Knott — Fibonacci Numbers & the Golden Section <https://geometor.github.io/knott/>`_
 * **GitHub Repository**: `github.com/geometor/knott <https://github.com/geometor/knott>`_

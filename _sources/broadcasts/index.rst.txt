@@ -4,6 +4,7 @@
 :topics: YouTube, QHD, Elements, ETC
 :card_image: _static/geom-banner.png
 :description: 135+ dual-format 2560x1440 QHD propositions and vertical Shorts on @geometor with harmonic cues.
+:nav_title: Broadcasts
 
 Broadcasts
 ==========

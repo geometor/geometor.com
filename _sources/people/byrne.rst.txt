@@ -6,7 +6,7 @@
 :languages: English
 :site_url: https://geometor.github.io/byrne/
 :github_url: https://github.com/geometor/byrne
-:excerpt: Civil engineer and mathematician whose 1847 Pickering edition replaced traditional lettered labels (AB, ∠ABC) with primary-colored Bauhaus-avant-la-lettre visual tokens—transforming Euclidean deduction into…
+:excerpt: Irish civil engineer and mathematician whose 1847 Pickering edition of Euclid replaced lettered labels with primary-colored visual tokens, transforming Euclidean deduction into visual chromatic proof.
 
 Oliver Byrne
 ============
@@ -14,7 +14,7 @@ Oliver Byrne
 .. image:: /_static/medallions/byrne.svg
    :alt: Oliver Byrne
 
-Civil engineer and mathematician whose 1847 Pickering edition replaced traditional lettered labels (AB, ∠ABC) with primary-colored Bauhaus-avant-la-lettre visual tokens—transforming Euclidean deduction into…
+Irish civil engineer and mathematician whose 1847 Pickering edition of Euclid replaced lettered labels with primary-colored visual tokens, transforming Euclidean deduction into visual chromatic proof.
 
 * **GEOMETOR Website**: `Oliver Byrne <https://geometor.github.io/byrne/>`_
 * **GitHub Repository**: `github.com/geometor/byrne <https://github.com/geometor/byrne>`_

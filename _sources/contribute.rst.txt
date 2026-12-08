@@ -1,5 +1,6 @@
 :navigation: footer
 :order: 5
+:nav_title: Contribute
 
 Contribute
 ==========
