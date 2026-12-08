@@ -4,6 +4,7 @@
 :topics: Noetics, SymPy, Open Archive
 :card_image: _static/svg/quadratic.svg
 :description: Gather knowledge, uncover exact algebraic patterns without floating-point drift, and share mathematical wonder openly.
+:nav_title: Mission
 
 Mission
 =======

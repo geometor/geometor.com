@@ -1,5 +1,6 @@
 :navigation: footer
-:order: 3
+:order: 1
+:nav_title: About
 
 About
 =====

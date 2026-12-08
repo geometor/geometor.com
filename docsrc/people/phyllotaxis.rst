@@ -6,7 +6,7 @@
 :languages: English
 :site_url: https://geometor.github.io/phyllotaxis/
 :github_url: https://github.com/geometor/phyllotaxis
-:excerpt: Mathematician whose treatise Phyllotaxis: A Systemic Study in Plant Morphogenesis (Cambridge University Press, 1994) unified continued-fraction divergence theory, visible opposed parastichy pairs, allometric growth…
+:excerpt: Mathematical biologist whose monograph Phyllotaxis: A Systemic Study in Plant Morphogenesis (1994) unified continued-fraction divergence angles, visible opposed parastichy pairs, and cylindrical spiral lattices.
 
 Roger V. Jean
 =============
@@ -14,7 +14,7 @@ Roger V. Jean
 .. image:: /_static/medallions/phyllotaxis.svg
    :alt: Roger V. Jean
 
-Mathematician whose treatise Phyllotaxis: A Systemic Study in Plant Morphogenesis (Cambridge University Press, 1994) unified continued-fraction divergence theory, visible opposed parastichy pairs, allometric growth…
+Mathematical biologist whose monograph Phyllotaxis: A Systemic Study in Plant Morphogenesis (1994) unified continued-fraction divergence angles, visible opposed parastichy pairs, and cylindrical spiral lattices.
 
 * **GEOMETOR Website**: `Roger V. Jean <https://geometor.github.io/phyllotaxis/>`_
 * **GitHub Repository**: `github.com/geometor/phyllotaxis <https://github.com/geometor/phyllotaxis>`_

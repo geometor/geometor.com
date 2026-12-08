@@ -1,5 +1,6 @@
 :navigation: footer
-:order: 2
+:order: 3
+:nav_title: Glossary
 
 Glossary
 ========

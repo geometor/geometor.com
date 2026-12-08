@@ -6,7 +6,7 @@
 :languages: Greek, English
 :site_url: https://geometor.github.io/pappus/
 :github_url: https://github.com/geometor/pappus
-:excerpt: Last great synthesist of the Alexandrian mathematical school. Across Books III–VIII of his Synagoge (Mathematical Collection), Pappus united the three classical means in one semicircle (Book III), generalized…
+:excerpt: Last great synthesist of the Alexandrian school whose Synagoge (Mathematical Collection) united the three means in a semicircle, preserved the Treasury of Analysis, and generalized the Pythagorean Theorem.
 
 Pappus of Alexandria
 ====================
@@ -14,7 +14,7 @@ Pappus of Alexandria
 .. image:: /_static/medallions/pappus.svg
    :alt: Pappus of Alexandria
 
-Last great synthesist of the Alexandrian mathematical school. Across Books III–VIII of his Synagoge (Mathematical Collection), Pappus united the three classical means in one semicircle (Book III), generalized…
+Last great synthesist of the Alexandrian school whose Synagoge (Mathematical Collection) united the three means in a semicircle, preserved the Treasury of Analysis, and generalized the Pythagorean Theorem.
 
 * **GEOMETOR Website**: `Pappus of Alexandria <https://geometor.github.io/pappus/>`_
 * **GitHub Repository**: `github.com/geometor/pappus <https://github.com/geometor/pappus>`_

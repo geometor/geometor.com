@@ -6,7 +6,7 @@
 :languages: German, English
 :site_url: https://geometor.github.io/klein/
 :github_url: https://github.com/geometor/klein
-:excerpt: In his Erlangen Program (1872), Klein unified Euclidean, affine, elliptic, hyperbolic, inversive, and projective geometries as invariant theories of nested transformation groups. In Famous Problems of Elementary…
+:excerpt: German mathematician whose Erlangen Program (1872) unified geometries as invariant theories of transformation groups, while his Famous Problems of Elementary Geometry (1895) resolved the classical impossibility problems.
 
 Felix Klein
 ===========
@@ -14,7 +14,7 @@ Felix Klein
 .. image:: /_static/medallions/klein.svg
    :alt: Felix Klein
 
-In his Erlangen Program (1872), Klein unified Euclidean, affine, elliptic, hyperbolic, inversive, and projective geometries as invariant theories of nested transformation groups. In Famous Problems of Elementary…
+German mathematician whose Erlangen Program (1872) unified geometries as invariant theories of transformation groups, while his Famous Problems of Elementary Geometry (1895) resolved the classical impossibility problems.
 
 * **GEOMETOR Website**: `Felix Klein <https://geometor.github.io/klein/>`_
 * **GitHub Repository**: `github.com/geometor/klein <https://github.com/geometor/klein>`_

@@ -1,5 +1,6 @@
 :navigation: header
-:order: 7
+:order: 30
+:nav_title: Log
 
 Chronicle
 =========

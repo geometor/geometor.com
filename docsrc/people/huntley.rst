@@ -6,7 +6,7 @@
 :languages: English
 :site_url: https://geometor.github.io/huntley/
 :github_url: https://github.com/geometor/huntley
-:excerpt: Across The Divine Proportion (Huntley, 1970), The Golden Ratio (Livio, 2002), and The Glorious Golden Ratio (Posamentier & Lehmann, 2011), modern mathematical expositors synthesized Fibonacci matrix algebra, spira…
+:excerpt: British physicist and mathematical expositor whose Dover classic The Divine Proportion (1970) synthesized golden-ratio geometry, Fibonacci identities, spira mirabilis spirals, and Pascal-triangle patterns.
 
 H. E. Huntley, Mario Livio & Alfred S. Posamentier / Ingmar Lehmann
 ===================================================================
@@ -14,7 +14,7 @@ H. E. Huntley, Mario Livio & Alfred S. Posamentier / Ingmar Lehmann
 .. image:: /_static/medallions/huntley.svg
    :alt: H. E. Huntley, Mario Livio & Alfred S. Posamentier / Ingmar Lehmann
 
-Across The Divine Proportion (Huntley, 1970), The Golden Ratio (Livio, 2002), and The Glorious Golden Ratio (Posamentier & Lehmann, 2011), modern mathematical expositors synthesized Fibonacci matrix algebra, spira…
+British physicist and mathematical expositor whose Dover classic The Divine Proportion (1970) synthesized golden-ratio geometry, Fibonacci identities, spira mirabilis spirals, and Pascal-triangle patterns.
 
 * **GEOMETOR Website**: `H. E. Huntley, Mario Livio & Alfred S. Posamentier / Ingmar Lehmann <https://geometor.github.io/huntley/>`_
 * **GitHub Repository**: `github.com/geometor/huntley <https://github.com/geometor/huntley>`_

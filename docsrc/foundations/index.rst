@@ -4,6 +4,7 @@
 :topics: Field, Spread, Quadrance, Phi
 :card_image: _static/svg/root3-harmonics.svg
 :description: From two points on an unmarked plane to lines, circles, rational spreads, quadrance, and the Golden Ratio.
+:nav_title: Foundations
 
 Foundations
 ===========

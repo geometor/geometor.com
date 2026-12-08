@@ -25,7 +25,12 @@ Explore all **64 public GEOMETOR repositories**—each pulled live from its cano
 Pillar Dossiers
 ---------------
 
+.. collection::
+   :docs: core, elementrium, scriptorium, living_geometry, reasoning
+   :layout: banners
+
 .. toctree::
+   :hidden:
    :maxdepth: 1
 
    core

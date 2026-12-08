@@ -6,7 +6,7 @@
 :languages: French, English
 :site_url: https://geometor.github.io/poincare/
 :github_url: https://github.com/geometor/poincare
-:excerpt: Universal mathematician whose philosophy of geometric conventionalism traced perceptual space to Lie groups of rigid displacements and introduced the Poincaré conformal disk dictionary—translating every hyperbolic…
+:excerpt: Universal mathematician whose Science and Hypothesis (1902) traced perceptual space to rigid displacement groups and introduced the conformal disk model demonstrating the relative consistency of non-Euclidean geometry.
 
 Henri Poincaré
 ==============
@@ -14,7 +14,7 @@ Henri Poincaré
 .. image:: /_static/medallions/poincare.svg
    :alt: Henri Poincaré
 
-Universal mathematician whose philosophy of geometric conventionalism traced perceptual space to Lie groups of rigid displacements and introduced the Poincaré conformal disk dictionary—translating every hyperbolic…
+Universal mathematician whose Science and Hypothesis (1902) traced perceptual space to rigid displacement groups and introduced the conformal disk model demonstrating the relative consistency of non-Euclidean geometry.
 
 * **GEOMETOR Website**: `Henri Poincaré <https://geometor.github.io/poincare/>`_
 * **GitHub Repository**: `github.com/geometor/poincare <https://github.com/geometor/poincare>`_
