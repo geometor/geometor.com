@@ -2,10 +2,10 @@
 :order: 2
 :nav_title: Books & Catalogs
 :breadcrumb_title: Books & Catalogs
-:kicker: 72+ Codices · 13 Catalogs
+:kicker: 76+ Codices · 16 Catalogs
 :topics: Codices, Catalogs, Multi-Track
 :card_image: _static/heroes/euclid.svg
-:description: 72+ multi-track scholarly Book Codices and 13 Mathematical Catalogs — filterable by kind, topic, and language.
+:description: 76+ multi-track scholarly Book Codices and 16 Mathematical Catalogs — filterable by kind, topic, and language.
 
 .. _books-and-catalogs:
 

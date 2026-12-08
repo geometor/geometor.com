@@ -1,14 +1,16 @@
 Living Form, Harmonics & Symbolic Catalogs Today
 ================================================
 
-.. rubric:: Haeckel · D'Arcy Thompson · Hambidge · Kayser · Walter & Lao Russell · Huntley · Odom · Jean · Bogomolny · Knott · Livio · Posamentier & Lehmann · Kimberling · Wildberger
+.. rubric:: Haeckel · D'Arcy Thompson · Hambidge · Kayser · Turing · Kepes · Walter & Lao Russell · Huntley · Odom · Jean · Bogomolny · Knott · Livio · Posamentier & Lehmann · Kimberling · Wildberger
 
 ----
 
 Ernst Haeckel (1834–1919)
 -------------------------
 
-Naturalist, marine biologist, and scientific illustrator whose *Kunstformen der Natur* (*Art Forms in Nature*, 1899–1904) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians, diatoms, siphonophores, and calcareous sponges—demonstrating that polyhedral symmetry is an active morphogenetic principle of living organisms.
+* **GEOMETOR Edition**: `haeckel — Art Forms in Nature (Kunstformen der Natur, 1899–1904) <https://geometor.github.io/haeckel/>`_ (`Repo <https://github.com/geometor/haeckel>`_)
+
+Naturalist, marine biologist, and scientific illustrator whose *Kunstformen der Natur* (*Art Forms in Nature*, 1899–1904 + 1904 *Supplement-Heft*) and *Promorphologie* (1866) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians, diatoms, siphonophores, and calcareous sponges—demonstrating that polyhedral symmetry is an active morphogenetic principle of living organisms.
 
 ----
 
@@ -33,7 +35,27 @@ Artist and scholar of classical design who distinguished passive **static symmet
 Hans Kayser (1891–1964)
 -----------------------
 
-Founder of modern **Pythagorean Harmonics** (*Akróasis: The Theory of World Harmonics*, *Lehrbuch der Harmonik*). Kayser investigated integer and superparticular string ratios, the *lambdoma* matrix, crystallographic proportions, and botanical forms—inspiring GEOMETOR's union of visual construction with pure-interval acoustic cues in `@geometor <https://www.youtube.com/@geometor>`_ studio broadcasts.
+* **GEOMETOR Catalog**: `kayser — Harmonik and The Lambdoma <https://geometor.github.io/kayser/>`_ (`Repo <https://github.com/geometor/kayser>`_)
+
+Founder of modern **Pythagorean Harmonics** (*Akróasis: The Theory of World Harmonics*, *Lehrbuch der Harmonik*, *Harmonia Plantarum*, *Ein harmonikaler Teilungs-Kanon*, *Paestum*; DNB ``GND 118721372``). Kayser investigated integer and superparticular string ratios, the *lambdoma* matrix, projective *Dur/Moll* duality, straightedge harmonic division, crystallographic *Ektypik*, and botanical proportions—inspiring GEOMETOR's union of visual construction with pure-interval acoustic cues and our browser-native Web Audio Lambdoma studio.
+
+----
+
+Alan Mathison Turing (1912–1954)
+--------------------------------
+
+* **GEOMETOR Catalog**: `turing — Morphogenesis and Phyllotaxis (1950–1954) <https://geometor.github.io/turing/>`_ (`Repo <https://github.com/geometor/turing>`_)
+
+Mathematician, logician, and theoretical biologist whose late work (*The Chemical Basis of Morphogenesis*, 1952; *Morphogen Theory of Phyllotaxis*, 1952–1954; *Outline of the Development of the Daisy*) bridged D'Arcy Thompson and Ernst Haeckel into exact dynamical symmetry-breaking: proving the two-cell diffusion instability (:math:`r_c = 49/25`), golden-field :math:`\mathbb{Q}(\phi)` spread spectra on the 20-cell ring, :math:`SL(2, \mathbb{Z})` Stern–Brocot parastichy transitions, and (with Bernard Richards, 1954) the unique :math:`\ell = 6` icosahedral spherical harmonic deriving Haeckel's polyhedral Radiolaria.
+
+----
+
+György Kepes (1906–2001)
+------------------------
+
+* **GEOMETOR Catalog**: `kepes — Language of Vision and Modular Structure <https://geometor.github.io/kepes/>`_ (`Repo <https://github.com/geometor/kepes>`_)
+
+Painter, visual theorist, and founder of the **MIT Center for Advanced Visual Studies (CAVS)** (1967). Across *Language of Vision* (1944), *The New Landscape in Art and Science* (1956), and the six-volume *Vision + Value* series (1965–1966)—including *Structure in Art and in Science* and *Module, Proportion, Symmetry, Rhythm*—Kepes synthesized Gestalt dynamic visual equilibrium, all 7 frieze and 17 wallpaper symmetry groups, Arthur Loeb's topological valency, Stanislaw Ulam's recursive cellular growth, and rational moiré and Chladni interference fields into a unified visual grammar.
 
 ----
 
