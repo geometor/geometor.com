@@ -30,8 +30,8 @@
       "title": "Books & Catalogs",
       "url": "https://geometor.com/books/",
       "kicker": "GEOMETOR • geometor.com",
-      "hero_kicker": "72+ Codices · 13 Catalogs",
-      "description": "72+ multi-track scholarly Book Codices and 13 Mathematical Catalogs — filterable by kind, topic, and language.",
+      "hero_kicker": "76+ Codices · 16 Catalogs",
+      "description": "76+ multi-track scholarly Book Codices and 16 Mathematical Catalogs — filterable by kind, topic, and language.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/euclid.svg",
@@ -283,7 +283,7 @@
       "title": "Living Form, Harmonics & Symbolic Catalogs Today",
       "url": "https://geometor.com/lineage/nature_harmonics_modern.html",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Naturalist, marine biologist, and scientific illustrator whose Kunstformen der Natur (Art Forms in Nature, 1899–1904) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians, diatoms…",
+      "description": "GEOMETOR Edition: haeckel — Art Forms in Nature (Kunstformen der Natur, 1899–1904) (Repo)",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Living Form, Harmonics & Symbolic Catalogs Today"
@@ -445,6 +445,31 @@
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image_alt": "Symbolic Precision, Quadrance & Spread"
+    },
+    "people/alan-turing": {
+      "id": "people/alan-turing",
+      "docname": "people/alan-turing",
+      "type": "person",
+      "title": "Alan Mathison Turing",
+      "url": "https://geometor.com/people/alan-turing.html",
+      "kicker": "GEOMETOR • geometor.com",
+      "description": "Mathematician, logician, and theoretical biologist whose late morphogenesis work (1950–1954) derived reaction-diffusion pattern instabilities, SL(2,Z) Fibonacci phyllotaxis lattices, and l=6 icosahedral radiolarian harmonics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.com/_static/medallion.svg",
+      "image": "https://geometor.com/_static/medallions/alan-turing.svg",
+      "image_alt": "Alan Mathison Turing",
+      "facets": {
+        "death_year": "1954",
+        "death_year_sort": 1954,
+        "death_label": "1954",
+        "lifespan": "1912–1954",
+        "era": "Natural Systems & Contemporary",
+        "site_url": "https://geometor.github.io/turing/",
+        "github_url": "https://github.com/geometor/turing",
+        "languages": [
+          "English"
+        ]
+      }
     },
     "people/altshiller-court": {
       "id": "people/altshiller-court",
@@ -785,7 +810,7 @@
       "title": "Ernst Haeckel",
       "url": "https://geometor.com/people/ernst-haeckel.html",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Naturalist, marine biologist, and scientific illustrator whose Kunstformen der Natur (Art Forms in Nature, 1899–1904) revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in radiolarians,…",
+      "description": "Naturalist, marine biologist, and scientific illustrator whose Kunstformen der Natur (1899–1904) and Promorphologie revealed icosahedral, dodecahedral, hexagonal, and logarithmic spiral geometries in living organisms.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/ernst-haeckel.svg",
@@ -796,6 +821,8 @@
         "death_label": "1919",
         "lifespan": "1834–1919",
         "era": "Natural Systems & Contemporary",
+        "site_url": "https://geometor.github.io/haeckel/",
+        "github_url": "https://github.com/geometor/haeckel",
         "languages": [
           "German",
           "English"
@@ -981,6 +1008,31 @@
         ]
       }
     },
+    "people/gyorgy-kepes": {
+      "id": "people/gyorgy-kepes",
+      "docname": "people/gyorgy-kepes",
+      "type": "person",
+      "title": "György Kepes",
+      "url": "https://geometor.com/people/gyorgy-kepes.html",
+      "kicker": "GEOMETOR • geometor.com",
+      "description": "Artist, design theorist, and founder of the MIT Center for Advanced Visual Studies (CAVS) whose Language of Vision (1944), The New Landscape (1956), and Vision + Value series (1965–1966) unified Gestalt optics, modular proportion…",
+      "description_source": "meta",
+      "emblem": "https://geometor.com/_static/medallion.svg",
+      "image": "https://geometor.com/_static/medallions/gyorgy-kepes.svg",
+      "image_alt": "György Kepes",
+      "facets": {
+        "death_year": "2001",
+        "death_year_sort": 2001,
+        "death_label": "2001",
+        "lifespan": "1906–2001",
+        "era": "Natural Systems & Contemporary",
+        "site_url": "https://geometor.github.io/kepes/",
+        "github_url": "https://github.com/geometor/kepes",
+        "languages": [
+          "English"
+        ]
+      }
+    },
     "people/hambidge": {
       "id": "people/hambidge",
       "docname": "people/hambidge",
@@ -1013,7 +1065,7 @@
       "title": "Hans Kayser",
       "url": "https://geometor.com/people/hans-kayser.html",
       "kicker": "GEOMETOR • geometor.com",
-      "description": "Founder of modern Pythagorean Harmonics (Akróasis: The Theory of World Harmonics, Lehrbuch der Harmonik). Kayser investigated integer and superparticular string ratios, the lambdoma matrix, crystallographic…",
+      "description": "Founder of modern Pythagorean Harmonics (DNB GND 118721372), uniting the rational Lambdoma lattice, Dur/Moll duality, Villard de Honnecourt’s straightedge Teilungskanon, Goldschmidt Ektypik, and Harmonia Plantarum.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/medallions/hans-kayser.svg",
@@ -1024,6 +1076,8 @@
         "death_label": "1964",
         "lifespan": "1891–1964",
         "era": "Natural Systems & Contemporary",
+        "site_url": "https://geometor.github.io/kayser/",
+        "github_url": "https://github.com/geometor/kayser",
         "languages": [
           "German",
           "English"
@@ -1140,8 +1194,8 @@
       "title": "People",
       "url": "https://geometor.com/people/",
       "kicker": "GEOMETOR • geometor.com",
-      "hero_kicker": "50 Thinkers · 2,400 Years",
-      "description": "Geometers, philosophers, artists, and naturalists across the GEOMETOR lineage — from Plato and Euclid to Hilbert and Wildberger.",
+      "hero_kicker": "52 Thinkers · 2,400 Years",
+      "description": "Geometers, philosophers, artists, and naturalists across the GEOMETOR lineage — from Plato and Euclid to Turing, Kepes, and Wildberger.",
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/archimedes.svg",
