@@ -59,6 +59,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/geom-banner.png",
+      "image_thumb": "https://geometor.com/_thumbs/geom-banner_thumb_48083832a8.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 211,
+      "image_hero": "https://geometor.com/_thumbs/geom-banner_hero_6dc48c84bf.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 423,
       "image_alt": "Broadcasts",
       "facets": {
         "topics": [
@@ -763,6 +769,12 @@
       "description_source": "meta",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/divine.png",
+      "image_thumb": "https://geometor.com/_thumbs/divine_thumb_2b3850fd81.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 339,
+      "image_hero": "https://geometor.com/_thumbs/divine_hero_8964108cf3.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 678,
       "image_alt": "Alexander Bogomolny — Cut-the-Knot",
       "facets": {
         "death_year": "2018",
@@ -1866,6 +1878,12 @@
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
       "image": "https://geometor.com/_static/heroes/phyllotaxis.png",
+      "image_thumb": "https://geometor.com/_thumbs/phyllotaxis_thumb_0962aa98da.webp",
+      "image_thumb_width": 480,
+      "image_thumb_height": 270,
+      "image_hero": "https://geometor.com/_thumbs/phyllotaxis_hero_35e97d17cd.webp",
+      "image_hero_width": 960,
+      "image_hero_height": 540,
       "image_alt": "GEOMETOR phyllotaxis featured construction"
     },
     "projects/reasoning": {
