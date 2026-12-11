@@ -1896,7 +1896,8 @@
       "description": "Can a machine reason like a geometer—observing only a handful of visual transformations, abstracting the underlying invariant law, and expressing it as an exact, verifiable program rather than a statistical pixel guess?",
       "description_source": "fallback",
       "emblem": "https://geometor.com/_static/medallion.svg",
-      "image_alt": "V. Machine Reasoning & Program Synthesis"
+      "image": "https://geometor.com/_static/medallion.svg",
+      "image_alt": "Projects"
     },
     "projects/scriptorium": {
       "id": "projects/scriptorium",
